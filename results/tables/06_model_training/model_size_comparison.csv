@@ -1,0 +1,6 @@
+﻿algorithm,experiment_id,size_bytes,size_mib,base_features,encoded_features,reload_consistent
+dummy_classifier,baseline_dummy_classifier_39d4d6843f,2335,0.0022268295288085938,16,53,True
+logistic_regression,feature_engineering_logistic_regression_c953525b85,3442,0.0032825469970703125,16,71,True
+decision_tree,imbalance_decision_tree_43d2474058,53246,0.05077934265136719,16,53,True
+random_forest,baseline_random_forest_7172dc91a7,4132567,3.9411230087280273,16,53,True
+gaussian_nb,tuning_gaussian_nb_532abe5284,4187,0.003993034362792969,16,53,True

@@ -1,0 +1,5 @@
+﻿strategy,status,label_0_before,label_1_before,label_0_after,label_1_after,details
+Original,Đã kiểm tra,263287,46066,263287.0,46066.0,Dữ liệu gốc Training; pipeline cơ sở
+Class Weight,Đã tính trọng số; chưa fit mô hình,263287,46066,263287.0,46066.0,"w0=0.587482, w1=3.357715; cây, rừng, logistic"
+Random Oversampling,Đã chạy thử kỹ thuật,263287,46066,263287.0,263287.0,RandomOverSampler; tích hợp trong fold
+SMOTENC,Đề xuất có điều kiện,263287,46066,,,Điền thiếu; cân nhắc đổi thang số; chỉ định cột phân loại; lấy mẫu trước one-hot; kiểm tra miền

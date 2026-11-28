@@ -1,0 +1,17 @@
+﻿variable,semantic_type,missing_preprocessing_proposal,missing_pct,procedure
+BMI,Định lượng,Kiểm tra nguyên nhân thiếu chiều cao/cân nặng; thử median và chỉ báo thiếu.,9.317187808102718,Đánh giá trên Training; học tham số trên Training và áp dụng cho Validation/Testing.
+GENHLTH,Thứ bậc,Thử nhóm Không rõ hoặc điền mức phổ biến.,0.2705646947015222,Đánh giá trên Training; học tham số trên Training và áp dụng cho Validation/Testing.
+PHYSHLTH,Định lượng,Thử median và chỉ báo thiếu; 0 ngày là câu trả lời hợp lệ.,2.35879399908842,Đánh giá trên Training; học tham số trên Training và áp dụng cho Validation/Testing.
+MENTHLTH,Định lượng,Thử median và chỉ báo thiếu; 0 ngày là câu trả lời hợp lệ.,1.7475182073553512,Đánh giá trên Training; học tham số trên Training và áp dụng cho Validation/Testing.
+CHCKDNY2,Nhị phân,Thử nhóm Không rõ; bệnh sử thiếu không suy thành Không.,0.36689477716395186,Đánh giá trên Training; học tham số trên Training và áp dụng cho Validation/Testing.
+CVDINFR4,Nhị phân,Thử nhóm Không rõ; bệnh sử thiếu không suy thành Không.,0.6297013444188354,Đánh giá trên Training; học tham số trên Training và áp dụng cho Validation/Testing.
+EXERANY2,Nhị phân,Thử nhóm Không rõ hoặc điền mức phổ biến.,0.27282748187345846,Đánh giá trên Training; học tham số trên Training và áp dụng cho Validation/Testing.
+SMOKE100,Nhị phân,Xem thiếu theo mức hoàn tất bảng hỏi; thử nhóm Không rõ.,6.883398577030124,Đánh giá trên Training; học tham số trên Training và áp dụng cho Validation/Testing.
+DRNKANY6,Nhị phân,Thử nhóm Không rõ; không gộp với không uống.,9.59066180059673,Đánh giá trên Training; học tham số trên Training và áp dụng cho Validation/Testing.
+_AGEG5YR,Thứ bậc,Thử nhóm tuổi Không rõ; giữ các nhóm tuổi có thứ tự.,1.7976227804482259,Đánh giá trên Training; học tham số trên Training và áp dụng cho Validation/Testing.
+_SEX,Định tính (mã mức),"Nếu phát sinh thiếu, dùng nhóm Không rõ và kiểm tra ảnh hưởng theo nhóm.",0.0,Đánh giá trên Training; học tham số trên Training và áp dụng cho Validation/Testing.
+EDUCA,Thứ bậc,"Thử nhóm Không rõ hoặc điền mức phổ biến, giữ thứ tự các mức xác định.",0.4907015609998933,Đánh giá trên Training; học tham số trên Training và áp dụng cho Validation/Testing.
+INCOME3,Thứ bậc,Ưu tiên thử nhóm Không rõ vì từ chối thu nhập có thể mang tính chọn lọc.,19.02971686067373,Đánh giá trên Training; học tham số trên Training và áp dụng cho Validation/Testing.
+PRIMINS2,Định tính (mã mức),Thử nhóm Không rõ; giữ 88 là không có bảo hiểm.,4.0720471435544505,Đánh giá trên Training; học tham số trên Training và áp dụng cho Validation/Testing.
+MEDCOST1,Nhị phân,Thử nhóm Không rõ; không suy ô trống thành không có rào cản.,0.3449134160651424,Đánh giá trên Training; học tham số trên Training và áp dụng cho Validation/Testing.
+CHECKUP1,Thứ bậc,Thử nhóm Không rõ; giữ 8 là chưa từng khám.,1.1595167979621985,Đánh giá trên Training; học tham số trên Training và áp dụng cho Validation/Testing.

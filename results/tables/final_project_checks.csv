@@ -1,0 +1,82 @@
+﻿area,check,status,evidence,detail
+Tính toàn vẹn và pipeline,Phân hoạch cố định,Đạt,results/tables/06_model_training/input_integrity.csv; data/processed/preprocessing_config.json,"Kiểm tra cấu hình và SHA-256 của dữ liệu sạch, phân hoạch"
+Tính toàn vẹn và pipeline,Giai đoạn 6 hoàn thành,Đạt,results/tables/06_model_training/input_integrity.csv; data/processed/preprocessing_config.json,"45/45 kiểm tra; 53 chiều cơ sở, 71 chiều mở rộng"
+Tính toàn vẹn và pipeline,SHA-256 lịch sử Giai đoạn 6,Đạt,results/tables/06_model_training/input_integrity.csv; data/processed/preprocessing_config.json,17 tệp đầu vào đã ghi nhận
+Tính toàn vẹn và pipeline,FS01–FS04 khớp Giai đoạn 6,Đạt,results/tables/06_model_training/input_integrity.csv; data/processed/preprocessing_config.json,Giữ danh sách đặc trưng cơ sở
+Tính toàn vẹn và pipeline,SHA-256 train.csv,Đạt,results/tables/06_model_training/input_integrity.csv; data/processed/preprocessing_config.json,Khớp cấu hình đã khóa
+Tính toàn vẹn và pipeline,SHA-256 train_metadata.csv,Đạt,results/tables/06_model_training/input_integrity.csv; data/processed/preprocessing_config.json,Khớp cấu hình đã khóa
+Tính toàn vẹn và pipeline,Cột Training,Đạt,results/tables/06_model_training/input_integrity.csv; data/processed/preprocessing_config.json,"16 đặc trưng và nhãn, không chứa trường kỹ thuật"
+Tính toàn vẹn và pipeline,"Khóa, nhãn và căn hàng Training",Đạt,results/tables/06_model_training/input_integrity.csv; data/processed/preprocessing_config.json,309353 dòng; nhãn 0/1 = 263287/46066
+Tính toàn vẹn và pipeline,SHA-256 validation.csv,Đạt,results/tables/06_model_training/input_integrity.csv; data/processed/preprocessing_config.json,Khớp cấu hình đã khóa
+Tính toàn vẹn và pipeline,SHA-256 validation_metadata.csv,Đạt,results/tables/06_model_training/input_integrity.csv; data/processed/preprocessing_config.json,Khớp cấu hình đã khóa
+Tính toàn vẹn và pipeline,Cột Validation,Đạt,results/tables/06_model_training/input_integrity.csv; data/processed/preprocessing_config.json,"16 đặc trưng và nhãn, không chứa trường kỹ thuật"
+Tính toàn vẹn và pipeline,"Khóa, nhãn và căn hàng Validation",Đạt,results/tables/06_model_training/input_integrity.csv; data/processed/preprocessing_config.json,66290 dòng; nhãn 0/1 = 56419/9871
+Tính toàn vẹn và pipeline,SHA-256 test.csv,Đạt,results/tables/06_model_training/input_integrity.csv; data/processed/preprocessing_config.json,Khớp cấu hình đã khóa
+Tính toàn vẹn và pipeline,SHA-256 test_metadata.csv,Đạt,results/tables/06_model_training/input_integrity.csv; data/processed/preprocessing_config.json,Khớp cấu hình đã khóa
+Tính toàn vẹn và pipeline,Cột Testing,Đạt,results/tables/06_model_training/input_integrity.csv; data/processed/preprocessing_config.json,"16 đặc trưng và nhãn, không chứa trường kỹ thuật"
+Tính toàn vẹn và pipeline,"Khóa, nhãn và căn hàng Testing",Đạt,results/tables/06_model_training/input_integrity.csv; data/processed/preprocessing_config.json,66291 dòng; nhãn 0/1 = 56419/9872
+Tính toàn vẹn và pipeline,Khóa giữa các tập không giao nhau,Đạt,results/tables/06_model_training/input_integrity.csv; data/processed/preprocessing_config.json,441.934 khóa ghép
+Tính toàn vẹn và pipeline,SHA-256 lịch sử Giai đoạn 7,Đạt,results/tables/06_model_training/input_integrity.csv; data/processed/preprocessing_config.json,35 tệp
+Tính toàn vẹn và pipeline,Giai đoạn 7 hoàn tất,Đạt,results/tables/06_model_training/input_integrity.csv; data/processed/preprocessing_config.json,"30 cấu hình, 90 fold và 25 mục đạt"
+Tính toàn vẹn và pipeline,Đủ cấu hình và ngưỡng,Đạt,results/tables/06_model_training/input_integrity.csv; data/processed/preprocessing_config.json,Tất cả pipeline khớp ID thực nghiệm của Validation
+Tính toàn vẹn và pipeline,Dữ liệu Testing và metadata căn hàng,Đạt,results/tables/06_model_training/input_integrity.csv; data/processed/preprocessing_config.json,"Kiểm tra nhãn, thứ tự và 16 cột"
+Tính toàn vẹn và pipeline,Pipeline khóa dummy_classifier,Đạt,results/tables/06_model_training/input_integrity.csv; data/processed/preprocessing_config.json,"Kiểu lớp, tham số, cân bằng, chiều và ánh xạ đặc trưng"
+Tính toàn vẹn và pipeline,Pipeline khóa logistic_regression,Đạt,results/tables/06_model_training/input_integrity.csv; data/processed/preprocessing_config.json,"Kiểu lớp, tham số, cân bằng, chiều và ánh xạ đặc trưng"
+Tính toàn vẹn và pipeline,Pipeline khóa decision_tree,Đạt,results/tables/06_model_training/input_integrity.csv; data/processed/preprocessing_config.json,"Kiểu lớp, tham số, cân bằng, chiều và ánh xạ đặc trưng"
+Tính toàn vẹn và pipeline,Pipeline khóa random_forest,Đạt,results/tables/06_model_training/input_integrity.csv; data/processed/preprocessing_config.json,"Kiểu lớp, tham số, cân bằng, chiều và ánh xạ đặc trưng"
+Tính toàn vẹn và pipeline,Pipeline khóa gaussian_nb,Đạt,results/tables/06_model_training/input_integrity.csv; data/processed/preprocessing_config.json,"Kiểu lớp, tham số, cân bằng, chiều và ánh xạ đặc trưng"
+Tính toàn vẹn và pipeline,Random Forest và ngưỡng khớp JSON,Đạt,results/tables/06_model_training/input_integrity.csv; data/processed/preprocessing_config.json,Ngưỡng chính xác 0.2362812174019289
+Tính toàn vẹn,Đối chiếu SHA-256 03_data_cleaning,Đạt,results/tables/03_data_cleaning/input_integrity.csv,2 dòng đối chiếu (có tệp lặp giữa các giai đoạn)
+Tính toàn vẹn,Đối chiếu SHA-256 04_eda,Đạt,results/tables/04_eda/input_integrity.csv,3 dòng đối chiếu (có tệp lặp giữa các giai đoạn)
+Tính toàn vẹn,Đối chiếu SHA-256 05_preprocessing,Đạt,results/tables/05_preprocessing/input_integrity.csv,17 dòng đối chiếu (có tệp lặp giữa các giai đoạn)
+Tính toàn vẹn,Đối chiếu SHA-256 06_model_training,Đạt,results/tables/06_model_training/input_integrity.csv,35 dòng đối chiếu (có tệp lặp giữa các giai đoạn)
+Tính toàn vẹn,Đối chiếu SHA-256 07_model_evaluation,Đạt,results/tables/07_model_evaluation/input_integrity.csv,77 dòng đối chiếu (có tệp lặp giữa các giai đoạn)
+Tính toàn vẹn,Ảnh chụp mã băm lúc bắt đầu Giai đoạn 9,Đạt,results/tables/final_project_checks.csv,262 tệp trong snapshot kỹ thuật cục bộ
+Dữ liệu,Kích thước Raw CSV,Đạt,data/raw/brfss_survey_data_2024.csv,457670 dòng × 301 cột
+Dữ liệu,Tệp XPT cục bộ và cấu trúc,Đạt,data/raw/main_data_brfss_2024.XPT,"457670 dòng × 301 cột, khớp thứ tự cột CSV và SHA-256 Setup"
+Dữ liệu,Kích thước và khóa tập selected,Đạt,data/interim/brfss_2024_selected.csv,441.934 × 23; khóa ghép duy nhất; nhãn nhị phân khớp
+Dữ liệu,Kích thước và khóa tập cleaned,Đạt,data/interim/brfss_2024_cleaned.csv,441.934 × 23; khóa ghép duy nhất; nhãn nhị phân khớp
+Notebook,Giai đoạn 2 đã chạy,Đạt,notebooks/01_data_understanding.ipynb,"8 ô mã. Đọc kết quả đã lưu, không chạy lại."
+Notebook,Giai đoạn 3 đã chạy,Đạt,notebooks/02_data_selection.ipynb,"6 ô mã. Đọc kết quả đã lưu, không chạy lại."
+Notebook,Giai đoạn 4 đã chạy,Đạt,notebooks/03_data_cleaning.ipynb,"7 ô mã. Đọc kết quả đã lưu, không chạy lại."
+Notebook,Giai đoạn 5 đã chạy,Đạt,notebooks/04_eda.ipynb,"9 ô mã. Đọc kết quả đã lưu, không chạy lại."
+Notebook,Giai đoạn 6 đã chạy,Đạt,notebooks/05_preprocessing.ipynb,"7 ô mã. Đọc kết quả đã lưu, không chạy lại."
+Notebook,Giai đoạn 7 đã chạy,Đạt,notebooks/06_model_training.ipynb,"6 ô mã. Đọc kết quả đã lưu, không chạy lại."
+Notebook,Giai đoạn 8 đã chạy,Đạt,notebooks/07_model_evaluation.ipynb,"8 ô mã. Đọc kết quả đã lưu, không chạy lại."
+Mã nguồn,src,Đạt,src,4 module đọc được
+Mã nguồn,app,Đạt,app,5 module đọc được
+Môi trường,Phiên bản khớp requirements,Đạt,requirements.txt,16 gói trực tiếp
+Hồ sơ,README.md,Đạt,README.md,Tệp có nội dung
+Hồ sơ,data_card.md,Đạt,docs/data_card.md,Tệp có nội dung
+Hồ sơ,data_dictionary.md,Đạt,docs/data_dictionary.md,Tệp có nội dung
+Hồ sơ,cleaning_log.md,Đạt,docs/cleaning_log.md,Tệp có nội dung
+Hồ sơ,ai_usage_log.md,Đạt,docs/ai_usage_log.md,Tệp có nội dung
+Hồ sơ,contribution_log.md,Đạt,docs/contribution_log.md,Tệp có nội dung
+Hồ sơ,Contribution Log chưa có mục đóng góp,Còn thiếu,docs/contribution_log.md,"Nhóm xác nhận thành viên, phần việc và bằng chứng; giữ nguyên nhật ký."
+Thực nghiệm,dummy_classifier,Đạt,results/tables/07_model_evaluation/test_model_comparison.csv,"Ma trận đủ mẫu, AP/ROC-AUC nhất quán qua ngưỡng"
+Thực nghiệm,logistic_regression,Đạt,results/tables/07_model_evaluation/test_model_comparison.csv,"Ma trận đủ mẫu, AP/ROC-AUC nhất quán qua ngưỡng"
+Thực nghiệm,decision_tree,Đạt,results/tables/07_model_evaluation/test_model_comparison.csv,"Ma trận đủ mẫu, AP/ROC-AUC nhất quán qua ngưỡng"
+Thực nghiệm,random_forest,Đạt,results/tables/07_model_evaluation/test_model_comparison.csv,"Ma trận đủ mẫu, AP/ROC-AUC nhất quán qua ngưỡng"
+Thực nghiệm,gaussian_nb,Đạt,results/tables/07_model_evaluation/test_model_comparison.csv,"Ma trận đủ mẫu, AP/ROC-AUC nhất quán qua ngưỡng"
+Thực nghiệm,Ma trận số đếm và chuẩn hóa,Đạt,results/tables/07_model_evaluation/confusion_matrix_results.csv,Tổng theo hàng nhãn thực bằng 100%
+Thực nghiệm,JSON và báo cáo Random Forest,Đạt,models/trained/selected_model.json; results/metrics/07_model_evaluation/selected_test_metrics.json,Ngưỡng 0.2362812174019289; AP 0.417093095
+Pipeline,Preprocessor kiểm tra Giai đoạn 6,Đạt,models/preprocessing/preprocessor_baseline.joblib,Nạp được và có 53 tên đầu ra
+Hình,01_data_understanding,Đạt,results/figures/01_data_understanding,6 PNG đọc được
+Hình,02_data_selection,Đạt,results/figures/02_data_selection,3 PNG đọc được
+Hình,03_data_cleaning,Đạt,results/figures/03_data_cleaning,5 PNG đọc được
+Hình,04_eda,Đạt,results/figures/04_eda,41 PNG đọc được
+Hình,05_preprocessing,Đạt,results/figures/05_preprocessing,5 PNG đọc được
+Hình,06_model_training,Đạt,results/figures/06_model_training,8 PNG đọc được
+Hình,07_model_evaluation,Đạt,results/figures/07_model_evaluation,25 PNG đọc được
+Hình,08_dashboard,Đạt,results/figures/08_dashboard,8 PNG đọc được
+Bảng,01_data_understanding,Đạt,results/tables/01_data_understanding,12 CSV có tiêu đề và ít nhất một dòng
+Bảng,02_data_selection,Đạt,results/tables/02_data_selection,6 CSV có tiêu đề và ít nhất một dòng
+Bảng,03_data_cleaning,Đạt,results/tables/03_data_cleaning,12 CSV có tiêu đề và ít nhất một dòng
+Bảng,04_eda,Đạt,results/tables/04_eda,17 CSV có tiêu đề và ít nhất một dòng
+Bảng,05_preprocessing,Đạt,results/tables/05_preprocessing,12 CSV có tiêu đề và ít nhất một dòng
+Bảng,06_model_training,Đạt,results/tables/06_model_training,20 CSV có tiêu đề và ít nhất một dòng
+Bảng,07_model_evaluation,Đạt,results/tables/07_model_evaluation,31 CSV có tiêu đề và ít nhất một dòng
+Dashboard,"Năm màn hình, tám ảnh và tương tác",Đạt,results/tables/08_dashboard/dashboard_test_results.csv,13 mục kiểm thử
+Dashboard,Cấu hình phục vụ cục bộ,Đạt,.streamlit/config.toml,Streamlit dùng loopback
+Tài liệu tham khảo,Ba DOI đối chiếu từ bài gốc,Đạt,docs/references_verified.md,"Barua et al. 2026, Kung et al. 2026, Muhammad et al. 2025"
+Dashboard,Tài liệu và bảng kiểm thử lưu trên đĩa,Đạt,docs/dashboard_summary.md; results/tables/08_dashboard/dashboard_test_results.csv,Tạo từ lần chụp và kiểm thử hiện tại

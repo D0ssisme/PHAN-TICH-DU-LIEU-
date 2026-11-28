@@ -1,0 +1,373 @@
+{
+  "baseline_dummy_classifier_39d4d6843f": {
+    "algorithm": "dummy_classifier",
+    "stage": "baseline",
+    "balance": "original",
+    "feature_set": "FS01",
+    "extended": false,
+    "params": {
+      "strategy": "most_frequent",
+      "random_state": 42
+    }
+  },
+  "baseline_logistic_regression_0dccf95453": {
+    "algorithm": "logistic_regression",
+    "stage": "baseline",
+    "balance": "original",
+    "feature_set": "FS01",
+    "extended": false,
+    "params": {
+      "C": 1.0,
+      "solver": "lbfgs",
+      "l1_ratio": 0.0,
+      "max_iter": 500
+    }
+  },
+  "baseline_decision_tree_b0a8d36287": {
+    "algorithm": "decision_tree",
+    "stage": "baseline",
+    "balance": "original",
+    "feature_set": "FS01",
+    "extended": false,
+    "params": {
+      "criterion": "gini",
+      "max_depth": 10,
+      "min_samples_leaf": 20
+    }
+  },
+  "baseline_random_forest_7172dc91a7": {
+    "algorithm": "random_forest",
+    "stage": "baseline",
+    "balance": "original",
+    "feature_set": "FS01",
+    "extended": false,
+    "params": {
+      "n_estimators": 48,
+      "max_depth": 14,
+      "min_samples_leaf": 12,
+      "max_features": "sqrt",
+      "n_jobs": 4
+    }
+  },
+  "baseline_gaussian_nb_5c090aa2fa": {
+    "algorithm": "gaussian_nb",
+    "stage": "baseline",
+    "balance": "original",
+    "feature_set": "FS01",
+    "extended": false,
+    "params": {
+      "var_smoothing": 1e-09
+    }
+  },
+  "imbalance_logistic_regression_b861066761": {
+    "algorithm": "logistic_regression",
+    "stage": "imbalance",
+    "balance": "class_weight",
+    "feature_set": "FS01",
+    "extended": false,
+    "params": {
+      "C": 1.0,
+      "solver": "lbfgs",
+      "l1_ratio": 0.0,
+      "max_iter": 500
+    }
+  },
+  "imbalance_decision_tree_43d2474058": {
+    "algorithm": "decision_tree",
+    "stage": "imbalance",
+    "balance": "class_weight",
+    "feature_set": "FS01",
+    "extended": false,
+    "params": {
+      "criterion": "gini",
+      "max_depth": 10,
+      "min_samples_leaf": 20
+    }
+  },
+  "imbalance_random_forest_6e1d169080": {
+    "algorithm": "random_forest",
+    "stage": "imbalance",
+    "balance": "class_weight",
+    "feature_set": "FS01",
+    "extended": false,
+    "params": {
+      "n_estimators": 48,
+      "max_depth": 14,
+      "min_samples_leaf": 12,
+      "max_features": "sqrt",
+      "n_jobs": 4
+    }
+  },
+  "imbalance_logistic_regression_6854eff2fa": {
+    "algorithm": "logistic_regression",
+    "stage": "imbalance",
+    "balance": "random_oversampling",
+    "feature_set": "FS01",
+    "extended": false,
+    "params": {
+      "C": 1.0,
+      "solver": "lbfgs",
+      "l1_ratio": 0.0,
+      "max_iter": 500
+    }
+  },
+  "imbalance_decision_tree_8bf26c3ea1": {
+    "algorithm": "decision_tree",
+    "stage": "imbalance",
+    "balance": "random_oversampling",
+    "feature_set": "FS01",
+    "extended": false,
+    "params": {
+      "criterion": "gini",
+      "max_depth": 10,
+      "min_samples_leaf": 20
+    }
+  },
+  "tuning_logistic_regression_8b38afee16": {
+    "algorithm": "logistic_regression",
+    "stage": "tuning",
+    "balance": "original",
+    "feature_set": "FS01",
+    "extended": false,
+    "params": {
+      "C": 0.01,
+      "solver": "lbfgs",
+      "l1_ratio": 0.0,
+      "max_iter": 500
+    }
+  },
+  "tuning_logistic_regression_5c870dd1fc": {
+    "algorithm": "logistic_regression",
+    "stage": "tuning",
+    "balance": "original",
+    "feature_set": "FS01",
+    "extended": false,
+    "params": {
+      "C": 0.1,
+      "solver": "lbfgs",
+      "l1_ratio": 0.0,
+      "max_iter": 500
+    }
+  },
+  "tuning_logistic_regression_80c75bb339": {
+    "algorithm": "logistic_regression",
+    "stage": "tuning",
+    "balance": "original",
+    "feature_set": "FS01",
+    "extended": false,
+    "params": {
+      "C": 1.0,
+      "solver": "lbfgs",
+      "l1_ratio": 0.0,
+      "max_iter": 500
+    }
+  },
+  "tuning_logistic_regression_0011d46910": {
+    "algorithm": "logistic_regression",
+    "stage": "tuning",
+    "balance": "original",
+    "feature_set": "FS01",
+    "extended": false,
+    "params": {
+      "C": 10.0,
+      "solver": "lbfgs",
+      "l1_ratio": 0.0,
+      "max_iter": 500
+    }
+  },
+  "tuning_logistic_regression_e9f8542e94": {
+    "algorithm": "logistic_regression",
+    "stage": "tuning",
+    "balance": "original",
+    "feature_set": "FS01",
+    "extended": false,
+    "params": {
+      "C": 0.1,
+      "solver": "liblinear",
+      "l1_ratio": 1.0,
+      "max_iter": 500
+    }
+  },
+  "tuning_logistic_regression_a95b7e56a3": {
+    "algorithm": "logistic_regression",
+    "stage": "tuning",
+    "balance": "original",
+    "feature_set": "FS01",
+    "extended": false,
+    "params": {
+      "C": 1.0,
+      "solver": "liblinear",
+      "l1_ratio": 1.0,
+      "max_iter": 500
+    }
+  },
+  "tuning_decision_tree_a0329a0648": {
+    "algorithm": "decision_tree",
+    "stage": "tuning",
+    "balance": "class_weight",
+    "feature_set": "FS01",
+    "extended": false,
+    "params": {
+      "criterion": "gini",
+      "max_depth": 7,
+      "min_samples_leaf": 25,
+      "min_samples_split": 50
+    }
+  },
+  "tuning_decision_tree_45898cd6f1": {
+    "algorithm": "decision_tree",
+    "stage": "tuning",
+    "balance": "class_weight",
+    "feature_set": "FS01",
+    "extended": false,
+    "params": {
+      "criterion": "gini",
+      "max_depth": 12,
+      "min_samples_leaf": 25,
+      "min_samples_split": 50
+    }
+  },
+  "tuning_decision_tree_a882ac719b": {
+    "algorithm": "decision_tree",
+    "stage": "tuning",
+    "balance": "class_weight",
+    "feature_set": "FS01",
+    "extended": false,
+    "params": {
+      "criterion": "entropy",
+      "max_depth": 14,
+      "min_samples_leaf": 45,
+      "min_samples_split": 90
+    }
+  },
+  "tuning_random_forest_e9c3b547a8": {
+    "algorithm": "random_forest",
+    "stage": "tuning",
+    "balance": "original",
+    "feature_set": "FS01",
+    "extended": false,
+    "params": {
+      "n_estimators": 48,
+      "max_depth": 10,
+      "min_samples_leaf": 16,
+      "max_features": "sqrt",
+      "n_jobs": 4
+    }
+  },
+  "tuning_random_forest_84bdaa6286": {
+    "algorithm": "random_forest",
+    "stage": "tuning",
+    "balance": "original",
+    "feature_set": "FS01",
+    "extended": false,
+    "params": {
+      "n_estimators": 64,
+      "max_depth": 17,
+      "min_samples_leaf": 18,
+      "max_features": 0.45,
+      "n_jobs": 4
+    }
+  },
+  "tuning_gaussian_nb_23a00b21ba": {
+    "algorithm": "gaussian_nb",
+    "stage": "tuning",
+    "balance": "original",
+    "feature_set": "FS01",
+    "extended": false,
+    "params": {
+      "var_smoothing": 1e-11
+    }
+  },
+  "tuning_gaussian_nb_334fe78419": {
+    "algorithm": "gaussian_nb",
+    "stage": "tuning",
+    "balance": "original",
+    "feature_set": "FS01",
+    "extended": false,
+    "params": {
+      "var_smoothing": 1e-09
+    }
+  },
+  "tuning_gaussian_nb_669f18bed7": {
+    "algorithm": "gaussian_nb",
+    "stage": "tuning",
+    "balance": "original",
+    "feature_set": "FS01",
+    "extended": false,
+    "params": {
+      "var_smoothing": 1e-07
+    }
+  },
+  "tuning_gaussian_nb_5bb252ce37": {
+    "algorithm": "gaussian_nb",
+    "stage": "tuning",
+    "balance": "original",
+    "feature_set": "FS01",
+    "extended": false,
+    "params": {
+      "var_smoothing": 1e-05
+    }
+  },
+  "tuning_gaussian_nb_532abe5284": {
+    "algorithm": "gaussian_nb",
+    "stage": "tuning",
+    "balance": "original",
+    "feature_set": "FS01",
+    "extended": false,
+    "params": {
+      "var_smoothing": 0.001
+    }
+  },
+  "feature_set_logistic_regression_8c9e549848": {
+    "algorithm": "logistic_regression",
+    "stage": "feature_set",
+    "balance": "original",
+    "feature_set": "FS02",
+    "extended": false,
+    "params": {
+      "C": 10.0,
+      "solver": "lbfgs",
+      "l1_ratio": 0.0,
+      "max_iter": 500
+    }
+  },
+  "feature_set_logistic_regression_fb140447ac": {
+    "algorithm": "logistic_regression",
+    "stage": "feature_set",
+    "balance": "original",
+    "feature_set": "FS03",
+    "extended": false,
+    "params": {
+      "C": 10.0,
+      "solver": "lbfgs",
+      "l1_ratio": 0.0,
+      "max_iter": 500
+    }
+  },
+  "feature_set_logistic_regression_e9100dae1d": {
+    "algorithm": "logistic_regression",
+    "stage": "feature_set",
+    "balance": "original",
+    "feature_set": "FS04",
+    "extended": false,
+    "params": {
+      "C": 10.0,
+      "solver": "lbfgs",
+      "l1_ratio": 0.0,
+      "max_iter": 500
+    }
+  },
+  "feature_engineering_logistic_regression_c953525b85": {
+    "algorithm": "logistic_regression",
+    "stage": "feature_engineering",
+    "balance": "original",
+    "feature_set": "FS01",
+    "extended": true,
+    "params": {
+      "C": 10.0,
+      "solver": "lbfgs",
+      "l1_ratio": 0.0,
+      "max_iter": 500
+    }
+  }
+}

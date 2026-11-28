@@ -1,0 +1,12 @@
+﻿analysis,status,detail
+Testing,Hoàn thành,"5 pipeline; ngưỡng Validation đã khóa, Dummy mặc định"
+Bootstrap,Hoàn thành,500 lần i.i.d.; seed 42; không trọng số
+Lỗi và nhóm đối tượng,Hoàn thành,"Random Forest; mã ẩn danh, phân tầng mô tả"
+Ablation và độ nhạy,Kế thừa,CV/Validation từ Stage 7; không huấn luyện lại
+What-if,Hoàn thành,21 hồ sơ giả định; hỗ trợ lân cận Training
+Permutation Importance,Hoàn thành,"5.000 dòng phân tầng, 5 lần lặp, seed 42"
+Tree SHAP,Hoàn thành,"1.000 mẫu toàn cục, 4 ví dụ cục bộ, nền tần suất đường đi từ Training"
+Calibration,Hoàn thành,Brier và 10 khoảng; không thay đổi điểm mô hình
+Nghiên cứu đối chiếu,Hoàn thành,3 bài gốc đọc và kiểm tra DOI
+Đánh giá theo thiết kế BRFSS,Chưa thực hiện,"Thống kê hiện tại không trọng số, bootstrap i.i.d."
+Hiệu chỉnh mới hoặc đánh giá ngoài mẫu BRFSS,Chưa thực hiện,Cần dữ liệu độc lập và giao thức riêng

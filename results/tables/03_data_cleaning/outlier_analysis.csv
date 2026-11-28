@@ -1,0 +1,4 @@
+﻿variable,unit,n_nonmissing,q1,q3,iqr,iqr_lower,iqr_upper,documented_min,documented_max,observed_min,observed_max,flagged_low,flagged_high,flagged,flagged_pct,action
+BMI,kg/m²,400600,24.12,31.62,7.5,12.870000000000001,42.870000000000005,0.01,99.99,12.0,99.84,66,13219,13285,3.31627558662007,Giữ giá trị; ngưỡng IQR chỉ để mô tả
+PHYSHLTH,ngày,431534,0.0,4.0,4.0,-6.0,10.0,0.0,30.0,0.0,30.0,0,62132,62132,14.397938517011406,Giữ giá trị; ngưỡng IQR chỉ để mô tả
+MENTHLTH,ngày,434259,0.0,5.0,5.0,-7.5,12.5,0.0,30.0,0.0,30.0,0,59597,59597,13.723837617642927,Giữ giá trị; ngưỡng IQR chỉ để mô tả

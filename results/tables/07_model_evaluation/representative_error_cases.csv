@@ -1,0 +1,9 @@
+﻿case_id,error_group,selection,score,cutoff_distance,label,prediction,missing_features,BMI_group,age_group,general_health,interpretation_limit
+E028949,FP,Điểm bất đồng mạnh với nhãn,0.7139859474331879,0.477704730031259,0,1,0,"30–<99,99",70–74,Kém,Lỗi so với tự báo cáo; nguyên nhân thực tế chưa xác định.
+E052618,FP,Gần ngưỡng,0.23630647748914504,2.526008721615014e-05,0,1,0,"<18,5",65–69,Tốt,Sai khác nhỏ về điểm hoặc ngưỡng có thể đảo nhãn dự đoán.
+E050377,FP,Nhiều ô thiếu,0.31472829407131925,0.07844707666939035,0,1,9,Thiếu,,Khá,Mô hình dùng giá trị điền hoặc chỉ báo; tác động riêng của thiếu chưa xác định.
+E011040,FN,Điểm bất đồng mạnh với nhãn,0.005039123659294774,0.23124209374263413,1,0,1,"<18,5",18–24,Xuất sắc,Lỗi so với tự báo cáo; nguyên nhân thực tế chưa xác định.
+E037771,FN,Gần ngưỡng,0.23592429053692257,0.000356926865006324,1,0,0,"30–<99,99",45–49,Tốt,Sai khác nhỏ về điểm hoặc ngưỡng có thể đảo nhãn dự đoán.
+E060861,FN,Nhiều ô thiếu,0.19044841464123854,0.04583280276069035,1,0,8,Thiếu,,Tốt,Mô hình dùng giá trị điền hoặc chỉ báo; tác động riêng của thiếu chưa xác định.
+E041960,FP,"Cặp khác nhãn, cùng bộ 16 biến",0.29095500052658185,0.05467378312465296,0,1,0,"30–<99,99",70–74,Tốt,Hai dòng có bộ giá trị và mẫu thiếu giống nhau.
+E013258,TP,"Cặp khác nhãn, cùng bộ 16 biến",0.29095500052658185,0.05467378312465296,1,1,0,"30–<99,99",70–74,Tốt,Nhãn tự báo cáo khác nhau; điểm mô hình giống nhau.

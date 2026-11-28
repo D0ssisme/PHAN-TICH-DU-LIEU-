@@ -1,0 +1,1661 @@
+﻿variable,code,codebook_label,status
+_STATE,1,Alabama,Giá trị hợp lệ
+_STATE,2,Alaska,Giá trị hợp lệ
+_STATE,4,Arizona,Giá trị hợp lệ
+_STATE,5,Arkansas,Giá trị hợp lệ
+_STATE,6,California,Giá trị hợp lệ
+_STATE,8,Colorado,Giá trị hợp lệ
+_STATE,9,Connecticut,Giá trị hợp lệ
+_STATE,10,Delaware,Giá trị hợp lệ
+_STATE,11,District of Columbia,Giá trị hợp lệ
+_STATE,12,Florida,Giá trị hợp lệ
+_STATE,13,Georgia,Giá trị hợp lệ
+_STATE,15,Hawaii,Giá trị hợp lệ
+_STATE,16,Idaho,Giá trị hợp lệ
+_STATE,17,Illinois,Giá trị hợp lệ
+_STATE,18,Indiana,Giá trị hợp lệ
+_STATE,19,Iowa,Giá trị hợp lệ
+_STATE,20,Kansas,Giá trị hợp lệ
+_STATE,21,Kentucky,Giá trị hợp lệ
+_STATE,22,Louisiana,Giá trị hợp lệ
+_STATE,23,Maine,Giá trị hợp lệ
+_STATE,24,Maryland,Giá trị hợp lệ
+_STATE,25,Massachusetts,Giá trị hợp lệ
+_STATE,26,Michigan,Giá trị hợp lệ
+_STATE,27,Minnesota,Giá trị hợp lệ
+_STATE,28,Mississippi,Giá trị hợp lệ
+_STATE,29,Missouri,Giá trị hợp lệ
+_STATE,30,Montana,Giá trị hợp lệ
+_STATE,31,Nebraska,Giá trị hợp lệ
+_STATE,32,Nevada,Giá trị hợp lệ
+_STATE,33,New Hampshire,Giá trị hợp lệ
+_STATE,34,New Jersey,Giá trị hợp lệ
+_STATE,35,New Mexico,Giá trị hợp lệ
+_STATE,36,New York,Giá trị hợp lệ
+_STATE,37,North Carolina,Giá trị hợp lệ
+_STATE,38,North Dakota,Giá trị hợp lệ
+_STATE,39,Ohio,Giá trị hợp lệ
+_STATE,40,Oklahoma,Giá trị hợp lệ
+_STATE,41,Oregon,Giá trị hợp lệ
+_STATE,42,Pennsylvania,Giá trị hợp lệ
+_STATE,44,Rhode Island,Giá trị hợp lệ
+_STATE,45,South Carolina,Giá trị hợp lệ
+_STATE,46,South Dakota,Giá trị hợp lệ
+_STATE,48,Texas,Giá trị hợp lệ
+_STATE,49,Utah,Giá trị hợp lệ
+_STATE,50,Vermont,Giá trị hợp lệ
+_STATE,51,Virginia,Giá trị hợp lệ
+_STATE,53,Washington,Giá trị hợp lệ
+_STATE,54,West Virginia,Giá trị hợp lệ
+_STATE,55,Wisconsin,Giá trị hợp lệ
+_STATE,56,Wyoming,Giá trị hợp lệ
+_STATE,66,Guam,Giá trị hợp lệ
+_STATE,72,Puerto Rico,Giá trị hợp lệ
+_STATE,78,Virgin Islands,Giá trị hợp lệ
+FMONTH,1,January,Giá trị hợp lệ
+FMONTH,2,February,Giá trị hợp lệ
+FMONTH,3,March,Giá trị hợp lệ
+FMONTH,4,April,Giá trị hợp lệ
+FMONTH,5,May,Giá trị hợp lệ
+FMONTH,6,June,Giá trị hợp lệ
+FMONTH,7,July,Giá trị hợp lệ
+FMONTH,8,August,Giá trị hợp lệ
+FMONTH,9,September,Giá trị hợp lệ
+FMONTH,10,October,Giá trị hợp lệ
+FMONTH,11,November,Giá trị hợp lệ
+FMONTH,12,December,Giá trị hợp lệ
+IDATE,HIDDEN,"Data not displayed Notes: Due to the nature of the data or the size of the table for display, this information is not printed for this report",Giá trị hợp lệ
+IMONTH,1,January,Giá trị hợp lệ
+IMONTH,2,February,Giá trị hợp lệ
+IMONTH,3,March,Giá trị hợp lệ
+IMONTH,4,April,Giá trị hợp lệ
+IMONTH,5,May,Giá trị hợp lệ
+IMONTH,6,June,Giá trị hợp lệ
+IMONTH,7,July,Giá trị hợp lệ
+IMONTH,8,August,Giá trị hợp lệ
+IMONTH,9,September,Giá trị hợp lệ
+IMONTH,10,October,Giá trị hợp lệ
+IMONTH,11,November,Giá trị hợp lệ
+IMONTH,12,December,Giá trị hợp lệ
+IMONTH,BLANK,,Ô trống theo Codebook
+IDAY,1,Interview Day,Giá trị hợp lệ
+IDAY,2,,Giá trị hợp lệ
+IDAY,3,,Giá trị hợp lệ
+IDAY,4,,Giá trị hợp lệ
+IDAY,5,,Giá trị hợp lệ
+IDAY,6,,Giá trị hợp lệ
+IDAY,7,,Giá trị hợp lệ
+IDAY,8,,Giá trị hợp lệ
+IDAY,9,,Giá trị hợp lệ
+IDAY,10,,Giá trị hợp lệ
+IDAY,11,,Giá trị hợp lệ
+IDAY,12,,Giá trị hợp lệ
+IDAY,13,,Giá trị hợp lệ
+IDAY,14,,Giá trị hợp lệ
+IDAY,15,,Giá trị hợp lệ
+IDAY,16,,Giá trị hợp lệ
+IDAY,17,,Giá trị hợp lệ
+IDAY,18,,Giá trị hợp lệ
+IDAY,19,,Giá trị hợp lệ
+IDAY,20,,Giá trị hợp lệ
+IDAY,21,,Giá trị hợp lệ
+IDAY,22,,Giá trị hợp lệ
+IDAY,23,,Giá trị hợp lệ
+IDAY,24,,Giá trị hợp lệ
+IDAY,25,,Giá trị hợp lệ
+IDAY,26,,Giá trị hợp lệ
+IDAY,27,,Giá trị hợp lệ
+IDAY,28,,Giá trị hợp lệ
+IDAY,29,,Giá trị hợp lệ
+IDAY,30,,Giá trị hợp lệ
+IDAY,31,,Giá trị hợp lệ
+IDAY,BLANK,,Ô trống theo Codebook
+IYEAR,2024,,Giá trị hợp lệ
+IYEAR,2025,,Giá trị hợp lệ
+DISPCODE,1100,Completed Interview,Giá trị hợp lệ
+DISPCODE,1200,Partial Complete Interview,Giá trị hợp lệ
+SEQNO,HIDDEN,Data not displayed,Giá trị hợp lệ
+_PSU,HIDDEN,"Data not displayed Notes: Value should be unique for a state for a year. Due to the nature of the data or the size of the table for display, this information is not printed for this report",Giá trị hợp lệ
+CTELENM1,1,"Yes — Go to LL.02, PVTRESD1",Giá trị hợp lệ
+CTELENM1,BLANK,Missing Notes: QSTVER > = 20,Ô trống theo Codebook
+PVTRESD1,1,"Yes — Go to LL.04, STATERE1",Giá trị hợp lệ
+PVTRESD1,2,"No — Go to LL.03, COLGHOUS",Giá trị hợp lệ
+PVTRESD1,BLANK,Missing Notes: QSTVER >= 20,Ô trống theo Codebook
+COLGHOUS,1,"Yes — Go to LL.04, STATERE1",Giá trị hợp lệ
+COLGHOUS,BLANK,"Missing Notes: QSTVER >= 20; or LL.02, PVTRESD1, is coded 1",Ô trống theo Codebook
+STATERE1,1,"Yes — Go to LL.05, CELPHON1",Giá trị hợp lệ
+STATERE1,BLANK,Not asked or Missing Notes: QSTVER >= 20,Ô trống theo Codebook
+CELPHON1,2,"Not a cell phone — Go to LL.06, LADULT1",Giá trị hợp lệ
+CELPHON1,BLANK,Missing or Cell Phone Interview Notes: QSTVER >= 20,Ô trống theo Codebook
+LADULT1,1,"Yes — If LL.03, COLGHOUS, is 1 go to LL.09, LANDSEX3; else go to LL.07, NUMADULT",Giá trị hợp lệ
+LADULT1,2,"No — If LL.03, COLGHOUS, is 1 Terminate Phone Call, else go to LL.07, NUMADULT",Giá trị hợp lệ
+LADULT1,BLANK,Not asked or Missing Notes: QSTVER >= 20,Ô trống theo Codebook
+NUMADULT,1,"Number of adults in the household — Go to LL.09, LANDSEX3",Giá trị hợp lệ
+NUMADULT,2,"Number of adults in the household — Go to LL.08, RESPSLC1",Giá trị hợp lệ
+NUMADULT,3,"Number of adults in the household — Go to LL.08, RESPSLC1",Giá trị hợp lệ
+NUMADULT,4,"Number of adults in the household — Go to LL.08, RESPSLC1",Giá trị hợp lệ
+NUMADULT,5,"Number of adults in the household — Go to LL.08, RESPSLC1",Giá trị hợp lệ
+NUMADULT,6 - 99,"6 or more — Go to LL.08, RESPSLC1",Giá trị hợp lệ
+NUMADULT,BLANK,Missing Notes: QSTVER >= 20,Ô trống theo Codebook
+RESPSLC1,1,Yes,Giá trị hợp lệ
+RESPSLC1,2,No — Ask for correct respondent,Giá trị hợp lệ
+RESPSLC1,BLANK,"Not asked or Missing Notes: QSTVER >= 20; or if LL.07, NUMADULT, is equal to 1",Ô trống theo Codebook
+LANDSEX3,1,Male,Giá trị hợp lệ
+LANDSEX3,2,Female,Giá trị hợp lệ
+LANDSEX3,7,Don’t know/Not Sure,Mã đặc biệt
+LANDSEX3,9,Refused,Mã đặc biệt
+LANDSEX3,BLANK,Not asked or Missing Notes: QSTVER >= 20,Ô trống theo Codebook
+SAFETIME,1,"Yes — Go to CP.02, CTELNUM1",Giá trị hợp lệ
+SAFETIME,BLANK,Not asked or Missing Notes: QSTVER < 20,Ô trống theo Codebook
+CTELNUM1,1,"Yes — Go to CP.03, CELLFON5",Giá trị hợp lệ
+CTELNUM1,BLANK,Not asked or Missing Notes: QSTVER < = 20,Ô trống theo Codebook
+CELLFON5,1,"Yes — Go to CP.04, CADULT1",Giá trị hợp lệ
+CELLFON5,BLANK,"Not asked or Missing Notes: QSTVER < 20; or CP.02, CTELNUM1, is coded 2",Ô trống theo Codebook
+CADULT1,1,"Yes — Go to CP.05, CELLSEX3",Giá trị hợp lệ
+CADULT1,BLANK,"Not asked or Missing Notes: QSTVER < 20; or CP.03, CELLLFON5, is coded 2",Ô trống theo Codebook
+CELLSEX3,1,"Male — Go to CP.07, PVTRESD3",Giá trị hợp lệ
+CELLSEX3,2,"Female — Go to CP.07, PVTRESD3",Giá trị hợp lệ
+CELLSEX3,7,Don’t know/Not Sure,Mã đặc biệt
+CELLSEX3,9,Refused,Mã đặc biệt
+CELLSEX3,BLANK,"Not asked or Missing Notes: QSTVER < 20; or CP.04, CADULT1, is coded 2",Ô trống theo Codebook
+PVTRESD3,1,"Yes — Go to CP.09, CSTATE1",Giá trị hợp lệ
+PVTRESD3,2,"No — Go to CP.08, CCLGHOUS",Giá trị hợp lệ
+PVTRESD3,BLANK,Not asked or Missing Notes: QSTVER < 20,Ô trống theo Codebook
+CCLGHOUS,1,"Yes — Go to CP.09, CSTATE1",Giá trị hợp lệ
+CCLGHOUS,BLANK,"Missing Notes: QSTVER < 20; or CP.07, PVTRESD3, is coded 1",Ô trống theo Codebook
+CSTATE1,1,"Yes — Go to CP.11, LANDLINE",Giá trị hợp lệ
+CSTATE1,2,"No — Go to CP.10, RSPSTAT1",Giá trị hợp lệ
+CSTATE1,BLANK,"Not asked or Missing Notes: QSTVER < 20; or CP.08, CCLGHOUS, is coded 2",Ô trống theo Codebook
+LANDLINE,1,Yes,Giá trị hợp lệ
+LANDLINE,2,No,Giá trị hợp lệ
+LANDLINE,7,Don’t know/Not sure,Mã đặc biệt
+LANDLINE,9,Refused,Mã đặc biệt
+LANDLINE,BLANK,"Not asked or Missing Notes: QSTVER < 20; or CP.10, RSPSTAT1, is coded 77 or 99",Ô trống theo Codebook
+HHADULT,0,,Giá trị hợp lệ
+HHADULT,1 - 76,Number of adults,Giá trị hợp lệ
+HHADULT,88,,Giá trị hợp lệ
+HHADULT,77,Don’t know/Not sure,Mã đặc biệt
+HHADULT,99,Refused,Mã đặc biệt
+HHADULT,BLANK,"Not asked or Missing Notes: QSTVER < 20; or CP.10, RSPSTAT1, is coded 77 or 99",Ô trống theo Codebook
+SEXVAR,1,Male — Code=1 if LANDSEX3=1 or CELLSEX3=1,Giá trị hợp lệ
+SEXVAR,2,Female — Code=2 if LANDSEX3=2 or CELLSEX3=2,Giá trị hợp lệ
+GENHLTH,1,Excellent,Giá trị hợp lệ
+GENHLTH,2,Very good,Giá trị hợp lệ
+GENHLTH,3,Good,Giá trị hợp lệ
+GENHLTH,4,Fair,Giá trị hợp lệ
+GENHLTH,5,Poor,Giá trị hợp lệ
+GENHLTH,7,Don’t know/Not Sure,Mã đặc biệt
+GENHLTH,9,Refused,Mã đặc biệt
+GENHLTH,BLANK,Not asked or Missing,Ô trống theo Codebook
+PHYSHLTH,1 - 30,Number of days,Giá trị hợp lệ
+PHYSHLTH,88,None,Giá trị hợp lệ
+PHYSHLTH,77,Don’t know/Not sure,Mã đặc biệt
+PHYSHLTH,99,Refused,Mã đặc biệt
+PHYSHLTH,BLANK,Not asked or Missing,Ô trống theo Codebook
+MENTHLTH,1 - 30,Number of days Notes: _ _ Number of days,Giá trị hợp lệ
+MENTHLTH,88,None,Giá trị hợp lệ
+MENTHLTH,77,Don’t know/Not sure,Mã đặc biệt
+MENTHLTH,99,Refused,Mã đặc biệt
+MENTHLTH,BLANK,Not asked or Missing,Ô trống theo Codebook
+POORHLTH,1 - 30,Number of days Notes: _ _ Number of days,Giá trị hợp lệ
+POORHLTH,88,None,Giá trị hợp lệ
+POORHLTH,77,Don’t know/Not sure,Mã đặc biệt
+POORHLTH,99,Refused,Mã đặc biệt
+POORHLTH,BLANK,"Not asked or Missing Notes: Section 02.01, PHYSHLTH, is 88 and Section 2.02, MENTHLTH, is 88",Ô trống theo Codebook
+PRIMINS2,1,A plan purchased through an employer or union (including plans purchased through another person — s employer),Giá trị hợp lệ
+PRIMINS2,2,A private nongovernmental plan that you or another family member buys on your own,Giá trị hợp lệ
+PRIMINS2,3,Medicare,Giá trị hợp lệ
+PRIMINS2,4,Medigap,Giá trị hợp lệ
+PRIMINS2,5,Medicaid,Giá trị hợp lệ
+PRIMINS2,6,Children — s Health Insurance Program (CHIP),Giá trị hợp lệ
+PRIMINS2,7,Military related health care: TRICARE (CHAMPUS) / VA health care / CHAMP- VA,Giá trị hợp lệ
+PRIMINS2,8,Indian Health Service,Giá trị hợp lệ
+PRIMINS2,9,State sponsored health plan,Giá trị hợp lệ
+PRIMINS2,10,Other government program,Giá trị hợp lệ
+PRIMINS2,88,No coverage of any type,Giá trị hợp lệ
+PRIMINS2,77,Don’t know/Not Sure,Mã đặc biệt
+PRIMINS2,99,Refused,Mã đặc biệt
+PRIMINS2,BLANK,Not asked or Missing,Ô trống theo Codebook
+PERSDOC3,1,"Yes, only one",Giá trị hợp lệ
+PERSDOC3,2,More than one,Giá trị hợp lệ
+PERSDOC3,3,No,Giá trị hợp lệ
+PERSDOC3,7,Don’t know/Not Sure,Mã đặc biệt
+PERSDOC3,9,Refused,Mã đặc biệt
+PERSDOC3,BLANK,Not asked or Missing,Ô trống theo Codebook
+MEDCOST1,1,Yes,Giá trị hợp lệ
+MEDCOST1,2,No,Giá trị hợp lệ
+MEDCOST1,7,Don’t know/Not sure,Mã đặc biệt
+MEDCOST1,9,Refused,Mã đặc biệt
+MEDCOST1,BLANK,Not asked or Missing,Ô trống theo Codebook
+CHECKUP1,1,Within past year (anytime less than 12 months ago),Giá trị hợp lệ
+CHECKUP1,2,Within past 2 years (1 year but less than 2 years ago),Giá trị hợp lệ
+CHECKUP1,3,Within past 5 years (2 years but less than 5 years ago),Giá trị hợp lệ
+CHECKUP1,4,5 or more years ago,Giá trị hợp lệ
+CHECKUP1,7,Don’t know/Not sure,Mã đặc biệt
+CHECKUP1,8,Never,Giá trị hợp lệ
+CHECKUP1,9,Refused,Mã đặc biệt
+CHECKUP1,BLANK,Not asked or Missing,Ô trống theo Codebook
+EXERANY2,1,Yes,Giá trị hợp lệ
+EXERANY2,2,No,Giá trị hợp lệ
+EXERANY2,7,Don’t know/Not Sure,Mã đặc biệt
+EXERANY2,9,Refused,Mã đặc biệt
+EXERANY2,BLANK,Not asked or Missing,Ô trống theo Codebook
+LASTDEN4,1,Within the past year (anytime < 12 months ago),Giá trị hợp lệ
+LASTDEN4,2,Within the past 2 years (1 year but < 2 years ago),Giá trị hợp lệ
+LASTDEN4,3,Within the past 5 years (2 years but < 5 years ago),Giá trị hợp lệ
+LASTDEN4,4,5 or more years ago,Giá trị hợp lệ
+LASTDEN4,7,Don’t know/Not sure,Mã đặc biệt
+LASTDEN4,8,Never,Giá trị hợp lệ
+LASTDEN4,9,Refused,Mã đặc biệt
+LASTDEN4,BLANK,Missing,Ô trống theo Codebook
+RMVTETH4,1,1 to 5,Giá trị hợp lệ
+RMVTETH4,2,"6 or more, but not all",Giá trị hợp lệ
+RMVTETH4,3,All,Giá trị hợp lệ
+RMVTETH4,7,Don’t know/Not sure,Mã đặc biệt
+RMVTETH4,8,None,Giá trị hợp lệ
+RMVTETH4,9,Refused,Mã đặc biệt
+RMVTETH4,BLANK,Not asked or Missing,Ô trống theo Codebook
+CVDINFR4,1,Yes,Giá trị hợp lệ
+CVDINFR4,2,No,Giá trị hợp lệ
+CVDINFR4,7,Don’t know/Not sure,Mã đặc biệt
+CVDINFR4,9,Refused,Mã đặc biệt
+CVDINFR4,BLANK,Not asked or Missing,Ô trống theo Codebook
+CVDCRHD4,1,Yes,Giá trị hợp lệ
+CVDCRHD4,2,No,Giá trị hợp lệ
+CVDCRHD4,7,Don’t know/Not sure,Mã đặc biệt
+CVDCRHD4,9,Refused,Mã đặc biệt
+CVDCRHD4,BLANK,Not asked or Missing,Ô trống theo Codebook
+CVDSTRK3,1,Yes,Giá trị hợp lệ
+CVDSTRK3,2,No,Giá trị hợp lệ
+CVDSTRK3,7,Don’t know/Not sure,Mã đặc biệt
+CVDSTRK3,9,Refused,Mã đặc biệt
+CVDSTRK3,BLANK,Not asked or Missing,Ô trống theo Codebook
+ASTHMA3,1,Yes,Giá trị hợp lệ
+ASTHMA3,2,No — Go to Section 06.06 CHCSCNC1,Giá trị hợp lệ
+ASTHMA3,7,Don’t know/Not Sure — Go to Section 06.06 CHCSCNC1,Mã đặc biệt
+ASTHMA3,9,Refused — Go to Section 06.06 CHCSCNC1,Mã đặc biệt
+ASTHMA3,BLANK,Not asked or Missing,Ô trống theo Codebook
+ASTHNOW,1,Yes,Giá trị hợp lệ
+ASTHNOW,2,No,Giá trị hợp lệ
+ASTHNOW,7,Don’t know/Not Sure,Mã đặc biệt
+ASTHNOW,9,Refused,Mã đặc biệt
+ASTHNOW,BLANK,"Not asked or Missing Notes: Section 06.04, ASTHMA3 is coded 2, 7, 9, or Missing",Ô trống theo Codebook
+CHCSCNC1,1,Yes,Giá trị hợp lệ
+CHCSCNC1,2,No,Giá trị hợp lệ
+CHCSCNC1,7,Don’t know / Not sure,Mã đặc biệt
+CHCSCNC1,9,Refused,Mã đặc biệt
+CHCSCNC1,BLANK,Not asked or Missing,Ô trống theo Codebook
+CHCOCNC1,1,Yes,Giá trị hợp lệ
+CHCOCNC1,2,No,Giá trị hợp lệ
+CHCOCNC1,7,Don’t know / Not sure,Mã đặc biệt
+CHCOCNC1,9,Refused,Mã đặc biệt
+CHCOCNC1,BLANK,Not asked or Missing,Ô trống theo Codebook
+CHCCOPD3,1,Yes,Giá trị hợp lệ
+CHCCOPD3,2,No,Giá trị hợp lệ
+CHCCOPD3,7,Don’t know / Not sure,Mã đặc biệt
+CHCCOPD3,9,Refused,Mã đặc biệt
+CHCCOPD3,BLANK,Not asked or Missing,Ô trống theo Codebook
+ADDEPEV3,1,Yes,Giá trị hợp lệ
+ADDEPEV3,2,No,Giá trị hợp lệ
+ADDEPEV3,7,Don’t know/Not sure,Mã đặc biệt
+ADDEPEV3,9,Refused,Mã đặc biệt
+ADDEPEV3,BLANK,Not asked or Missing,Ô trống theo Codebook
+CHCKDNY2,1,Yes,Giá trị hợp lệ
+CHCKDNY2,2,No,Giá trị hợp lệ
+CHCKDNY2,7,Don’t know / Not sure,Mã đặc biệt
+CHCKDNY2,9,Refused,Mã đặc biệt
+CHCKDNY2,BLANK,Not asked or Missing,Ô trống theo Codebook
+HAVARTH4,1,Yes,Giá trị hợp lệ
+HAVARTH4,2,No,Giá trị hợp lệ
+HAVARTH4,7,Don’t know/Not Sure,Mã đặc biệt
+HAVARTH4,9,Refused,Mã đặc biệt
+HAVARTH4,BLANK,Not asked or Missing,Ô trống theo Codebook
+DIABETE4,1,Yes,Giá trị hợp lệ
+DIABETE4,2,"Yes, but female told only during pregnancy — Go to Section 07.01 AGE",Giá trị hợp lệ
+DIABETE4,3,No — Go to Section 07.01 AGE,Giá trị hợp lệ
+DIABETE4,4,"No, pre-diabetes or borderline diabetes — Go to Section 07.01 AGE",Giá trị hợp lệ
+DIABETE4,7,Don’t know/Not Sure — Go to Section 07.01 AGE,Mã đặc biệt
+DIABETE4,9,Refused — Go to Section 07.01 AGE,Mã đặc biệt
+DIABETE4,BLANK,Not asked or Missing,Ô trống theo Codebook
+DIABAGE4,1 - 97,"Age in years [97 = 97 and older] Notes: _ _ Code age in years, 97 = 97 or older",Giá trị hợp lệ
+DIABAGE4,98,Don’t know/Not sure,Mã đặc biệt
+DIABAGE4,99,Refused,Mã đặc biệt
+DIABAGE4,BLANK,"Not asked or Missing Notes: Section 06.12, DIABETE4, is coded 2, 3, 4, 7, 9, or Missing",Ô trống theo Codebook
+MARITAL,1,Married,Giá trị hợp lệ
+MARITAL,2,Divorced,Giá trị hợp lệ
+MARITAL,3,Widowed,Giá trị hợp lệ
+MARITAL,4,Separated,Giá trị hợp lệ
+MARITAL,5,Never married,Giá trị hợp lệ
+MARITAL,6,A member of an unmarried couple,Giá trị hợp lệ
+MARITAL,9,Refused,Mã đặc biệt
+MARITAL,BLANK,Not asked or Missing,Ô trống theo Codebook
+EDUCA,1,Never attended school or only kindergarten,Giá trị hợp lệ
+EDUCA,2,Grades 1 through 8 (Elementary),Giá trị hợp lệ
+EDUCA,3,Grades 9 through 11 (Some high school),Giá trị hợp lệ
+EDUCA,4,Grade 12 or GED (High school graduate),Giá trị hợp lệ
+EDUCA,5,College 1 year to 3 years (Some college or technical school),Giá trị hợp lệ
+EDUCA,6,College 4 years or more (College graduate),Giá trị hợp lệ
+EDUCA,9,Refused,Mã đặc biệt
+EDUCA,BLANK,Not asked or Missing,Ô trống theo Codebook
+RENTHOM1,1,Own,Giá trị hợp lệ
+RENTHOM1,2,Rent,Giá trị hợp lệ
+RENTHOM1,3,Other arrangement,Giá trị hợp lệ
+RENTHOM1,7,Don’t know/Not Sure,Mã đặc biệt
+RENTHOM1,9,Refused,Mã đặc biệt
+RENTHOM1,BLANK,Not asked or Missing,Ô trống theo Codebook
+NUMHHOL4,1,Yes,Giá trị hợp lệ
+NUMHHOL4,2,No — Go to Section 07.11 CPDEMO1C,Giá trị hợp lệ
+NUMHHOL4,7,Don’t know/Not sure — Go to Section 07.11 CPDEMO1C,Mã đặc biệt
+NUMHHOL4,9,Refused — Go to Section 07.11 CPDEMO1C,Mã đặc biệt
+NUMHHOL4,BLANK,Not asked or Missing Notes: QSTVER >= 20,Ô trống theo Codebook
+NUMPHON4,1 - 5,Residential telephone number(s),Giá trị hợp lệ
+NUMPHON4,6,Residential telephone numbers Notes: 6 = 6 or more,Giá trị hợp lệ
+NUMPHON4,7,Don’t know/Not Sure,Mã đặc biệt
+NUMPHON4,8,None,Giá trị hợp lệ
+NUMPHON4,9,Refused,Mã đặc biệt
+NUMPHON4,BLANK,"Not asked or Missing Notes: Section 08.10, NUMHHOL4, is coded 2, 7, 9, or Missing; or QSTVER >= 20",Ô trống theo Codebook
+CPDEMO1C,1 - 5,Enter number (1-5) Notes: Last question needed for partial complete.,Giá trị hợp lệ
+CPDEMO1C,6,Six or more,Giá trị hợp lệ
+CPDEMO1C,7,Don’t know/Not sure,Mã đặc biệt
+CPDEMO1C,8,None,Giá trị hợp lệ
+CPDEMO1C,9,Refused,Mã đặc biệt
+CPDEMO1C,BLANK,Not asked or Missing,Ô trống theo Codebook
+VETERAN3,1,Yes,Giá trị hợp lệ
+VETERAN3,2,No,Giá trị hợp lệ
+VETERAN3,7,Don’t know/Not Sure,Mã đặc biệt
+VETERAN3,9,Refused,Mã đặc biệt
+VETERAN3,BLANK,Not asked or Missing,Ô trống theo Codebook
+EMPLOY1,1,Employed for wages,Giá trị hợp lệ
+EMPLOY1,2,Self-employed,Giá trị hợp lệ
+EMPLOY1,3,Out of work for 1 year or more,Giá trị hợp lệ
+EMPLOY1,4,Out of work for less than 1 year,Giá trị hợp lệ
+EMPLOY1,5,A homemaker,Giá trị hợp lệ
+EMPLOY1,6,A student,Giá trị hợp lệ
+EMPLOY1,7,Retired,Giá trị hợp lệ
+EMPLOY1,8,Unable to work,Giá trị hợp lệ
+EMPLOY1,9,Refused,Mã đặc biệt
+EMPLOY1,BLANK,Not asked or Missing,Ô trống theo Codebook
+CHILDREN,0,,Giá trị hợp lệ
+CHILDREN,1 - 87,Number of children Notes: _ _ = Number of children,Giá trị hợp lệ
+CHILDREN,88,None,Giá trị hợp lệ
+CHILDREN,99,Refused,Mã đặc biệt
+CHILDREN,BLANK,Not asked or Missing,Ô trống theo Codebook
+INCOME3,1,"Less than $10,000",Giá trị hợp lệ
+INCOME3,2,"Less than $15,000 ($10,000 to < $15,000)",Giá trị hợp lệ
+INCOME3,3,"Less than $20,000 ($15,000 to < $20,000)",Giá trị hợp lệ
+INCOME3,4,"Less than $25,000 ($20,000 to < $25,000)",Giá trị hợp lệ
+INCOME3,5,"Less than $35,000 ($25,000 to < $35,000)",Giá trị hợp lệ
+INCOME3,6,"Less than $50,000 ($35,000 to < $50,000)",Giá trị hợp lệ
+INCOME3,7,"Less than $75,000 ($50,000 to < $75,000)",Giá trị hợp lệ
+INCOME3,8,"Less than $100,000 ($75,000 to < $100,000)",Giá trị hợp lệ
+INCOME3,9,"Less than $150,000 ($100,000 to < $150,000)",Giá trị hợp lệ
+INCOME3,10,"Less than $200,000 ($150,000 to < $200,000)",Giá trị hợp lệ
+INCOME3,11,"$200,000 or more",Giá trị hợp lệ
+INCOME3,77,Don’t know/Not sure,Mã đặc biệt
+INCOME3,99,Refused,Mã đặc biệt
+INCOME3,BLANK,Not asked or Missing,Ô trống theo Codebook
+PREGNANT,1,Yes,Giá trị hợp lệ
+PREGNANT,2,No,Giá trị hợp lệ
+PREGNANT,7,Don’t know/Not Sure,Mã đặc biệt
+PREGNANT,9,Refused,Mã đặc biệt
+PREGNANT,BLANK,"Not asked or Missing Notes: respondent sex, SEXVAR, is coded 1;or AGE is greater than 49",Ô trống theo Codebook
+WEIGHT2,50 - 0776,Weight (pounds) Notes: 0 _ _ _ = weight in pounds,Giá trị hợp lệ
+WEIGHT2,7777,Don’t know/Not sure,Mã đặc biệt
+WEIGHT2,9023 - 9352,Weight (kilograms) Notes: The initial — 9 — indicates this was a metric value.,Giá trị hợp lệ
+WEIGHT2,9999,Refused,Mã đặc biệt
+WEIGHT2,BLANK,Not asked or Missing,Ô trống theo Codebook
+HEIGHT3,200 - 711,Height (ft/inches) Notes: 0 _ / _ _ = feet / inches,Giá trị hợp lệ
+HEIGHT3,7777,Don’t know/Not sure,Mã đặc biệt
+HEIGHT3,9061 - 9998,Height (meters/centimeters) Notes: The initial — 9 — indicates this was a metric value.,Giá trị hợp lệ
+HEIGHT3,9999,Refused,Mã đặc biệt
+HEIGHT3,BLANK,Not asked or Missing,Ô trống theo Codebook
+DEAF,1,Yes,Giá trị hợp lệ
+DEAF,2,No,Giá trị hợp lệ
+DEAF,7,Don’t know/Not Sure,Mã đặc biệt
+DEAF,9,Refused,Mã đặc biệt
+DEAF,BLANK,Not asked or Missing,Ô trống theo Codebook
+BLIND,1,Yes,Giá trị hợp lệ
+BLIND,2,No,Giá trị hợp lệ
+BLIND,7,Don’t know/Not Sure,Mã đặc biệt
+BLIND,9,Refused,Mã đặc biệt
+BLIND,BLANK,Not asked or Missing,Ô trống theo Codebook
+DECIDE,1,Yes,Giá trị hợp lệ
+DECIDE,2,No,Giá trị hợp lệ
+DECIDE,7,Don’t know/Not Sure,Mã đặc biệt
+DECIDE,9,Refused,Mã đặc biệt
+DECIDE,BLANK,Not asked or Missing,Ô trống theo Codebook
+DIFFWALK,1,Yes,Giá trị hợp lệ
+DIFFWALK,2,No,Giá trị hợp lệ
+DIFFWALK,7,Don’t know/Not Sure,Mã đặc biệt
+DIFFWALK,9,Refused,Mã đặc biệt
+DIFFWALK,BLANK,Not asked or Missing,Ô trống theo Codebook
+DIFFDRES,1,Yes,Giá trị hợp lệ
+DIFFDRES,2,No,Giá trị hợp lệ
+DIFFDRES,7,Don’t know/Not Sure,Mã đặc biệt
+DIFFDRES,9,Refused,Mã đặc biệt
+DIFFDRES,BLANK,Not asked or Missing,Ô trống theo Codebook
+DIFFALON,1,Yes,Giá trị hợp lệ
+DIFFALON,2,No,Giá trị hợp lệ
+DIFFALON,7,Don’t know/Not Sure,Mã đặc biệt
+DIFFALON,9,Refused,Mã đặc biệt
+DIFFALON,BLANK,Not asked or Missing,Ô trống theo Codebook
+HADMAM,1,Yes,Giá trị hợp lệ
+HADMAM,2,No — Go to Section 09.03 CERVSCRN,Giá trị hợp lệ
+HADMAM,7,Don’t know/Not sure — Go to Section 09.03 CERVSCRN,Mã đặc biệt
+HADMAM,9,Refused — Go to Section 09.03 CERVSCRN,Mã đặc biệt
+HADMAM,BLANK,"Not asked or Missing Notes: respondent sex, SEXVAR, is coded 1",Ô trống theo Codebook
+HOWLONG,1,Within the past year (anytime less than 12 months ago),Giá trị hợp lệ
+HOWLONG,2,Within the past 2 years (1 year but less than 2 years ago),Giá trị hợp lệ
+HOWLONG,3,Within the past 3 years (2 years but less than 3 years ago),Giá trị hợp lệ
+HOWLONG,4,Within the past 5 years (3 years but less than 5 years ago),Giá trị hợp lệ
+HOWLONG,5,5 or more years ago,Giá trị hợp lệ
+HOWLONG,7,Don’t know/Not sure,Mã đặc biệt
+HOWLONG,9,Refused,Mã đặc biệt
+HOWLONG,BLANK,"Not asked or Missing Notes: respondent sex, SEXVAR, is coded 1;or Section 09.01, HADMAM, is coded 2, 7, 9, or Missing",Ô trống theo Codebook
+CERVSCRN,1,Yes,Giá trị hợp lệ
+CERVSCRN,2,No — Go to Section 09.07 HADHYST2,Giá trị hợp lệ
+CERVSCRN,7,Don’t know/Not Sure — Go to Section 09.07 HADHYST2,Mã đặc biệt
+CERVSCRN,9,Refused — Go to Section 09.07 HADHYST2,Mã đặc biệt
+CERVSCRN,BLANK,"Not asked or Missing Notes: respondent sex, SEXVAR, is coded 1;",Ô trống theo Codebook
+CRVCLCNC,1,Within the past year (anytime less than 12 months ago),Giá trị hợp lệ
+CRVCLCNC,2,Within the past 2 years (1 year but less than 2 years ago),Giá trị hợp lệ
+CRVCLCNC,3,Within the past 3 years (2 years but less than 3 years ago),Giá trị hợp lệ
+CRVCLCNC,4,Within the past 5 years (3 years but less than 5 years ago),Giá trị hợp lệ
+CRVCLCNC,5,5 or more years ago,Giá trị hợp lệ
+CRVCLCNC,7,Don’t know/Not sure,Mã đặc biệt
+CRVCLCNC,9,Refused,Mã đặc biệt
+CRVCLCNC,BLANK,"Not asked or Missing Notes: respondent sex, SEXVAR, is coded 1; or Section 09.03, CERVSCRN, is coded 2, 7, 9 or Missing;",Ô trống theo Codebook
+CRVCLPAP,1,Yes,Giá trị hợp lệ
+CRVCLPAP,2,No,Giá trị hợp lệ
+CRVCLPAP,7,Don’t know/Not sure,Mã đặc biệt
+CRVCLPAP,9,Refused,Mã đặc biệt
+CRVCLPAP,BLANK,"Not asked or Missing Notes: respondent sex, SEXVAR, is coded 1; or Section 09.03, CERVSCRN, is coded 2, 7, 9 or Missing;",Ô trống theo Codebook
+CRVCLHPV,1,Yes,Giá trị hợp lệ
+CRVCLHPV,2,No,Giá trị hợp lệ
+CRVCLHPV,7,Don’t know/Not sure,Mã đặc biệt
+CRVCLHPV,9,Refused,Mã đặc biệt
+CRVCLHPV,BLANK,"Not asked or Missing Notes: respondent sex, SEXVAR, is coded 1; or Section 09.03, CERVSCRN, is coded 2, 7, 9 or Missing;",Ô trống theo Codebook
+HADHYST2,1,Yes,Giá trị hợp lệ
+HADHYST2,2,No,Giá trị hợp lệ
+HADHYST2,7,Don’t know/Not sure,Mã đặc biệt
+HADHYST2,9,Refused,Mã đặc biệt
+HADHYST2,BLANK,"Not asked or Missing Notes: respondent sex, SEXVAR, is coded 1;or Section 07.16, PREGNANT, is coded 1",Ô trống theo Codebook
+HADSIGM4,1,Yes,Giá trị hợp lệ
+HADSIGM4,2,No — Go to Section 10.06 COLNCNCR,Giá trị hợp lệ
+HADSIGM4,7,Don’t know/Not Sure — Go to Section 10.06 COLNCNCR,Mã đặc biệt
+HADSIGM4,9,Refused — Go to Section 10.06 COLNCNCR,Mã đặc biệt
+HADSIGM4,BLANK,"Not asked or Missing Notes: Section 07.01, AGE, is less than 45;",Ô trống theo Codebook
+COLNSIGM,1,Colonoscopy,Giá trị hợp lệ
+COLNSIGM,2,Sigmoidoscopy — Go to Section 10.04 SIGMTES1,Giá trị hợp lệ
+COLNSIGM,3,Both,Giá trị hợp lệ
+COLNSIGM,7,Don’t know/Not Sure — Go to Section 10.05 LASTSIG4,Mã đặc biệt
+COLNSIGM,9,Refused — Go to Section 10.06 COLNCNCR,Mã đặc biệt
+COLNSIGM,BLANK,"Not asked or Missing Notes: Section 07.01, AGE, is less than 45; or Section 10.01, HADSIGM4, is coded 2, 7, 9 or Missing",Ô trống theo Codebook
+COLNTES1,1,Within the past year (anytime less than 12 months ago),Giá trị hợp lệ
+COLNTES1,2,Within the past 2 years (1 year but less than 2 years ago),Giá trị hợp lệ
+COLNTES1,3,Within the past 5 years (2 years but less than 5 years ago),Giá trị hợp lệ
+COLNTES1,4,Within the past 10 years (5 years but less than 10 years ago),Giá trị hợp lệ
+COLNTES1,5,10 or more years ago,Giá trị hợp lệ
+COLNTES1,7,Don’t know/Not sure,Mã đặc biệt
+COLNTES1,9,Refused,Mã đặc biệt
+COLNTES1,BLANK,"Not asked or Missing Notes: Section 07.01, AGE, is less than 45; or Section 10.01, HADSIGM4, is coded 2, 7, 9 or Missing; or Section 10.02, COLNSIGM, is coded 2, 7, 9 or Missing",Ô trống theo Codebook
+SIGMTES1,1,Within the past year (anytime less than 12 months ago) — Go to Section 10.06 COLNCNCR,Giá trị hợp lệ
+SIGMTES1,2,Within the past 2 years (1 year but less than 2 years ago) — Go to Section 10.06 COLNCNCR,Giá trị hợp lệ
+SIGMTES1,3,Within the past 5 years (2 years but less than 5 years ago) — Go to Section 10.06 COLNCNCR,Giá trị hợp lệ
+SIGMTES1,4,Within the past 10 years (5 years but less than 10 years ago) — Go to Section 10.06 COLNCNCR,Giá trị hợp lệ
+SIGMTES1,5,10 or more years ago — Go to Section 10.06 COLNCNCR,Giá trị hợp lệ
+SIGMTES1,7,Don’t know/Not sure — Go to Section 10.06 COLNCNCR,Mã đặc biệt
+SIGMTES1,9,Refused — Go to Section 10.06 COLNCNCR,Mã đặc biệt
+SIGMTES1,BLANK,"Not asked or Missing Notes: Section 07.01, AGE, is less than 45; or Section 10.01, HADSIGM4, is coded 2, 7, 9 or Missing; or Section 10.02, COLNSIGM, is coded 1, 7, 9 or Missing;",Ô trống theo Codebook
+LASTSIG4,1,Within the past year (anytime less than 12 months ago),Giá trị hợp lệ
+LASTSIG4,2,Within the past 2 years (1 year but less than 2 years ago),Giá trị hợp lệ
+LASTSIG4,3,Within the past 5 years (2 years but less than 5 years ago),Giá trị hợp lệ
+LASTSIG4,4,Within the past 10 years (5 years but less than 10 years ago),Giá trị hợp lệ
+LASTSIG4,5,10 or more years ago,Giá trị hợp lệ
+LASTSIG4,7,Don’t know/Not sure,Mã đặc biệt
+LASTSIG4,9,Refused,Mã đặc biệt
+LASTSIG4,BLANK,"Not asked or Missing Notes: Section 07.01, AGE, is less than 45; or Section 10.01, HADSIGM4, is coded 2, 7, 9 or Missing; or Section 10.02, COLNSIGM, is not coded 7; or Section 10.04, SIGMTES1, is not missing;",Ô trống theo Codebook
+COLNCNCR,1,Yes,Giá trị hợp lệ
+COLNCNCR,2,No — Go to Next Section,Giá trị hợp lệ
+COLNCNCR,7,Don’t know/Not Sure — Go to Next Section,Mã đặc biệt
+COLNCNCR,9,Refused — Go to Next Section,Mã đặc biệt
+COLNCNCR,BLANK,"Not asked or Missing Notes: Section 07.01, AGE, is less than 45",Ô trống theo Codebook
+VIRCOLO1,1,Yes,Giá trị hợp lệ
+VIRCOLO1,2,No — Go to Section 10.09 SMALSTOL,Giá trị hợp lệ
+VIRCOLO1,7,Don’t know/Not Sure — Go to Section 10.09 SMALSTOL,Mã đặc biệt
+VIRCOLO1,9,Refused — Go to Section 10.09 SMALSTOL,Mã đặc biệt
+VIRCOLO1,BLANK,"Not asked or Missing Notes: Section 07.01, AGE, is less than 45; or Section 10.06, COLNCNCR, is coded 2, 7, 9 or Missing;",Ô trống theo Codebook
+VCLNTES2,1,Within the past year (anytime less than 12 months ago),Giá trị hợp lệ
+VCLNTES2,2,Within the past 2 years (1 year but less than 2 years ago),Giá trị hợp lệ
+VCLNTES2,3,Within the past 5 years (2 years but less than 5 years ago),Giá trị hợp lệ
+VCLNTES2,4,Within the past 10 years (5 years but less than 10 years ago),Giá trị hợp lệ
+VCLNTES2,5,10 or more years ago,Giá trị hợp lệ
+VCLNTES2,7,Don’t know/Not sure,Mã đặc biệt
+VCLNTES2,9,Refused,Mã đặc biệt
+VCLNTES2,BLANK,"Not asked or Missing Notes: Section 07.01, AGE, is less than 45; or Section 10.06, COLNCNCR, is coded 2, 7, 9 or Missing; or Section 10.07, VIRCOLO1, is coded 2, 7, 9 or Missing;",Ô trống theo Codebook
+SMALSTOL,1,Yes,Giá trị hợp lệ
+SMALSTOL,2,No — Go to Section 10.11 STOOLDN1,Giá trị hợp lệ
+SMALSTOL,7,Don’t know/Not Sure — Go to Section 10.11 STOOLDN1,Mã đặc biệt
+SMALSTOL,9,Refused — Go to Section 10.11 STOOLDN1,Mã đặc biệt
+SMALSTOL,BLANK,"Not asked or Missing Notes: Section 07.01, AGE, is less than 45; or Section 10.06, COLNCNCR, is coded 2, 7, 9 or Missing;",Ô trống theo Codebook
+STOLTEST,1,Within the past year (anytime less than 12 months ago),Giá trị hợp lệ
+STOLTEST,2,Within the past 2 years (1 year but less than 2 years ago),Giá trị hợp lệ
+STOLTEST,3,Within the past 3 years (2 years but less than 3 years ago),Giá trị hợp lệ
+STOLTEST,4,Within the past 5 years (3 years but less than 5 years ago),Giá trị hợp lệ
+STOLTEST,5,5 or more years ago,Giá trị hợp lệ
+STOLTEST,7,Don’t know/Not sure,Mã đặc biệt
+STOLTEST,9,Refused,Mã đặc biệt
+STOLTEST,BLANK,"Not asked or Missing Notes: Section 07.01, AGE, is less than 45; or Section 10.06, COLNCNCR, is coded 2, 7, 9 or Missing; or Section 10.09, SMALSTOL, is coded 2, 7, 9 or Missing",Ô trống theo Codebook
+STOOLDN2,1,Yes,Giá trị hợp lệ
+STOOLDN2,2,No — Go to Next Section,Giá trị hợp lệ
+STOOLDN2,7,Don’t know/Not Sure — Go to Next Section,Mã đặc biệt
+STOOLDN2,9,Refused — Go to Next Section,Mã đặc biệt
+STOOLDN2,BLANK,"Not asked or Missing Notes: Section 07.01, AGE, is less than 45; or Section 10.06, COLNCNCR, is coded 2, 7, 9 or Missing;",Ô trống theo Codebook
+BLDSTFIT,1,Yes,Giá trị hợp lệ
+BLDSTFIT,2,No,Giá trị hợp lệ
+BLDSTFIT,7,Don’t know/Not Sure,Mã đặc biệt
+BLDSTFIT,9,Refused,Mã đặc biệt
+BLDSTFIT,BLANK,"Not asked or Missing Notes: Section 07.01, AGE, is less than 45; or Section 10.06, COLNCNCR, is coded 2, 7, 9 or Missing; or Section 10.11, STOOLDN2, is coded 2, 7, 9 or Missing",Ô trống theo Codebook
+SDNATES1,1,Within the past year (anytime less than 12 months ago),Giá trị hợp lệ
+SDNATES1,2,Within the past 2 years (1 year but less than 2 years ago),Giá trị hợp lệ
+SDNATES1,3,Within the past 3 years (2 years but less than 3 years ago),Giá trị hợp lệ
+SDNATES1,4,Within the past 5 years (3 years but less than 5 years ago),Giá trị hợp lệ
+SDNATES1,5,5 or more years ago,Giá trị hợp lệ
+SDNATES1,7,Don’t know/Not sure,Mã đặc biệt
+SDNATES1,9,Refused,Mã đặc biệt
+SDNATES1,BLANK,"Not asked or Missing Notes: Section 07.01, AGE, is less than 45; or Section 10.06, COLNCNCR, is coded 2, 7, 9 or Missing; or Section 10.11, STOOLDN2, is coded 2, 7, 9 or Missing",Ô trống theo Codebook
+SMOKE100,1,Yes,Giá trị hợp lệ
+SMOKE100,2,No — Go to Section 11.03 USENOW3,Giá trị hợp lệ
+SMOKE100,7,Don’t know/Not Sure — Go to Section 11.03 USENOW3,Mã đặc biệt
+SMOKE100,9,Refused — Go to Section 11.03 USENOW3,Mã đặc biệt
+SMOKE100,BLANK,Not asked or Missing,Ô trống theo Codebook
+SMOKDAY2,1,Every day,Giá trị hợp lệ
+SMOKDAY2,2,Some days,Giá trị hợp lệ
+SMOKDAY2,3,Not at all,Giá trị hợp lệ
+SMOKDAY2,7,Don — t Know/Not Sure,Mã đặc biệt
+SMOKDAY2,9,Refused,Mã đặc biệt
+SMOKDAY2,BLANK,"Not asked or Missing Notes: Section 11.01, SMOKE100, is coded 2, 7, 9, or Missing",Ô trống theo Codebook
+USENOW3,1,Every day,Giá trị hợp lệ
+USENOW3,2,Some days,Giá trị hợp lệ
+USENOW3,3,Not at all,Giá trị hợp lệ
+USENOW3,7,Don’t know/Not Sure,Mã đặc biệt
+USENOW3,9,Refused,Mã đặc biệt
+USENOW3,BLANK,Not asked or Missing,Ô trống theo Codebook
+ECIGNOW3,1,Never used e-cigarettes in your entire life,Giá trị hợp lệ
+ECIGNOW3,2,Use them every day,Giá trị hợp lệ
+ECIGNOW3,3,Use them some days,Giá trị hợp lệ
+ECIGNOW3,4,Used them in the past but do not currently use them at all,Giá trị hợp lệ
+ECIGNOW3,7,Don’t know / Not sure,Mã đặc biệt
+ECIGNOW3,9,Refused,Mã đặc biệt
+ECIGNOW3,BLANK,Not asked or Missing,Ô trống theo Codebook
+LCSFIRST,1 - 100,Age in Years,Giá trị hợp lệ
+LCSFIRST,777,Don’t know/Not Sure,Mã đặc biệt
+LCSFIRST,888,Never smoked cigarettes regularly — Go to Section 12.04 LCSCTSC1,Giá trị hợp lệ
+LCSFIRST,999,Refused,Mã đặc biệt
+LCSFIRST,BLANK,"Not asked or Missing Notes: Section 11.01, SMOKE100, is coded 2, 7, 9, or Missing; or Section 11.02, SMOKDAY2, is coded 7, 9, or Missing;",Ô trống theo Codebook
+LCSNUMCG,1 - 300,Number of cigarettes,Giá trị hợp lệ
+LCSNUMCG,777,Don’t know/Not Sure,Mã đặc biệt
+LCSNUMCG,999,Refused,Mã đặc biệt
+LCSNUMCG,BLANK,"Not asked or Missing Notes: Section 11.01, SMOKE100, is coded 2, 7, 9, or Missing; or Section 11.02, SMOKDAY2, is coded 7, 9, or Missing; or Section 12.01, LCSFIRST, is coded 888 or Missing",Ô trống theo Codebook
+LCSCTSC1,1,Yes,Giá trị hợp lệ
+LCSCTSC1,2,No — Go to next section,Giá trị hợp lệ
+LCSCTSC1,7,Don’t know/Not sure — Go to next section,Mã đặc biệt
+LCSCTSC1,9,Refused — Go to next section,Mã đặc biệt
+LCSCTSC1,BLANK,Not asked or Missing,Ô trống theo Codebook
+LCSSCNCR,1,Yes,Giá trị hợp lệ
+LCSSCNCR,2,No — Go to next section,Giá trị hợp lệ
+LCSSCNCR,7,Don’t know/Not sure — Go to next section,Mã đặc biệt
+LCSSCNCR,9,Refused — Go to next section,Mã đặc biệt
+LCSSCNCR,BLANK,"Not asked or Missing Notes: Section 12.04, LCSTSC1, is coded 2, 7, 9 or Missing",Ô trống theo Codebook
+LCSCTWHN,1,Within the past year (anytime less than 12 months ago),Giá trị hợp lệ
+LCSCTWHN,2,Within the past 2 years (1 year but less than 2 years),Giá trị hợp lệ
+LCSCTWHN,3,Within the past 3 years (2 years but less than 3 years),Giá trị hợp lệ
+LCSCTWHN,4,Within the past 5 years (3 years but less than 5 years),Giá trị hợp lệ
+LCSCTWHN,5,Within the past 10 years (5 years but less than 10 years ago),Giá trị hợp lệ
+LCSCTWHN,6,10 or more years ago,Giá trị hợp lệ
+LCSCTWHN,7,Don’t know / Not sure,Mã đặc biệt
+LCSCTWHN,9,Refused,Mã đặc biệt
+LCSCTWHN,BLANK,"Not asked or Missing Notes: Section 12.04, LCSTSC1, is coded 2, 7, 9 or Missing; or Section 12.05, LCSSCNCR, is coded 2, 7, 9 or Missing",Ô trống theo Codebook
+ALCDAY4,100,,Giá trị hợp lệ
+ALCDAY4,101 - 199,Days per week Notes: 1_ _ = Days per week,Giá trị hợp lệ
+ALCDAY4,201 - 299,Days in past 30 days Notes: 2_ _ = Days in past 30,Giá trị hợp lệ
+ALCDAY4,777,Don’t know/Not sure — Go to Section 14.01 FLUSHOT7,Mã đặc biệt
+ALCDAY4,888,No drinks in past 30 days — Go to Section 14.01 FLUSHOT7,Giá trị hợp lệ
+ALCDAY4,999,Refused — Go to Section 14.01 FLUSHOT7,Mã đặc biệt
+ALCDAY4,BLANK,Not asked or Missing,Ô trống theo Codebook
+AVEDRNK4,1 - 76,Number of drinks Notes: _ _ Number of drinks,Giá trị hợp lệ
+AVEDRNK4,88,None,Giá trị hợp lệ
+AVEDRNK4,77,Don’t know/Not sure,Mã đặc biệt
+AVEDRNK4,99,Refused,Mã đặc biệt
+AVEDRNK4,BLANK,"Not asked or Missing Notes: Section 13.01, ALCDAY4, is coded 888, 777, or 999, or Missing;",Ô trống theo Codebook
+DRNK3GE5,1 - 76,Number of Times,Giá trị hợp lệ
+DRNK3GE5,88,None,Giá trị hợp lệ
+DRNK3GE5,77,Don’t know/Not Sure,Mã đặc biệt
+DRNK3GE5,99,Refused,Mã đặc biệt
+DRNK3GE5,BLANK,"Not asked or Missing Notes: Section 13.01, ALCDAY4, is coded 888, 777, or 999 or Missing",Ô trống theo Codebook
+MAXDRNKS,0,,Giá trị hợp lệ
+MAXDRNKS,1 - 76,Number of drinks,Giá trị hợp lệ
+MAXDRNKS,88,Invalid response,Giá trị hợp lệ
+MAXDRNKS,77,Don’t know/Not sure,Mã đặc biệt
+MAXDRNKS,99,Refused,Mã đặc biệt
+MAXDRNKS,BLANK,"Not asked or Missing Notes: Section 13.01, ALCDAY4, is coded 888, 777, or 999 or Missing",Ô trống theo Codebook
+FLUSHOT7,1,Yes,Giá trị hợp lệ
+FLUSHOT7,2,No — Go to Section 14.04 PNEUVAC4,Giá trị hợp lệ
+FLUSHOT7,7,Don’t know/Not Sure — Go to Section 14.04 PNEUVAC4,Mã đặc biệt
+FLUSHOT7,9,Refused — Go to Section 14.04 PNEUVAC4,Mã đặc biệt
+FLUSHOT7,BLANK,,Ô trống theo Codebook
+FLSHTMY3,12023 - 122024,Month / Year,Giá trị hợp lệ
+FLSHTMY3,777777,Don’t know/Not Sure,Mã đặc biệt
+FLSHTMY3,999999,Refused,Mã đặc biệt
+FLSHTMY3,BLANK,"Not asked or Missing Notes: Section 14.01, FLUSHOT7, is coded 2, 7, or 9 or Missing",Ô trống theo Codebook
+IMFVPLA5,1,A doctor — s office or health maintenance organization (HMO),Giá trị hợp lệ
+IMFVPLA5,2,A health department,Giá trị hợp lệ
+IMFVPLA5,3,Another type of clinic or health center (a community health center),Giá trị hợp lệ
+IMFVPLA5,4,"A senior, recreation, or community center",Giá trị hợp lệ
+IMFVPLA5,5,"A store (supermarket, drug store)",Giá trị hợp lệ
+IMFVPLA5,6,A hospital (inpatient or outpatient),Giá trị hợp lệ
+IMFVPLA5,7,An emergency room,Giá trị hợp lệ
+IMFVPLA5,8,Workplace,Giá trị hợp lệ
+IMFVPLA5,9,Some other kind of place,Giá trị hợp lệ
+IMFVPLA5,10,Received vaccination in Canada/Mexico,Giá trị hợp lệ
+IMFVPLA5,11,A school,Giá trị hợp lệ
+IMFVPLA5,12,A drive though location at some other place than listed above,Giá trị hợp lệ
+IMFVPLA5,77,Don’t know / Not sure,Mã đặc biệt
+IMFVPLA5,99,Refused,Mã đặc biệt
+IMFVPLA5,BLANK,"Not asked or Missing Notes: Section 14.01, FLUSHOT7, is coded 2, 7, or 9",Ô trống theo Codebook
+PNEUVAC4,1,Yes,Giá trị hợp lệ
+PNEUVAC4,2,No,Giá trị hợp lệ
+PNEUVAC4,7,Don’t know/Not Sure,Mã đặc biệt
+PNEUVAC4,9,Refused,Mã đặc biệt
+PNEUVAC4,BLANK,Not asked or Missing,Ô trống theo Codebook
+HIVTST7,1,Yes,Giá trị hợp lệ
+HIVTST7,2,No — Go to Section 15.03 HIVRISK5,Giá trị hợp lệ
+HIVTST7,7,Don’t know/Not Sure — Go to Section 15.03 HIVRISK5,Mã đặc biệt
+HIVTST7,9,Refused — Go to Section 15.03 HIVRISK5,Mã đặc biệt
+HIVTST7,BLANK,Not asked or Missing,Ô trống theo Codebook
+HIVTSTD3,11985 - 122025,Code month and year Notes: _ _/_ _ _ _ month and year,Giá trị hợp lệ
+HIVTSTD3,777777,Don’t know/Not sure,Mã đặc biệt
+HIVTSTD3,999999,Refused,Mã đặc biệt
+HIVTSTD3,BLANK,"Not asked or Missing Notes: Section 15.01, HIVTST7, is coded 2, 7, 9, or Missing",Ô trống theo Codebook
+HIVRISK5,1,Yes,Giá trị hợp lệ
+HIVRISK5,2,No,Giá trị hợp lệ
+HIVRISK5,7,Don’t know/Not sure,Mã đặc biệt
+HIVRISK5,9,Refused,Mã đặc biệt
+HIVRISK5,BLANK,Not asked or Missing,Ô trống theo Codebook
+PDIABTS1,1,Within the past year (anytime less than 12 months ago),Giá trị hợp lệ
+PDIABTS1,2,Within the past 2 years (1 year but less than 2 years),Giá trị hợp lệ
+PDIABTS1,3,Within the past 3 years (2 years but less than 3 years),Giá trị hợp lệ
+PDIABTS1,4,Within the past 5 years (3 to 4 years but less than 5 years ago),Giá trị hợp lệ
+PDIABTS1,5,Within the past 10 years (5 to 9 years but less than 10 years ago),Giá trị hợp lệ
+PDIABTS1,6,10 years ago or more,Giá trị hợp lệ
+PDIABTS1,7,Don’t know / Not sure,Mã đặc biệt
+PDIABTS1,8,Never,Giá trị hợp lệ
+PDIABTS1,9,Refused,Mã đặc biệt
+PDIABTS1,BLANK,"Not asked or Missing Notes: Section 06.12, DIABETE4, is coded 1",Ô trống theo Codebook
+PREDIAB2,1,Yes,Giá trị hợp lệ
+PREDIAB2,2,"Yes, during pregnancy",Giá trị hợp lệ
+PREDIAB2,3,No,Giá trị hợp lệ
+PREDIAB2,7,Don’t know/Not Sure,Mã đặc biệt
+PREDIAB2,9,Refused,Mã đặc biệt
+PREDIAB2,BLANK,"Not asked or Missing Notes: Section 06.12, DIABETE4, is coded 1; If Section 06.12, DIABETE4, is coded 4 automatically code Module 01.02, PREDIAB2, equal to 1 (yes);",Ô trống theo Codebook
+DIABTYPE,1,Type 1,Giá trị hợp lệ
+DIABTYPE,2,Type 2,Giá trị hợp lệ
+DIABTYPE,7,Don’t know/Not Sure,Mã đặc biệt
+DIABTYPE,9,Refused,Mã đặc biệt
+DIABTYPE,BLANK,"Not asked or Missing Notes: Section 06.12, DIABETE4, is coded 2, 3, 4, 7, 9, or Missing",Ô trống theo Codebook
+INSULIN1,1,Yes,Giá trị hợp lệ
+INSULIN1,2,No,Giá trị hợp lệ
+INSULIN1,7,Don’t know/Not Sure,Mã đặc biệt
+INSULIN1,9,Refused,Mã đặc biệt
+INSULIN1,BLANK,"Not asked or Missing Notes: Section 06.12, DIABETE4, is coded 2, 3, 4, 7, 9, or Missing",Ô trống theo Codebook
+CHKHEMO3,1 - 76,"Number of times [76=76 or more] Notes: _ _ Number of times, 76 = 76 or more",Giá trị hợp lệ
+CHKHEMO3,88,None,Giá trị hợp lệ
+CHKHEMO3,98,Never heard of — A one C — test,Mã đặc biệt
+CHKHEMO3,77,Don’t know/Not sure,Mã đặc biệt
+CHKHEMO3,99,Refused,Mã đặc biệt
+CHKHEMO3,BLANK,"Not asked or Missing Notes: Section 06.12, DIABETE4, is coded 2, 3, 4, 7, 9, or Missing",Ô trống theo Codebook
+EYEEXAM1,1,Within the past month (anytime less than 1 month ago),Giá trị hợp lệ
+EYEEXAM1,2,Within the past year (1 month but less than 12 months ago),Giá trị hợp lệ
+EYEEXAM1,3,Within the past 2 years (1 year but less than 2 years ago),Giá trị hợp lệ
+EYEEXAM1,4,2 or more years ago,Giá trị hợp lệ
+EYEEXAM1,6,,Giá trị hợp lệ
+EYEEXAM1,7,Don’t know/Not sure,Mã đặc biệt
+EYEEXAM1,8,Never,Giá trị hợp lệ
+EYEEXAM1,9,Refused,Mã đặc biệt
+EYEEXAM1,BLANK,"Not asked or Missing Notes: Section 06.12, DIABETE4, is coded 2, 3, 4, 7, 9, or Missing",Ô trống theo Codebook
+DIABEYE1,1,Within the past month (anytime less than 1 month ago),Giá trị hợp lệ
+DIABEYE1,2,Within the past year (1 month but less than 12 months ago),Giá trị hợp lệ
+DIABEYE1,3,Within the past 2 years (1 year but less than 2 years ago),Giá trị hợp lệ
+DIABEYE1,4,2 or more years ago,Giá trị hợp lệ
+DIABEYE1,7,Don’t know/Not sure,Mã đặc biệt
+DIABEYE1,8,Never,Giá trị hợp lệ
+DIABEYE1,9,Refused,Mã đặc biệt
+DIABEYE1,BLANK,"Not asked or Missing Notes: Section 06.12, DIABETE4, is coded 2, 3, 4, 7, 9, or Missing",Ô trống theo Codebook
+DIABEDU1,1,Within the past year (anytime less than 12 months ago),Giá trị hợp lệ
+DIABEDU1,2,Within the last 2 years (1 year but less than 2 years ago),Giá trị hợp lệ
+DIABEDU1,3,Within the last 3 years (2 years but less than 3 years ago),Giá trị hợp lệ
+DIABEDU1,4,Within the last 5 years (3 to 4 years but less than 5 years ago),Giá trị hợp lệ
+DIABEDU1,5,Within the last 10 years (5 to 9 years but less than 10 years ago),Giá trị hợp lệ
+DIABEDU1,6,10 years ago or more,Giá trị hợp lệ
+DIABEDU1,7,Don’t know/Not sure,Mã đặc biệt
+DIABEDU1,8,Never,Giá trị hợp lệ
+DIABEDU1,9,Refused,Mã đặc biệt
+DIABEDU1,BLANK,"Not asked or Missing Notes: Section 06.12, DIABETE4, is coded 2, 3, 4, 7, 9, or Missing",Ô trống theo Codebook
+FEETSORE,1,Yes,Giá trị hợp lệ
+FEETSORE,2,No,Giá trị hợp lệ
+FEETSORE,7,Don’t know/Not sure,Mã đặc biệt
+FEETSORE,9,Refused,Mã đặc biệt
+FEETSORE,BLANK,"Not asked or Missing Notes: Section 06.12, DIABETE4, is coded 2, 3, 4, 7, 9, or Missing",Ô trống theo Codebook
+ARTHEXER,1,Yes,Giá trị hợp lệ
+ARTHEXER,2,No,Giá trị hợp lệ
+ARTHEXER,7,Don’t know/Not Sure,Mã đặc biệt
+ARTHEXER,9,Refused,Mã đặc biệt
+ARTHEXER,BLANK,"Not asked or Missing Notes: Section 06.11, HAVARTH4, is coded 2, 7, 9, or Missing",Ô trống theo Codebook
+SHINGLE2,1,Yes,Giá trị hợp lệ
+SHINGLE2,2,No,Giá trị hợp lệ
+SHINGLE2,7,Don’t know/Not Sure,Mã đặc biệt
+SHINGLE2,9,Refused,Mã đặc biệt
+SHINGLE2,BLANK,"Not asked or Missing Notes: Section 07.01, AGE, is less than 50;",Ô trống theo Codebook
+HPVADVC4,1,Yes,Giá trị hợp lệ
+HPVADVC4,2,No — Go to Next Module,Giá trị hợp lệ
+HPVADVC4,3,Doctor refused when asked — Go to Next Module,Mã đặc biệt
+HPVADVC4,7,Don’t know/Not Sure — Go to Next Module,Mã đặc biệt
+HPVADVC4,9,Refused — Go to Next Module,Mã đặc biệt
+HPVADVC4,BLANK,"Not asked or Missing Notes: Section 07.01, AGE, is greater than 49;",Ô trống theo Codebook
+HPVADSH1,1 - 2,Number of shots,Giá trị hợp lệ
+HPVADSH1,3,All shots,Giá trị hợp lệ
+HPVADSH1,4,,Giá trị hợp lệ
+HPVADSH1,7,Don’t know/Not Sure,Mã đặc biệt
+HPVADSH1,9,Refused,Mã đặc biệt
+HPVADSH1,BLANK,"Not asked or Missing Notes: Section 07.01, AGE is greater than 49; or Module 05.01, HPVADVC4, is coded 2, 3, 7, 9 or Missing",Ô trống theo Codebook
+TETANUS1,1,"Yes, received Tdap",Giá trị hợp lệ
+TETANUS1,2,"Yes, received tetanus shot, but not Tdap",Giá trị hợp lệ
+TETANUS1,3,"Yes, received tetanus shot but not sure what type",Mã đặc biệt
+TETANUS1,4,"No, did not receive any tetanus shot in the past 10 years",Giá trị hợp lệ
+TETANUS1,7,Don’t know/Not Sure,Mã đặc biệt
+TETANUS1,9,Refused,Mã đặc biệt
+TETANUS1,BLANK,Not asked or Missing,Ô trống theo Codebook
+CNCRDIFF,1,Only one,Giá trị hợp lệ
+CNCRDIFF,2,Two,Giá trị hợp lệ
+CNCRDIFF,3,Three or more,Giá trị hợp lệ
+CNCRDIFF,7,Don’t know/Not Sure — Go to next module,Mã đặc biệt
+CNCRDIFF,9,Refused — Go to next module,Mã đặc biệt
+CNCRDIFF,BLANK,"Not asked or Missing Notes: Section 06.06, CHCSCNC1, is coded 2, 7, 9 or Missing and Section 06.07, CHCOCNC1, is coded 2, 7, 9 or Missing;",Ô trống theo Codebook
+CNCRAGE,1 - 97,Age in years (97=97 and older) Notes: 97 = 97 and older,Giá trị hợp lệ
+CNCRAGE,98,Don’t know/Not Sure,Mã đặc biệt
+CNCRAGE,99,Refused,Mã đặc biệt
+CNCRAGE,BLANK,"Missing Notes: Section 06.06, CHCSCNC1, is coded 2, 7, 9 or Missing and Section 06.07, CHCOCNC1, is coded 2, 7, 9 or Missing;or Module 07.01, CNCRDIFF, is coded 7, 9 or Missing",Ô trống theo Codebook
+CNCRTYP2,1,Bladder,Giá trị hợp lệ
+CNCRTYP2,2,Blood,Giá trị hợp lệ
+CNCRTYP2,3,Bone,Giá trị hợp lệ
+CNCRTYP2,4,Brain,Giá trị hợp lệ
+CNCRTYP2,5,Breast,Giá trị hợp lệ
+CNCRTYP2,6,Cervix/Cervical,Giá trị hợp lệ
+CNCRTYP2,7,Colon,Giá trị hợp lệ
+CNCRTYP2,8,Esophagus/Esophageal,Giá trị hợp lệ
+CNCRTYP2,9,Gallbladder,Giá trị hợp lệ
+CNCRTYP2,10,Kidney,Giá trị hợp lệ
+CNCRTYP2,11,Larynx-trachea,Giá trị hợp lệ
+CNCRTYP2,12,Leukemia,Giá trị hợp lệ
+CNCRTYP2,13,Liver,Giá trị hợp lệ
+CNCRTYP2,14,Lung,Giá trị hợp lệ
+CNCRTYP2,15,Lymphoma,Giá trị hợp lệ
+CNCRTYP2,16,Melanoma,Giá trị hợp lệ
+CNCRTYP2,17,Mouth/tongue/lip,Giá trị hợp lệ
+CNCRTYP2,18,Ovary/Ovarian,Giá trị hợp lệ
+CNCRTYP2,19,Pancreas/Pancreatic,Giá trị hợp lệ
+CNCRTYP2,20,Prostate,Giá trị hợp lệ
+CNCRTYP2,21,Rectum/Rectal,Giá trị hợp lệ
+CNCRTYP2,22,Skin (non-melanoma),Giá trị hợp lệ
+CNCRTYP2,23,Skin (don’t know what kind),Mã đặc biệt
+CNCRTYP2,24,Soft tissue (muscle or fat),Giá trị hợp lệ
+CNCRTYP2,25,Stomach,Giá trị hợp lệ
+CNCRTYP2,26,Testis/Testicular,Giá trị hợp lệ
+CNCRTYP2,27,Throat - pharynx,Giá trị hợp lệ
+CNCRTYP2,28,Thyroid,Giá trị hợp lệ
+CNCRTYP2,29,Uterus/Uterine,Giá trị hợp lệ
+CNCRTYP2,30,Other,Giá trị hợp lệ
+CNCRTYP2,77,Don’t know/Not sure,Mã đặc biệt
+CNCRTYP2,99,Refused,Mã đặc biệt
+CNCRTYP2,BLANK,"Not asked or Missing Notes: Section 06.06, CHCSCNC1, is coded 2, 7, 9 or Missing and Section 06.07, CHCOCNC1, is coded 2, 7, 9 or Missing;or Module 07.01, CNCRDIFF, is coded 7, 9 or Missing",Ô trống theo Codebook
+CSRVTRT3,1,Yes — Go to next module,Giá trị hợp lệ
+CSRVTRT3,2,"No, I — ve completed treatment",Giá trị hợp lệ
+CSRVTRT3,3,"No, I — ve refused treatment — Go to next module",Mã đặc biệt
+CSRVTRT3,4,"No, I haven — t started treatment — Go to next module",Giá trị hợp lệ
+CSRVTRT3,5,Treatment was not necessary — Go to next module,Giá trị hợp lệ
+CSRVTRT3,7,Don’t know/Not Sure — Go to next module,Mã đặc biệt
+CSRVTRT3,9,Refused — Go to next module,Mã đặc biệt
+CSRVTRT3,BLANK,"Not asked or Missing Notes: Section 06.06, CHCSCNC1, is coded 2, 7, 9 or Missing and Section 06.07, CHCOCNC1, is coded 2, 7, 9 or Missing;",Ô trống theo Codebook
+CSRVDOC1,1,Cancer Surgeon,Giá trị hợp lệ
+CSRVDOC1,2,Family Practitioner,Giá trị hợp lệ
+CSRVDOC1,3,General Surgeon,Giá trị hợp lệ
+CSRVDOC1,4,Gynecologic Oncologist,Giá trị hợp lệ
+CSRVDOC1,5,"General Practitioner, Internist",Giá trị hợp lệ
+CSRVDOC1,6,"Plastic Surgeon, Reconstructive Surgeon",Giá trị hợp lệ
+CSRVDOC1,7,Medical Oncologist,Giá trị hợp lệ
+CSRVDOC1,8,Radiation Oncologist,Giá trị hợp lệ
+CSRVDOC1,9,Urologist,Giá trị hợp lệ
+CSRVDOC1,10,Other,Giá trị hợp lệ
+CSRVDOC1,77,Don’t know/Not Sure,Mã đặc biệt
+CSRVDOC1,99,Refused,Mã đặc biệt
+CSRVDOC1,BLANK,"Not asked or Missing Notes: Section 06.06, CHCSCNC1, is coded 2, 7, 9 or Missing and Section 06.07, CHCOCNC1, is coded 2, 7, 9 or Missing;or Module 08.01, CSRVTRT3, is coded 1, 3, 4, 5, 7, 9 or Missing;",Ô trống theo Codebook
+CSRVSUM,1,Yes,Giá trị hợp lệ
+CSRVSUM,2,No,Giá trị hợp lệ
+CSRVSUM,7,Don’t know/Not Sure,Mã đặc biệt
+CSRVSUM,9,Refused,Mã đặc biệt
+CSRVSUM,BLANK,"Not asked or Missing Notes: Section 06.06, CHCSCNC1, is coded 2, 7, 9 or Missing and Section 06.07, CHCOCNC1, is coded 2, 7, 9 or Missing;or Module 08.01, CSRVTRT3, is coded 1, 3, 4, 5, 7, 9 or Missing;",Ô trống theo Codebook
+CSRVRTRN,1,Yes,Giá trị hợp lệ
+CSRVRTRN,2,No — Go to Module 08.06 CSRVINSR,Giá trị hợp lệ
+CSRVRTRN,7,Don’t know/Not Sure — Go to Module 08.06 CSRVINSR,Mã đặc biệt
+CSRVRTRN,9,Refused — Go to Module 08.06 CSRVINSR,Mã đặc biệt
+CSRVRTRN,BLANK,"Not asked or Missing Notes: Section 06.06, CHCSCNC1, is coded 2, 7, 9 or Missing and Section 06.07, CHCOCNC1, is coded 2, 7, 9 or Missing;or Module 08.01, CSRVTRT3, is coded 1, 3, 4, 5, 7, 9 or Missing;",Ô trống theo Codebook
+CSRVINST,1,Yes,Giá trị hợp lệ
+CSRVINST,2,No,Giá trị hợp lệ
+CSRVINST,7,Don’t know/Not Sure,Mã đặc biệt
+CSRVINST,9,Refused,Mã đặc biệt
+CSRVINST,BLANK,"Not asked or Missing Notes: Section 06.06, CHCSCNC1, is coded 2, 7, 9 or Missing and Section 06.07, CHCOCNC1, is coded 2, 7, 9 or Missing; or Module 08.01, CSRVTRT3, is coded 1, 3, 4, 5, 7, 9 or Missing;",Ô trống theo Codebook
+CSRVINSR,1,Yes,Giá trị hợp lệ
+CSRVINSR,2,No,Giá trị hợp lệ
+CSRVINSR,7,Don’t know/Not Sure,Mã đặc biệt
+CSRVINSR,9,Refused,Mã đặc biệt
+CSRVINSR,BLANK,"Not asked or Missing Notes: Section 06.06, CHCSCNC1, is coded 2, 7, 9 or Missing and Section 06.07, CHCOCNC1, is coded 2, 7, 9 or Missing;or Module 08.01, CSRVTRT3, is coded 1, 3, 4, 5, 7, 9 or Missing;",Ô trống theo Codebook
+CSRVDEIN,1,Yes,Giá trị hợp lệ
+CSRVDEIN,2,No,Giá trị hợp lệ
+CSRVDEIN,7,Don’t know/Not Sure,Mã đặc biệt
+CSRVDEIN,9,Refused,Mã đặc biệt
+CSRVDEIN,BLANK,"Not asked or Missing Notes: Section 06.06, CHCSCNC1, is coded 2, 7, 9 or Missing and Section 06.07, CHCOCNC1, is coded 2, 7, 9 or Missing;or Module 08.01, CSRVTRT3, is coded 1, 3, 4, 5, 7, 9 or Missing;",Ô trống theo Codebook
+CSRVCLIN,1,Yes,Giá trị hợp lệ
+CSRVCLIN,2,No,Giá trị hợp lệ
+CSRVCLIN,7,Don’t know/Not Sure,Mã đặc biệt
+CSRVCLIN,9,Refused,Mã đặc biệt
+CSRVCLIN,BLANK,"Not asked or Missing Notes: Section 06.06, CHCSCNC1, is coded 2, 7, 9 or Missing and Section 06.07, CHCOCNC1, is coded 2, 7, 9 or Missing;or Module 08.01, CSRVTRT3, is coded 1, 3, 4, 5, 7, 9 or Missing;",Ô trống theo Codebook
+CSRVPAIN,1,Yes,Giá trị hợp lệ
+CSRVPAIN,2,No — Go to next module,Giá trị hợp lệ
+CSRVPAIN,7,Don’t know/Not Sure — Go to next module,Mã đặc biệt
+CSRVPAIN,9,Refused — Go to next module,Mã đặc biệt
+CSRVPAIN,BLANK,"Not asked or Missing Notes: Section 06.06, CHCSCNC1, is coded 2, 7, 9 or Missing and Section 06.07, CHCOCNC1, is coded 2, 7, 9 or Missing;",Ô trống theo Codebook
+CSRVCTL2,1,With medication (or treatment),Giá trị hợp lệ
+CSRVCTL2,2,Without medication (or treatment),Giá trị hợp lệ
+CSRVCTL2,3,"Not under control, with medication (or treatment)",Giá trị hợp lệ
+CSRVCTL2,4,"Not under control, without medication (or treatment)",Giá trị hợp lệ
+CSRVCTL2,7,Don’t know/Not Sure,Mã đặc biệt
+CSRVCTL2,9,Refused,Mã đặc biệt
+CSRVCTL2,BLANK,"Not asked or Missing Notes: Section 06.06, CHCSCNC1, is coded 2, 7, 9 or Missing and Section 06.07, CHCOCNC1, is coded 2, 7, 9 or Missing; or Module 09.01, CSRVPAIN, is coded 2, 7, 9 or Missing;",Ô trống theo Codebook
+PSATEST1,1,Yes,Giá trị hợp lệ
+PSATEST1,2,No — Go to Module 10.05 PCSTALK2,Giá trị hợp lệ
+PSATEST1,7,Don’t know/Not Sure — Go to Module 10.05 PCSTALK2,Mã đặc biệt
+PSATEST1,9,Refused — Go to Module 10.05 PCSTALK2,Mã đặc biệt
+PSATEST1,BLANK,"Not asked or Missing Notes: Section 07.01, AGE, is less than 40; or respondent sex, SEXVAR, is coded 2;",Ô trống theo Codebook
+PSATIME1,1,Within the past year (anytime less than 12 months ago),Giá trị hợp lệ
+PSATIME1,2,Within the past 2 years (1 year but less than 2 years ago),Giá trị hợp lệ
+PSATIME1,3,Within the past 3 years (2 years but less than 3 years ago),Giá trị hợp lệ
+PSATIME1,4,Within the past 5 years (3 years but less than 5 years ago),Giá trị hợp lệ
+PSATIME1,5,5 or more years ago,Giá trị hợp lệ
+PSATIME1,7,Don’t know/Not Sure,Mã đặc biệt
+PSATIME1,9,Refused,Mã đặc biệt
+PSATIME1,BLANK,"Not asked or Missing Notes: Section 07.01, AGE, is less than 40; or respondent sex, SEXVAR, is coded 2;or Module 10.01, PSATEST1, is coded, 2, 7, 9, or Missing",Ô trống theo Codebook
+PCPSARS2,1,Part of a routine exam,Giá trị hợp lệ
+PCPSARS2,2,Because of a problem,Giá trị hợp lệ
+PCPSARS2,3,Other reason,Giá trị hợp lệ
+PCPSARS2,7,Don’t know/Not Sure,Mã đặc biệt
+PCPSARS2,9,Refused,Mã đặc biệt
+PCPSARS2,BLANK,"Not asked or Missing Notes: Section 07.01, AGE, is less than 40; or respondent sex, SEXVAR, is coded 2;or Module 10.01, PSATEST1, is coded, 2, 7, 9, or Missing",Ô trống theo Codebook
+PSASUGS1,1,Self,Giá trị hợp lệ
+PSASUGS1,2,"Doctor, nurse, health care professional",Giá trị hợp lệ
+PSASUGS1,3,Someone else,Giá trị hợp lệ
+PSASUGS1,7,Don’t know/Not sure,Mã đặc biệt
+PSASUGS1,9,Refused,Mã đặc biệt
+PSASUGS1,BLANK,"Not asked or Missing Notes: Section 07.01, AGE, is less than 40; or respondent sex, SEXVAR, is coded 2; or Module 10.01, PSATEST1, is coded, 2, 7, 9, or Missing",Ô trống theo Codebook
+PCSTALK2,1,Advantages,Giá trị hợp lệ
+PCSTALK2,2,Disadvantages,Giá trị hợp lệ
+PCSTALK2,3,Both Advantages and Disadvantages,Giá trị hợp lệ
+PCSTALK2,4,Neither,Giá trị hợp lệ
+PCSTALK2,7,Don’t know/Not Sure,Mã đặc biệt
+PCSTALK2,9,Refused,Mã đặc biệt
+PCSTALK2,BLANK,"Not asked or Missing Notes: Section 07.01, AGE, is less than 40; or respondent sex, SEXVAR, is coded 2;",Ô trống theo Codebook
+CIMEMLO1,1,Yes,Giá trị hợp lệ
+CIMEMLO1,2,No — Go to next module,Giá trị hợp lệ
+CIMEMLO1,7,Don’t know/Not sure — Go to next module,Mã đặc biệt
+CIMEMLO1,9,Refused — Go to next module,Mã đặc biệt
+CIMEMLO1,BLANK,"Not asked or Missing Notes: Section 07.01, AGE, is less than 45;",Ô trống theo Codebook
+CDWORRY,1,Yes,Giá trị hợp lệ
+CDWORRY,2,No,Giá trị hợp lệ
+CDWORRY,7,Don’t know/Not sure,Mã đặc biệt
+CDWORRY,9,Refused,Mã đặc biệt
+CDWORRY,BLANK,"Not asked or Missing Notes: Section 07.01, AGE, is less than 45; or Module 11.01, CIMEMLO1, is coded 2, 7, 9, or Missing",Ô trống theo Codebook
+CDDISCU1,1,Yes,Giá trị hợp lệ
+CDDISCU1,2,No,Giá trị hợp lệ
+CDDISCU1,7,Don’t know/Not Sure,Mã đặc biệt
+CDDISCU1,9,Refused,Mã đặc biệt
+CDDISCU1,BLANK,"Not asked or Missing Notes: Section 07.01, AGE, is less than 45; or Module 11.01, CIMEMLO1, is coded 2, 7, 9, or Missing",Ô trống theo Codebook
+CDHOUS1,1,Yes,Giá trị hợp lệ
+CDHOUS1,2,No,Giá trị hợp lệ
+CDHOUS1,7,Don’t know/Not Sure,Mã đặc biệt
+CDHOUS1,9,Refused,Mã đặc biệt
+CDHOUS1,BLANK,"Not asked or Missing Notes: Section 07.01, AGE, is less than 45; or Module 11.01, CIMEMLO1, is coded 2, 7, 9, or Missing",Ô trống theo Codebook
+CDSOCIA1,1,Yes,Giá trị hợp lệ
+CDSOCIA1,2,No,Giá trị hợp lệ
+CDSOCIA1,7,Don’t know/Not Sure,Mã đặc biệt
+CDSOCIA1,9,Refused,Mã đặc biệt
+CDSOCIA1,BLANK,"Not asked or Missing Notes: Section 07.01, AGE, is less than 45; or Module 11.01, CIMEMLO1, is coded 2, 7, 9, or Missing",Ô trống theo Codebook
+CAREGIV1,1,Yes,Giá trị hợp lệ
+CAREGIV1,2,No — Go to next module,Giá trị hợp lệ
+CAREGIV1,7,Don’t know/Not Sure — Go to next module,Mã đặc biệt
+CAREGIV1,8,Caregiving recipient died in past 30 days — Go to next module,Giá trị hợp lệ
+CAREGIV1,9,Refused — Go to next module,Mã đặc biệt
+CAREGIV1,BLANK,Not asked or Missing,Ô trống theo Codebook
+CRGVREL5,1,"Parent, stepparent, or parent-in-law",Giá trị hợp lệ
+CRGVREL5,2,"Grandparent, step grandparent or grandparent-in-law",Giá trị hợp lệ
+CRGVREL5,3,Spouse or partner,Giá trị hợp lệ
+CRGVREL5,4,Child or stepchild,Giá trị hợp lệ
+CRGVREL5,5,Grandchild or step grandchild,Giá trị hợp lệ
+CRGVREL5,6,"Sibling, stepsibling, or sibling-in-law",Giá trị hợp lệ
+CRGVREL5,7,Other relative,Giá trị hợp lệ
+CRGVREL5,8,Friend or non-relative,Giá trị hợp lệ
+CRGVREL5,77,Don’t know/Not Sure,Mã đặc biệt
+CRGVREL5,99,Refused,Mã đặc biệt
+CRGVREL5,BLANK,"Not asked or Missing Notes: Module 12.01, CAREGIV1, is coded 2, 8, 7, or 9",Ô trống theo Codebook
+CRGVPRB4,1,"Alzheimer — s disease, dementia, or other cognitive impairment — Go to Module 12.05 CRGVNURS",Giá trị hợp lệ
+CRGVPRB4,2,"Heart disease, hypertension, or stroke",Giá trị hợp lệ
+CRGVPRB4,3,Cancer,Giá trị hợp lệ
+CRGVPRB4,4,Diabetes,Giá trị hợp lệ
+CRGVPRB4,5,Injuries including broken bones or traumatic brain injury,Giá trị hợp lệ
+CRGVPRB4,6,"Mental illness such as depression, anxiety, or schizophrenia",Giá trị hợp lệ
+CRGVPRB4,7,"Developmental disorders such as autism, Down syndrome, or spina bifida",Giá trị hợp lệ
+CRGVPRB4,8,"Respiratory conditions such as asthma, emphysema, or chronic obstructive pulmonary disease",Giá trị hợp lệ
+CRGVPRB4,9,Arthritis/rheumatism,Giá trị hợp lệ
+CRGVPRB4,10,Hearing or vision loss,Giá trị hợp lệ
+CRGVPRB4,11,"Movement disorders such as Parkinson — s, spinal cord injury, multiple sclerosis or cerebral palsy",Giá trị hợp lệ
+CRGVPRB4,12,"Old age, infirmity, or frailty",Giá trị hợp lệ
+CRGVPRB4,13,Other,Giá trị hợp lệ
+CRGVPRB4,77,Don’t know/Not Sure,Mã đặc biệt
+CRGVPRB4,99,Refused,Mã đặc biệt
+CRGVPRB4,BLANK,"Not asked or Missing Notes: Module 12.01, CAREGIV1, is coded 2, 8, 7, or 9",Ô trống theo Codebook
+CRGVALZD,1,Yes,Giá trị hợp lệ
+CRGVALZD,2,No,Giá trị hợp lệ
+CRGVALZD,7,Don’t know/Not Sure,Mã đặc biệt
+CRGVALZD,9,Refused,Mã đặc biệt
+CRGVALZD,BLANK,"Not asked or Missing Notes: Module 12.01, CAREGIV1, is coded 2, 8, 7, or 9; or Module 12.03, CRGVPRB4, is coded 1",Ô trống theo Codebook
+CRGVNURS,1,Yes,Giá trị hợp lệ
+CRGVNURS,2,No,Giá trị hợp lệ
+CRGVNURS,7,Don’t know/Not Sure,Mã đặc biệt
+CRGVNURS,9,Refused,Mã đặc biệt
+CRGVNURS,BLANK,"Not asked or Missing Notes: Module 12.01, CAREGIV1, is coded 2, 8, 7, or 9",Ô trống theo Codebook
+CRGVPER2,1,Yes,Giá trị hợp lệ
+CRGVPER2,2,No,Giá trị hợp lệ
+CRGVPER2,7,Don’t know/Not Sure,Mã đặc biệt
+CRGVPER2,9,Refused,Mã đặc biệt
+CRGVPER2,BLANK,"Not asked or Missing Notes: Module 12.01, CAREGIV1, is coded 2, 8, 7, or 9",Ô trống theo Codebook
+CRGVHOU2,1,Yes,Giá trị hợp lệ
+CRGVHOU2,2,No,Giá trị hợp lệ
+CRGVHOU2,7,Don’t know/Not Sure,Mã đặc biệt
+CRGVHOU2,9,Refused,Mã đặc biệt
+CRGVHOU2,BLANK,"Not asked or Missing Notes: Module 12.01, CAREGIV1, is coded 2, 8, 7, or 9",Ô trống theo Codebook
+CRGVHRS2,1,Less than 20 hours per week (19 hours or less),Giá trị hợp lệ
+CRGVHRS2,2,"Less than 40 hours per week (more than 19 hours, but less than 40 hours)",Giá trị hợp lệ
+CRGVHRS2,3,40 hours or more per week,Giá trị hợp lệ
+CRGVHRS2,7,Don’t know/Not sure,Mã đặc biệt
+CRGVHRS2,9,Refused,Mã đặc biệt
+CRGVHRS2,BLANK,"Not asked or Missing Notes: Module 12.01, CAREGIV1, is coded 2, 8, 7, or 9",Ô trống theo Codebook
+CRGVLNG2,1,Within the past 30 days (anytime less than 30 days ago),Giá trị hợp lệ
+CRGVLNG2,2,Within the past 2 years (more than 30 days but less than 2 years ago),Giá trị hợp lệ
+CRGVLNG2,3,Within the past 5 years (more than 2 years but less than 5 years ago),Giá trị hợp lệ
+CRGVLNG2,4,5 years or more,Giá trị hợp lệ
+CRGVLNG2,7,Don’t know/Not sure,Mã đặc biệt
+CRGVLNG2,9,Refused,Mã đặc biệt
+CRGVLNG2,BLANK,"Not asked or Missing Notes: Module 12.01, CAREGIV1, is coded 2, 8, 7, or 9",Ô trống theo Codebook
+ACEDEPRS,1,Yes,Giá trị hợp lệ
+ACEDEPRS,2,No,Giá trị hợp lệ
+ACEDEPRS,7,Don’t know/Not Sure,Mã đặc biệt
+ACEDEPRS,9,Refused,Mã đặc biệt
+ACEDEPRS,BLANK,Not asked or Missing,Ô trống theo Codebook
+ACEDRINK,1,Yes,Giá trị hợp lệ
+ACEDRINK,2,No,Giá trị hợp lệ
+ACEDRINK,7,Don’t know/Not Sure,Mã đặc biệt
+ACEDRINK,9,Refused,Mã đặc biệt
+ACEDRINK,BLANK,Not asked or Missing,Ô trống theo Codebook
+ACEDRUGS,1,Yes,Giá trị hợp lệ
+ACEDRUGS,2,No,Giá trị hợp lệ
+ACEDRUGS,7,Don’t know/Not Sure,Mã đặc biệt
+ACEDRUGS,9,Refused,Mã đặc biệt
+ACEDRUGS,BLANK,Not asked or Missing,Ô trống theo Codebook
+ACEPRISN,1,Yes,Giá trị hợp lệ
+ACEPRISN,2,No,Giá trị hợp lệ
+ACEPRISN,7,Don’t know/Not Sure,Mã đặc biệt
+ACEPRISN,9,Refused,Mã đặc biệt
+ACEPRISN,BLANK,Not asked or Missing,Ô trống theo Codebook
+ACEDIVRC,1,Yes,Giá trị hợp lệ
+ACEDIVRC,2,No,Giá trị hợp lệ
+ACEDIVRC,7,Don’t know/Not Sure,Mã đặc biệt
+ACEDIVRC,8,Parents not married,Giá trị hợp lệ
+ACEDIVRC,9,Refused,Mã đặc biệt
+ACEDIVRC,BLANK,Not asked or Missing,Ô trống theo Codebook
+ACEPUNCH,1,Never,Giá trị hợp lệ
+ACEPUNCH,2,Once,Giá trị hợp lệ
+ACEPUNCH,3,More than once,Giá trị hợp lệ
+ACEPUNCH,7,Don’t know/Not Sure,Mã đặc biệt
+ACEPUNCH,9,Refused,Mã đặc biệt
+ACEPUNCH,BLANK,Not asked or Missing,Ô trống theo Codebook
+ACEHURT1,1,Never,Giá trị hợp lệ
+ACEHURT1,2,Once,Giá trị hợp lệ
+ACEHURT1,3,More than once,Giá trị hợp lệ
+ACEHURT1,7,Don’t know/Not Sure,Mã đặc biệt
+ACEHURT1,9,Refused,Mã đặc biệt
+ACEHURT1,BLANK,Not asked or Missing,Ô trống theo Codebook
+ACESWEAR,1,Never,Giá trị hợp lệ
+ACESWEAR,2,Once,Giá trị hợp lệ
+ACESWEAR,3,More than once,Giá trị hợp lệ
+ACESWEAR,7,Don’t know/Not Sure,Mã đặc biệt
+ACESWEAR,9,Refused,Mã đặc biệt
+ACESWEAR,BLANK,Not asked or Missing,Ô trống theo Codebook
+ACETOUCH,1,Never,Giá trị hợp lệ
+ACETOUCH,2,Once,Giá trị hợp lệ
+ACETOUCH,3,More than once,Giá trị hợp lệ
+ACETOUCH,7,Don’t know/Not Sure,Mã đặc biệt
+ACETOUCH,9,Refused,Mã đặc biệt
+ACETOUCH,BLANK,Not asked or Missing,Ô trống theo Codebook
+ACETTHEM,1,Never,Giá trị hợp lệ
+ACETTHEM,2,Once,Giá trị hợp lệ
+ACETTHEM,3,More than once,Giá trị hợp lệ
+ACETTHEM,7,Don’t know/Not Sure,Mã đặc biệt
+ACETTHEM,9,Refused,Mã đặc biệt
+ACETTHEM,BLANK,Not asked or Missing,Ô trống theo Codebook
+ACEHVSEX,1,Never,Giá trị hợp lệ
+ACEHVSEX,2,Once,Giá trị hợp lệ
+ACEHVSEX,3,More than once,Giá trị hợp lệ
+ACEHVSEX,7,Don’t know/Not Sure,Mã đặc biệt
+ACEHVSEX,9,Refused,Mã đặc biệt
+ACEHVSEX,BLANK,Not asked or Missing,Ô trống theo Codebook
+ACEADSAF,1,Never,Giá trị hợp lệ
+ACEADSAF,2,A little of the time,Giá trị hợp lệ
+ACEADSAF,3,Some of the time,Giá trị hợp lệ
+ACEADSAF,4,Most of the time,Giá trị hợp lệ
+ACEADSAF,5,All of the time,Giá trị hợp lệ
+ACEADSAF,7,Don’t know/Not sure,Mã đặc biệt
+ACEADSAF,9,Refused,Mã đặc biệt
+ACEADSAF,BLANK,Not asked or Missing,Ô trống theo Codebook
+ACEADNED,1,Never,Giá trị hợp lệ
+ACEADNED,2,A little of the time,Giá trị hợp lệ
+ACEADNED,3,Some of the time,Giá trị hợp lệ
+ACEADNED,4,Most of the time,Giá trị hợp lệ
+ACEADNED,5,All of the time,Giá trị hợp lệ
+ACEADNED,7,Don’t know/Not sure,Mã đặc biệt
+ACEADNED,9,Refused,Mã đặc biệt
+ACEADNED,BLANK,Not asked or Missing,Ô trống theo Codebook
+LSATISFY,1,Very satisfied,Giá trị hợp lệ
+LSATISFY,2,Satisfied,Giá trị hợp lệ
+LSATISFY,3,Dissatisfied,Giá trị hợp lệ
+LSATISFY,4,Very dissatisfied,Giá trị hợp lệ
+LSATISFY,7,Don’t know/Not sure,Mã đặc biệt
+LSATISFY,9,Refused,Mã đặc biệt
+LSATISFY,BLANK,Not asked or Missing,Ô trống theo Codebook
+EMTSUPRT,1,Always,Giá trị hợp lệ
+EMTSUPRT,2,Usually,Giá trị hợp lệ
+EMTSUPRT,3,Sometimes,Giá trị hợp lệ
+EMTSUPRT,4,Rarely,Giá trị hợp lệ
+EMTSUPRT,5,Never,Giá trị hợp lệ
+EMTSUPRT,7,Don’t know/Not sure,Mã đặc biệt
+EMTSUPRT,9,Refused,Mã đặc biệt
+EMTSUPRT,BLANK,Not asked or Missing,Ô trống theo Codebook
+SDLONELY,1,Always,Giá trị hợp lệ
+SDLONELY,2,Usually,Giá trị hợp lệ
+SDLONELY,3,Sometimes,Giá trị hợp lệ
+SDLONELY,4,Rarely,Giá trị hợp lệ
+SDLONELY,5,Never,Giá trị hợp lệ
+SDLONELY,7,Don’t know/Not sure,Mã đặc biệt
+SDLONELY,9,Refused,Mã đặc biệt
+SDLONELY,BLANK,Not asked or Missing,Ô trống theo Codebook
+SDHEMPLY,1,Yes,Giá trị hợp lệ
+SDHEMPLY,2,No,Giá trị hợp lệ
+SDHEMPLY,7,Don’t know/Not Sure,Mã đặc biệt
+SDHEMPLY,9,Refused,Mã đặc biệt
+SDHEMPLY,BLANK,Not asked or Missing,Ô trống theo Codebook
+FOODSTMP,1,Yes,Giá trị hợp lệ
+FOODSTMP,2,No,Giá trị hợp lệ
+FOODSTMP,7,Don’t know/Not Sure,Mã đặc biệt
+FOODSTMP,9,Refused,Mã đặc biệt
+FOODSTMP,BLANK,Not asked or Missing,Ô trống theo Codebook
+SDHFOOD1,1,Always,Giá trị hợp lệ
+SDHFOOD1,2,Usually,Giá trị hợp lệ
+SDHFOOD1,3,Sometimes,Giá trị hợp lệ
+SDHFOOD1,4,Rarely,Giá trị hợp lệ
+SDHFOOD1,5,Never,Giá trị hợp lệ
+SDHFOOD1,7,Don’t know/Not Sure,Mã đặc biệt
+SDHFOOD1,9,Refused,Mã đặc biệt
+SDHFOOD1,BLANK,Not asked or Missing,Ô trống theo Codebook
+SDHBILLS,1,Yes,Giá trị hợp lệ
+SDHBILLS,2,No,Giá trị hợp lệ
+SDHBILLS,7,Don’t know/Not Sure,Mã đặc biệt
+SDHBILLS,9,Refused,Mã đặc biệt
+SDHBILLS,BLANK,Not asked or Missing,Ô trống theo Codebook
+SDHUTILS,1,Yes,Giá trị hợp lệ
+SDHUTILS,2,No,Giá trị hợp lệ
+SDHUTILS,7,Don’t know/Not Sure,Mã đặc biệt
+SDHUTILS,9,Refused,Mã đặc biệt
+SDHUTILS,BLANK,Not asked or Missing,Ô trống theo Codebook
+SDHTRNSP,1,Yes,Giá trị hợp lệ
+SDHTRNSP,2,No,Giá trị hợp lệ
+SDHTRNSP,7,Don’t know/Not Sure,Mã đặc biệt
+SDHTRNSP,9,Refused,Mã đặc biệt
+SDHTRNSP,BLANK,Not asked or Missing,Ô trống theo Codebook
+HOWSAFE1,1,Extremely safe,Giá trị hợp lệ
+HOWSAFE1,2,Safe,Giá trị hợp lệ
+HOWSAFE1,3,Unsafe,Giá trị hợp lệ
+HOWSAFE1,4,Extremely unsafe,Giá trị hợp lệ
+HOWSAFE1,7,Don’t know/Not Sure,Mã đặc biệt
+HOWSAFE1,9,Refused,Mã đặc biệt
+HOWSAFE1,BLANK,Not asked or Missing,Ô trống theo Codebook
+MARIJAN1,1 - 30,Number of Days,Giá trị hợp lệ
+MARIJAN1,88,None — Go to next module,Giá trị hợp lệ
+MARIJAN1,77,Don’t know/Not Sure — Go to next module,Mã đặc biệt
+MARIJAN1,99,Refused — Go to next module,Mã đặc biệt
+MARIJAN1,BLANK,Not asked or Missing,Ô trống theo Codebook
+MARJSMOK,1,Yes,Giá trị hợp lệ
+MARJSMOK,2,No,Giá trị hợp lệ
+MARJSMOK,7,Don’t know/Not sure,Mã đặc biệt
+MARJSMOK,9,Refused,Mã đặc biệt
+MARJSMOK,BLANK,"Not asked or Missing Notes: Module 15.01, MARIJAN1, is coded 77, 88, 99 or Missing",Ô trống theo Codebook
+MARJEAT,1,Yes,Giá trị hợp lệ
+MARJEAT,2,No,Giá trị hợp lệ
+MARJEAT,7,Don’t know/Not sure,Mã đặc biệt
+MARJEAT,9,Refused,Mã đặc biệt
+MARJEAT,BLANK,"Not asked or Missing Notes: Module 15.01, MARIJAN1, is coded 77, 88, 99 or Missing",Ô trống theo Codebook
+MARJVAPE,1,Yes,Giá trị hợp lệ
+MARJVAPE,2,No,Giá trị hợp lệ
+MARJVAPE,7,Don’t know/Not sure,Mã đặc biệt
+MARJVAPE,9,Refused,Mã đặc biệt
+MARJVAPE,BLANK,"Not asked or Missing Notes: Module 15.01, MARIJAN1, is coded 77, 88, 99 or Missing",Ô trống theo Codebook
+MARJDAB,1,Yes,Giá trị hợp lệ
+MARJDAB,2,No,Giá trị hợp lệ
+MARJDAB,7,Don’t know/Not sure,Mã đặc biệt
+MARJDAB,9,Refused,Mã đặc biệt
+MARJDAB,BLANK,"Not asked or Missing Notes: Module 15.01, MARIJAN1, is coded 77, 88, 99 or Missing",Ô trống theo Codebook
+MARJOTHR,1,Yes,Giá trị hợp lệ
+MARJOTHR,2,No,Giá trị hợp lệ
+MARJOTHR,7,Don’t know/Not sure,Mã đặc biệt
+MARJOTHR,9,Refused,Mã đặc biệt
+MARJOTHR,BLANK,"Not asked or Missing Notes: Module 15.01, MARIJAN1, is coded 77, 88, 99 or Missing",Ô trống theo Codebook
+LASTSMK2,1,Within the past month (less than 1 month ago) — Go to next module,Giá trị hợp lệ
+LASTSMK2,2,Within the past 3 months (1 month but less than 3 months ago) — Go to next module,Giá trị hợp lệ
+LASTSMK2,3,Within the past 6 months (3 months but less than 6 months ago) — Go to next module,Giá trị hợp lệ
+LASTSMK2,4,Within the past year (6 months but less than 1 year ago) — Go to next module,Giá trị hợp lệ
+LASTSMK2,5,Within the past 5 years (1 year but less than 5 years ago) — Go to next module,Giá trị hợp lệ
+LASTSMK2,6,Within the past 10 years (5 years but less than 10 years ago) — Go to next module,Giá trị hợp lệ
+LASTSMK2,7,10 years or more — Go to next module,Giá trị hợp lệ
+LASTSMK2,8,Never smoked regularly — Go to next module,Giá trị hợp lệ
+LASTSMK2,77,Don’t know/Not sure — Go to next module,Mã đặc biệt
+LASTSMK2,99,Refused — Go to next module,Mã đặc biệt
+LASTSMK2,BLANK,"Not asked or Missing Notes: Section 11.01, SMOKE100, is coded 2, 7, 9, or Missing; or Section 11.02, SMOKDAY2, is coded 1, 2, 7, 9, or Missing;",Ô trống theo Codebook
+STOPSMK2,1,Yes,Giá trị hợp lệ
+STOPSMK2,2,No,Giá trị hợp lệ
+STOPSMK2,7,Don’t know/Not Sure,Mã đặc biệt
+STOPSMK2,9,Refused,Mã đặc biệt
+STOPSMK2,BLANK,"Not asked or Missing Notes: Section 11.01, SMOKE100, is coded 2, 7, 9, or Missing; or Section 11.02, SMOKDAY2, is coded 3, 7, 9, or Missing; or Module 16.01, LASTSMK2 is not missing",Ô trống theo Codebook
+MENTCIGS,1,Yes,Giá trị hợp lệ
+MENTCIGS,2,No,Giá trị hợp lệ
+MENTCIGS,7,Don’t know/Not Sure,Mã đặc biệt
+MENTCIGS,9,Refused,Mã đặc biệt
+MENTCIGS,BLANK,"Not asked or Missing Notes: Section 11.02, SMOKDAY2, is coded 3, 7, 9 or Missing;",Ô trống theo Codebook
+MENTECIG,1,Yes,Giá trị hợp lệ
+MENTECIG,2,No,Giá trị hợp lệ
+MENTECIG,7,Don’t know/Not Sure,Mã đặc biệt
+MENTECIG,9,Refused,Mã đặc biệt
+MENTECIG,BLANK,"Not asked or Missing Notes: Section 11.04, ECIGNOW2, is coded 1, 4, 7, 9 or Missing",Ô trống theo Codebook
+HEATTBCO,1,Yes,Giá trị hợp lệ
+HEATTBCO,2,No,Giá trị hợp lệ
+HEATTBCO,7,Don’t know/Not Sure,Mã đặc biệt
+HEATTBCO,9,Refused,Mã đặc biệt
+HEATTBCO,BLANK,Not asked or Missing,Ô trống theo Codebook
+SSBSUGR2,101 - 199,Times per day,Giá trị hợp lệ
+SSBSUGR2,201 - 299,Times per week,Giá trị hợp lệ
+SSBSUGR2,301 - 399,Times per month,Giá trị hợp lệ
+SSBSUGR2,777,Don’t know/Not sure,Mã đặc biệt
+SSBSUGR2,888,Never,Giá trị hợp lệ
+SSBSUGR2,999,Refused,Mã đặc biệt
+SSBSUGR2,BLANK,Not asked or Missing,Ô trống theo Codebook
+SSBFRUT3,101 - 199,Times per day,Giá trị hợp lệ
+SSBFRUT3,201 - 299,Times per week,Giá trị hợp lệ
+SSBFRUT3,301 - 399,Times per month,Giá trị hợp lệ
+SSBFRUT3,777,Don’t know/Not sure,Mã đặc biệt
+SSBFRUT3,888,Never,Giá trị hợp lệ
+SSBFRUT3,999,Refused,Mã đặc biệt
+SSBFRUT3,BLANK,Not asked or Missing,Ô trống theo Codebook
+FIREARM5,1,Yes,Giá trị hợp lệ
+FIREARM5,2,No — Go to Next Module,Giá trị hợp lệ
+FIREARM5,7,Don’t know/Not Sure — Go to Next Module,Mã đặc biệt
+FIREARM5,9,Refused — Go to Next Module,Mã đặc biệt
+FIREARM5,BLANK,Missing,Ô trống theo Codebook
+GUNLOAD,1,Yes,Giá trị hợp lệ
+GUNLOAD,2,No — Go to Next Module,Giá trị hợp lệ
+GUNLOAD,7,Don’t know/Not sure — Go to Next Module,Mã đặc biệt
+GUNLOAD,9,Refused — Go to Next Module,Mã đặc biệt
+GUNLOAD,BLANK,"Not asked or Missing Notes: Module 19.01, FIREARM5, is coded 2, 7, 9, or Missing",Ô trống theo Codebook
+LOADULK2,1,Yes,Giá trị hợp lệ
+LOADULK2,2,No,Giá trị hợp lệ
+LOADULK2,7,Don’t know/Not sure,Mã đặc biệt
+LOADULK2,9,Refused,Mã đặc biệt
+LOADULK2,BLANK,"Not asked or Missing Notes: Module 19.01, FIREARM5, is coded 2, 7, 9, or Missing; or Module 19.02, GUNLOAD, is coded 2, 7, 9, or Missing",Ô trống theo Codebook
+RCSRLTN2,1,"Parent (include biologic, step, or adoptive parent)",Giá trị hợp lệ
+RCSRLTN2,2,Grandparent,Giá trị hợp lệ
+RCSRLTN2,3,Foster parent or guardian,Giá trị hợp lệ
+RCSRLTN2,4,"Sibling (include biologic, step, and adoptive sibling)",Giá trị hợp lệ
+RCSRLTN2,5,Other relative,Giá trị hợp lệ
+RCSRLTN2,6,Not related in any way,Giá trị hợp lệ
+RCSRLTN2,7,Don’t know/Not sure,Mã đặc biệt
+RCSRLTN2,9,Refused,Mã đặc biệt
+RCSRLTN2,BLANK,"Not asked or Missing Notes: Section 07.14, CHILDREN, is coded 0, 88, 99, or Missing; or CHILDAGE > 215 months",Ô trống theo Codebook
+CASTHDX2,1,Yes,Giá trị hợp lệ
+CASTHDX2,2,No — Go to next module,Giá trị hợp lệ
+CASTHDX2,7,Don’t know/Not Sure — Go to next module,Mã đặc biệt
+CASTHDX2,9,Refused — Go to next module,Mã đặc biệt
+CASTHDX2,BLANK,"Not asked or Missing Notes: Section 07.14, CHILDREN, is coded 0, 88, 99, or Missing",Ô trống theo Codebook
+CASTHNO2,1,Yes,Giá trị hợp lệ
+CASTHNO2,2,No,Giá trị hợp lệ
+CASTHNO2,7,Don’t know/Not Sure,Mã đặc biệt
+CASTHNO2,9,Refused,Mã đặc biệt
+CASTHNO2,BLANK,"Not asked or Missing Notes: Section 07.14, CHILDREN, is coded 0, 88, 99, or Missing; or Module 22.01, CASTHDX2, is coded 2, 7, 9, or Missing",Ô trống theo Codebook
+SOMALE,1,Gay,Giá trị hợp lệ
+SOMALE,2,"Straight, that is, not gay",Giá trị hợp lệ
+SOMALE,3,Bisexual,Giá trị hợp lệ
+SOMALE,4,Something else,Giá trị hợp lệ
+SOMALE,7,I don’t know the answer,Mã đặc biệt
+SOMALE,9,Refused,Mã đặc biệt
+SOMALE,BLANK,"Not asked or Missing Notes: respondent sex, SEXVAR, is coded 2;",Ô trống theo Codebook
+SOFEMALE,1,Lesbian or Gay,Giá trị hợp lệ
+SOFEMALE,2,"Straight, that is, not gay",Giá trị hợp lệ
+SOFEMALE,3,Bisexual,Giá trị hợp lệ
+SOFEMALE,4,Something else,Giá trị hợp lệ
+SOFEMALE,7,I don’t know the answer,Mã đặc biệt
+SOFEMALE,9,Refused,Mã đặc biệt
+SOFEMALE,BLANK,"Not asked or Missing Notes: respondent sex, SEXVAR, is coded 1;",Ô trống theo Codebook
+HADSEX,1,Yes,Giá trị hợp lệ
+HADSEX,2,No — Go to next module,Giá trị hợp lệ
+HADSEX,7,Don’t know/Not Sure — Go to next module,Mã đặc biệt
+HADSEX,9,Refused — Go to next module,Mã đặc biệt
+HADSEX,BLANK,"Not asked or Missing Notes: Section 07.01, AGE, is greater than 49; or Section 08.16, PREGNANT, is coded 1; or Section 10.07, HADHYST2, is coded 1; or SEXVAR is coded 1;",Ô trống theo Codebook
+PFPPRVN4,1,Yes,Giá trị hợp lệ
+PFPPRVN4,2,No — Go to Module 25.04 NOBCUSE8,Giá trị hợp lệ
+PFPPRVN4,7,Don’t know/Not Sure — Go to next module,Mã đặc biệt
+PFPPRVN4,9,Refused — Go to next module,Mã đặc biệt
+PFPPRVN4,BLANK,"Not asked or Missing Notes: Section 07.01, AGE, is greater than 49; or Section 08.16, PREGNANT, is coded 1; or Section 10.07, HADHYST2, is coded 1; or SEXVAR is coded 1; or Module 25.01, HADSEX, is coded 2, 7, 9 or Missing;",Ô trống theo Codebook
+TYPCNTR9,1,"Female sterilization (Tubal ligation, Essure, or Adiana) — Go to next module",Giá trị hợp lệ
+TYPCNTR9,2,Male sterilization (vasectomy) — Go to next module,Giá trị hợp lệ
+TYPCNTR9,3,Contraceptive implant — Go to next module,Giá trị hợp lệ
+TYPCNTR9,4,"Intrauterine device or IUD (Mirena, Levonorgestrel, ParaGard) — Go to next module",Giá trị hợp lệ
+TYPCNTR9,5,Shots (Depo-Provera) — Go to next module,Giá trị hợp lệ
+TYPCNTR9,6,"Birth control pills, Contraceptive Ring (NuvaRing), Contraceptive patch (Ortho Evra) — Go to next module",Giá trị hợp lệ
+TYPCNTR9,7,Condoms (male or female) — Go to next module,Giá trị hợp lệ
+TYPCNTR9,8,"Diaphragm, cervical cap, sponge, foam, jelly, film, or cream — Go to next module",Giá trị hợp lệ
+TYPCNTR9,9,Had sex at a time when less likely to get pregnant (rhythm or natural family planning) — Go to next module,Giá trị hợp lệ
+TYPCNTR9,10,Withdrawal or pulling out — Go to next module,Giá trị hợp lệ
+TYPCNTR9,11,Emergency contraception or the morning after pill (Plan B or ella) — Go to next module,Giá trị hợp lệ
+TYPCNTR9,12,Other method — Go to next module,Giá trị hợp lệ
+TYPCNTR9,77,Don’t know/Not sure — Go to next module,Mã đặc biệt
+TYPCNTR9,99,Refused — Go to next module,Mã đặc biệt
+TYPCNTR9,BLANK,"Not asked or Missing Notes: Section 07.01, AGE, is greater than 49; or Section 08.16, PREGNANT, is coded 1; or Section 10.07, HADHYST2, is coded 1; or SEXVAR is coded 1; or Module 25.01, HADSEX, is coded 2, 7, 9 or Missing; or Module 25.02, PFPPRVN4, is coded 2, 7, 9, or Missing;",Ô trống theo Codebook
+NOBCUSE8,1,You didn — t think you were going to have sex/no regular partner,Giá trị hợp lệ
+NOBCUSE8,2,You just didn — t think about it,Giá trị hợp lệ
+NOBCUSE8,3,You wanted a pregnancy,Giá trị hợp lệ
+NOBCUSE8,4,You didn — t care if you got pregnant,Giá trị hợp lệ
+NOBCUSE8,5,"You or your partner didn — t want to use birth control (side effects, don — t like birth control)",Giá trị hợp lệ
+NOBCUSE8,6,You had trouble getting or paying for birth control,Giá trị hợp lệ
+NOBCUSE8,7,You didn — t trust giving out your personal information to medical personnel,Giá trị hợp lệ
+NOBCUSE8,8,Didn — t think you or your partner could get pregnant (infertile or too old),Giá trị hợp lệ
+NOBCUSE8,9,You were using withdrawal or — pulling out —,Giá trị hợp lệ
+NOBCUSE8,10,You had your tubes tied (sterilization),Giá trị hợp lệ
+NOBCUSE8,11,Your partner had a vasectomy (sterilization),Giá trị hợp lệ
+NOBCUSE8,12,You were breast-feeding or you just had a baby,Giá trị hợp lệ
+NOBCUSE8,14,Other reasons,Giá trị hợp lệ
+NOBCUSE8,77,Don’t know/Not sure,Mã đặc biệt
+NOBCUSE8,99,Refused,Mã đặc biệt
+NOBCUSE8,BLANK,"Not asked or Missing Notes: Section 07.01, AGE, is greater than 49; or Section 08.16, PREGNANT, is coded 1; or Section 10.07, HADHYST2, is coded 1; or SEXVAR is coded 1; or Module 25.01, HADSEX, is coded 2, 7, 9 or Missing; or Module 25.03, TYPCNTR9, is not missing; or Module 25.02, PFPPRVN4, is coded 7, 9, or Missing;",Ô trống theo Codebook
+QSTVER,10,Landline single questionnaire,Giá trị hợp lệ
+QSTVER,11,Landline multiple questionnaire version 1,Giá trị hợp lệ
+QSTVER,12,Landline multiple questionnaire version 2,Giá trị hợp lệ
+QSTVER,13,Landline multiple questionnaire version 3,Giá trị hợp lệ
+QSTVER,20,Cell Phone single questionnaire,Giá trị hợp lệ
+QSTVER,21,Cell Phone multiple questionnaire version 1,Giá trị hợp lệ
+QSTVER,22,Cell Phone multiple questionnaire version 2,Giá trị hợp lệ
+QSTVER,23,Cell Phone multiple questionnaire version 3,Giá trị hợp lệ
+QSTLANG,1,English,Giá trị hợp lệ
+QSTLANG,2,Spanish,Giá trị hợp lệ
+_METSTAT,1,"Metropolitan counties (_URBNRRL = 1,2,3,4)",Giá trị hợp lệ
+_METSTAT,2,"Nonmetropolitan counties (_URBNRRL = 5,6)",Giá trị hợp lệ
+_METSTAT,BLANK,Not defined or Missing,Ô trống theo Codebook
+_URBSTAT,1,"Urban counties (_URBNRRL = 1,2,3,4,5)",Giá trị hợp lệ
+_URBSTAT,2,Rural counties (_URBNRRL = 6),Giá trị hợp lệ
+_URBSTAT,BLANK,Not defined or Missing,Ô trống theo Codebook
+MSCODE,1,In the center city of an MSA,Giá trị hợp lệ
+MSCODE,3,Inside a suburban county of the MSA,Giá trị hợp lệ
+MSCODE,5,Not in an MSA,Giá trị hợp lệ
+MSCODE,BLANK,"GU, PR, VI, or cell phone",Ô trống theo Codebook
+_STSTR,HIDDEN,"Data not displayed Notes: Floating Decimal Point. Due to the nature of the data or the size of the table for display, this information is not printed for this report",Giá trị hợp lệ
+_STRWT,HIDDEN,"Data not displayed Notes: Floating Decimal Point. Due to the nature of the data or the size of the table for display, this information is not printed for this report",Giá trị hợp lệ
+_RAWRAKE,HIDDEN,"Data not displayed Notes: Floating Decimal Point. Due to the nature of the data or the size of the table for display, this information is not printed for this report",Giá trị hợp lệ
+_WT2RAKE,HIDDEN,"Data not displayed Notes: Floating Decimal Point. Due to the nature of the data or the size of the table for display, this information is not printed for this report",Giá trị hợp lệ
+_IMPRACE,1,"White, Non-Hispanic",Giá trị hợp lệ
+_IMPRACE,2,"Black, Non-Hispanic",Giá trị hợp lệ
+_IMPRACE,3,"Asian, Non-Hispanic",Giá trị hợp lệ
+_IMPRACE,4,"American Indian/Alaskan Native, Non-Hispanic",Giá trị hợp lệ
+_IMPRACE,5,Hispanic,Giá trị hợp lệ
+_IMPRACE,6,"Other race, Non-Hispanic",Giá trị hợp lệ
+_CHISPNC,1,"Child of Hispanic, Latino/a, or Spanish origin",Giá trị hợp lệ
+_CHISPNC,2,"Child not of Hispanic, Latino/a, or Spanish origin",Giá trị hợp lệ
+_CHISPNC,9,Don’t know/Not Sure/Refused/Missing,Mã đặc biệt
+_CHISPNC,BLANK,Not asked or Missing,Ô trống theo Codebook
+_CRACE1,1,White only,Giá trị hợp lệ
+_CRACE1,2,Black or African American only,Giá trị hợp lệ
+_CRACE1,3,American Indian or Alaskan Native only,Giá trị hợp lệ
+_CRACE1,4,Asian Only,Giá trị hợp lệ
+_CRACE1,5,Native Hawaiian or other Pacific Islander only,Giá trị hợp lệ
+_CRACE1,6,Other race only,Giá trị hợp lệ
+_CRACE1,7,Multiracial,Giá trị hợp lệ
+_CRACE1,77,Don’t know/Not sure,Mã đặc biệt
+_CRACE1,99,Refused,Mã đặc biệt
+_CRACE1,BLANK,Missing,Ô trống theo Codebook
+CAGEG,1,0 months to < 5 years of age Notes: 0 LE CHILDAGE LT 60,Giá trị hợp lệ
+CAGEG,2,5 to < 10 years of age Notes: 60 LE CHILDAGE LT 120,Giá trị hợp lệ
+CAGEG,3,10 to < 15 years of age Notes: 120 LE CHILDAGE LT 180,Giá trị hợp lệ
+CAGEG,4,15 to < 18 years of age Notes: 180 LE CHILDAGE LT 216,Giá trị hợp lệ
+CAGEG,BLANK,Not asked or Missing,Ô trống theo Codebook
+_CLLCPWT,HIDDEN,"Data not displayed Notes: Floating Decimal Point. Due to the nature of the data or the size of the table for display, this information is not printed for this report",Giá trị hợp lệ
+_DUALUSE,1,Landline frame with a cell phone,Giá trị hợp lệ
+_DUALUSE,2,Cell phone frame with a landline,Giá trị hợp lệ
+_DUALUSE,9,No Dual Phone Use,Giá trị hợp lệ
+_DUALCOR,HIDDEN,"Data not displayed Notes: Due to the nature of the data or the size of the table for display, this information is not printed for this report",Giá trị hợp lệ
+_LLCPWT2,HIDDEN,"Data not displayed Notes: Floating Decimal Point. Due to the nature of the data or the size of the table for display, this information is not printed for this report",Giá trị hợp lệ
+_LLCPWT,HIDDEN,Data not displayed,Giá trị hợp lệ
+_RFHLTH,1,Good or Better Health Notes: GENHLTH = 1 or 2 or 3,Giá trị hợp lệ
+_RFHLTH,2,Fair or Poor Health Notes: GENHLTH = 4 or 5,Giá trị hợp lệ
+_RFHLTH,9,Don’t know/Not Sure Or Refused/Missing Notes: GENHLTH = 7 or 9 or Missing,Mã đặc biệt
+_PHYS14D,1,Zero days when physical health not good,Giá trị hợp lệ
+_PHYS14D,2,1-13 days when physical health not good,Giá trị hợp lệ
+_PHYS14D,3,14+ days when physical health not good,Giá trị hợp lệ
+_PHYS14D,9,Don’t know/Refused/Missing,Mã đặc biệt
+_MENT14D,1,Zero days when mental health not good,Giá trị hợp lệ
+_MENT14D,2,1-13 days when mental health not good,Giá trị hợp lệ
+_MENT14D,3,14+ days when mental health not good,Giá trị hợp lệ
+_MENT14D,9,Don’t know/Refused/Missing,Mã đặc biệt
+_HLTHPL2,1,"Have some form of insurance Notes: PRIMINS2=1, 2, 3, 4, 5, 6, 7, 8, 9, 10",Giá trị hợp lệ
+_HLTHPL2,2,Do not have some form of health insurance Notes: PRIMINS2=88,Giá trị hợp lệ
+_HLTHPL2,9,"Don’t know, refused or missing insurance response Notes: PRIMINS2=77, 99, or Missing",Mã đặc biệt
+_HCVU654,1,"Have some form of health insurance Notes: 18 <= AGE <=64 and PRIMINS2=1, 2, 3, 4, 5, 6, 7, 8, 9, 10",Giá trị hợp lệ
+_HCVU654,2,Do not have any form of health insurance Notes: 18 <= AGE <= 64 and PRIMINS2=88,Giá trị hợp lệ
+_HCVU654,9,"Don’t know/Not Sure, Refused or Missing Notes: 18 <= AGE <= 64 and PRIMINS2=77, 99, or Missing or AGE => 65",Mã đặc biệt
+_TOTINDA,1,Had physical activity or exercise Notes: EXERANY2 = 1,Giá trị hợp lệ
+_TOTINDA,2,No physical activity or exercise in last 30 days Notes: EXERANY2 = 2,Giá trị hợp lệ
+_TOTINDA,9,Don’t know/Refused/Missing Notes: EXERANY2 = 7 or 9 or Missing,Mã đặc biệt
+_EXTETH3,1,No Notes: RMVTETH4=8,Giá trị hợp lệ
+_EXTETH3,2,Yes Notes: RMVTETH4=1 or 2 or 3,Giá trị hợp lệ
+_EXTETH3,9,Don’t know/Not Sure Or Refused/Missing Notes: RMVTETH4=7 or 9 or Missing,Mã đặc biệt
+_ALTETH3,1,No Notes: AGE>= 65 and RMVTETH4=1 or 2 or 8,Giá trị hợp lệ
+_ALTETH3,2,Yes Notes: AGE>= 65 and RMVTETH4=3,Giá trị hợp lệ
+_ALTETH3,9,Don’t know/Not Sure Or Refused/Missing Notes: AGE>= 65 or =7 or 9 or Missing and RMVTETH4=7 or 9 or Missing,Mã đặc biệt
+_ALTETH3,BLANK,Missing or Age < 65 Notes: 18 <= AGE <= 64,Ô trống theo Codebook
+_DENVST3,1,Yes Notes: LASTDEN4=1,Giá trị hợp lệ
+_DENVST3,2,No Notes: LASTDEN4=2 or 3 or 4,Giá trị hợp lệ
+_DENVST3,9,Don’t know/Not Sure Or Refused/Missing Notes: LASTDEN4=7 or 9 or Missing,Mã đặc biệt
+_MICHD,1,Reported having MI or CHD Notes: CVDINFR4=1 OR CVDCRHD4=1,Giá trị hợp lệ
+_MICHD,2,Did not report having MI or CHD Notes: CVDINFR4=2 AND CVDCRHD4=2,Giá trị hợp lệ
+_MICHD,BLANK,"Not asked or Missing Notes: CVDINFR4=7, 9 or Missing OR CVDCRHD4=7, 9, or Missing",Ô trống theo Codebook
+_LTASTH1,1,No Notes: ASTHMA3 = 2,Giá trị hợp lệ
+_LTASTH1,2,Yes Notes: ASTHMA3 = 1,Giá trị hợp lệ
+_LTASTH1,9,Don’t know/Not Sure Or Refused/Missing Notes: ASTHMA3 = 7 or 9 or Missing,Mã đặc biệt
+_CASTHM1,1,No Notes: ASTHMA3 = 2 or ASTHMA3 = 1 and ASTHNOW = 2,Giá trị hợp lệ
+_CASTHM1,2,Yes Notes: ASTHMA3 = 1 and ASTHNOW = 1,Giá trị hợp lệ
+_CASTHM1,9,Don’t know/Not Sure Or Refused/Missing Notes: ASTHMA3 = 7 or 9 or Missing or ASTHNOW = 7 or 9 or Missing,Mã đặc biệt
+_ASTHMS1,1,Current Notes: ASTHMA3 = 1 and ASTHNOW = 1,Giá trị hợp lệ
+_ASTHMS1,2,Former Notes: ASTHMA3 = 1 and ASTHNOW = 2,Giá trị hợp lệ
+_ASTHMS1,3,Never Notes: ASTHMA3 = 2,Giá trị hợp lệ
+_ASTHMS1,9,Don’t know/Not Sure Or Refused/Missing Notes: ASTHMA3 = 7 or 9 or Missing or ASTHNOW = 7 or 9 or Missing,Mã đặc biệt
+_DRDXAR2,1,Diagnosed with arthritis Notes: HAVARTH4=1,Giá trị hợp lệ
+_DRDXAR2,2,Not diagnosed with arthritis Notes: HAVARTH4=2,Giá trị hợp lệ
+_DRDXAR2,BLANK,"Don’t know/Not Sure/Refused/Missing Notes: HAVARTH4=7,9, or missing",Ô trống theo Codebook
+_MRACE1,1,White only Notes: MRACASC1 = 10,Giá trị hợp lệ
+_MRACE1,2,Black or African American only Notes: MRACASC1 = 20,Giá trị hợp lệ
+_MRACE1,3,American Indian or Alaskan Native only Notes: MRACASC1 = 30,Giá trị hợp lệ
+_MRACE1,4,"Asian Only Notes: MRACASC1 = 40,41,42,43,44,45,46,47",Giá trị hợp lệ
+_MRACE1,5,"Native Hawaiian or other Pacific Islander only Notes: MRACASC1 = 50,51,52,53,54",Giá trị hợp lệ
+_MRACE1,6,Other race only Notes: MRACASC1 = 60,Giá trị hợp lệ
+_MRACE1,7,Multiracial Notes: MRACASC1 >= 100,Giá trị hợp lệ
+_MRACE1,77,Don’t know/Not sure Notes: MRACASC1 = 77,Mã đặc biệt
+_MRACE1,99,Refused Notes: MRACASC1 = 99,Mã đặc biệt
+_MRACE1,BLANK,Missing Notes: MRACASC1 = Missing,Ô trống theo Codebook
+_HISPANC,1,"Hispanic, Latino/a, or Spanish origin",Giá trị hợp lệ
+_HISPANC,2,"Not of Hispanic, Latino/a, or Spanish origin",Giá trị hợp lệ
+_HISPANC,9,"Don — t Know, Refused or Missing",Mã đặc biệt
+_RACE,1,"White only, non-Hispanic Notes: _HISPANC = 2 and _MRACE1 = 10",Giá trị hợp lệ
+_RACE,2,"Black only, non-Hispanic Notes: _HISPANC = 2 and _MRACE1 = 20",Giá trị hợp lệ
+_RACE,3,"American Indian or Alaskan Native only, Non-Hispanic Notes: _HISPANC = 2 and _MRACE1 = 30",Giá trị hợp lệ
+_RACE,4,"Asian only, non-Hispanic Notes: _HISPANC = 2 and _MRACE1 = 40,41,42,43,44,45,46,47",Giá trị hợp lệ
+_RACE,5,"Native Hawaiian or other Pacific Islander only, Non-Hispanic Notes: _HISPANC = 2 and _MRACE1 = 50,51,52,53,54",Giá trị hợp lệ
+_RACE,6,"Other race only, non-Hispanic Notes: _HISPANC = 2 and _MRACE1 = 60",Giá trị hợp lệ
+_RACE,7,"Multiracial, non-Hispanic Notes: _HISPANC = 2 and _MRACE1 = 77",Giá trị hợp lệ
+_RACE,8,Hispanic Notes: _HISPANC = 1,Giá trị hợp lệ
+_RACE,9,Don’t know/Not sure/Refused Notes: _HISPANC = 7 or 9 or _MRACE1 = 77 or 99 and _HISPANC = 2,Mã đặc biệt
+_RACEG21,1,Non-Hispanic White Notes: _RACE = 1,Giá trị hợp lệ
+_RACEG21,2,Non-White or Hispanic Notes: _RACE = 2 or 3 or 4 or 5 or 6 or 7 or 8,Giá trị hợp lệ
+_RACEG21,9,Don’t know/Not sure/Refused Notes: _RACE = 9,Mã đặc biệt
+_RACEGR3,1,"White only, Non-Hispanic",Giá trị hợp lệ
+_RACEGR3,2,"Black only, Non-Hispanic",Giá trị hợp lệ
+_RACEGR3,3,"Other race only, Non-Hispanic",Giá trị hợp lệ
+_RACEGR3,4,"Multiracial, Non-Hispanic",Giá trị hợp lệ
+_RACEGR3,5,Hispanic,Giá trị hợp lệ
+_RACEGR3,9,Don’t know/Not sure/Refused,Mã đặc biệt
+_RACEPRV,1,"White only, non-Hispanic Notes: _RACE=1 or _RACE=9 and _IMPRACE=1",Giá trị hợp lệ
+_RACEPRV,2,"Black only, non-Hispanic Notes: _RACE=2 or _RACE=9 and _IMPRACE=2",Giá trị hợp lệ
+_RACEPRV,3,"American Indian or Alaskan Native only, Non-Hispanic Notes: _RACE=3 or _RACE=9 and _IMPRACE=4",Giá trị hợp lệ
+_RACEPRV,4,"Asian only, non-Hispanic Notes: _RACE=4 or _RACE=9 and _IMPRACE=3",Giá trị hợp lệ
+_RACEPRV,5,"Native Hawaiian or other Pacific Islander only, Non-Hispanic Notes: _RACE=5",Giá trị hợp lệ
+_RACEPRV,6,"Other race only, non-Hispanic Notes: _RACE=6 or _RACE=9 and _IMPRACE=6",Giá trị hợp lệ
+_RACEPRV,7,"Multiracial, non-Hispanic Notes: _RACE=7",Giá trị hợp lệ
+_RACEPRV,8,Hispanic Notes: _RACE=8 or _RACE=9 and _IMPRACE==5,Giá trị hợp lệ
+_SEX,1,Male Notes: SEXVAR=1,Giá trị hợp lệ
+_SEX,2,Female Notes: SEXVAR=2,Giá trị hợp lệ
+_AGEG5YR,1,Age 18 to 24 Notes: 18 <= AGE <= 24,Giá trị hợp lệ
+_AGEG5YR,2,Age 25 to 29 Notes: 25 <= AGE <= 29,Giá trị hợp lệ
+_AGEG5YR,3,Age 30 to 34 Notes: 30 <= AGE <= 34,Giá trị hợp lệ
+_AGEG5YR,4,Age 35 to 39 Notes: 35 <= AGE <= 39,Giá trị hợp lệ
+_AGEG5YR,5,Age 40 to 44 Notes: 40 <= AGE <= 44,Giá trị hợp lệ
+_AGEG5YR,6,Age 45 to 49 Notes: 45 <= AGE <= 49,Giá trị hợp lệ
+_AGEG5YR,7,Age 50 to 54 Notes: 50 <= AGE <= 54,Giá trị hợp lệ
+_AGEG5YR,8,Age 55 to 59 Notes: 55 <= AGE <= 59,Giá trị hợp lệ
+_AGEG5YR,9,Age 60 to 64 Notes: 60 <= AGE <= 64,Giá trị hợp lệ
+_AGEG5YR,10,Age 65 to 69 Notes: 65 <= AGE <= 69,Giá trị hợp lệ
+_AGEG5YR,11,Age 70 to 74 Notes: 70 <= AGE <= 74,Giá trị hợp lệ
+_AGEG5YR,12,Age 75 to 79 Notes: 75 <= AGE <= 79,Giá trị hợp lệ
+_AGEG5YR,13,Age 80 or older Notes: 80 <= AGE <= 99,Giá trị hợp lệ
+_AGEG5YR,14,Don’t know/Refused/Missing Notes: 7 <= AGE <= 9,Mã đặc biệt
+_AGE65YR,1,Age 18 to 64 Notes: 18 <= AGE <= 64,Giá trị hợp lệ
+_AGE65YR,2,Age 65 or older Notes: 65 <= AGE <= 99,Giá trị hợp lệ
+_AGE65YR,3,Don’t know/Refused/Missing Notes: 7 <= AGE <= 9,Mã đặc biệt
+_AGE80,18 - 24,Imputed Age 18 to 24,Giá trị hợp lệ
+_AGE80,25 - 29,Imputed Age 25 to 29,Giá trị hợp lệ
+_AGE80,30 - 34,Imputed Age 30 to 34,Giá trị hợp lệ
+_AGE80,35 - 39,Imputed Age 35 to 39,Giá trị hợp lệ
+_AGE80,40 - 44,Imputed Age 40 to 44,Giá trị hợp lệ
+_AGE80,45 - 49,Imputed Age 45 to 49,Giá trị hợp lệ
+_AGE80,50 - 54,Imputed Age 50 to 54,Giá trị hợp lệ
+_AGE80,55 - 59,Imputed Age 55 to 59,Giá trị hợp lệ
+_AGE80,60 - 64,Imputed Age 60 to 64,Giá trị hợp lệ
+_AGE80,65 - 69,Imputed Age 65 to 69,Giá trị hợp lệ
+_AGE80,70 - 74,Imputed Age 70 to 74,Giá trị hợp lệ
+_AGE80,75 - 79,Imputed Age 75 to 79,Giá trị hợp lệ
+_AGE80,80 - 99,Imputed Age 80 or older,Giá trị hợp lệ
+_AGE_G,1,Age 18 to 24 Notes: 18 <= _IMPAGE <= 24,Giá trị hợp lệ
+_AGE_G,2,Age 25 to 34 Notes: 25 <= _IMPAGE <= 34,Giá trị hợp lệ
+_AGE_G,3,Age 35 to 44 Notes: 35 <= _IMPAGE <= 44,Giá trị hợp lệ
+_AGE_G,4,Age 45 to 54 Notes: 45 <= _IMPAGE <= 54,Giá trị hợp lệ
+_AGE_G,5,Age 55 to 64 Notes: 55 <= _IMPAGE <= 64,Giá trị hợp lệ
+_AGE_G,6,Age 65 or older Notes: _IMPAGE => 65,Giá trị hợp lệ
+HTIN4,36 - 95,Height in inches Notes: 0300 <= HEIGHT3 <= 0711,Giá trị hợp lệ
+HTIN4,BLANK,"Don’t know/Refused/Not asked or Missing Notes: HEIGHT3=777, 999, 7777, 9999, or HEIGHT3 < 36 inches or HEIGHT3 > 95 inches, or HEIGHT3=missing, or HEIGHT3=metric value",Ô trống theo Codebook
+HTM4,91 - 244,Height in meters [2 implied decimal places] Notes: 0300 <= HEIGHT3 <= 0711 or 9091 <= HEIGHT3 <= 9244 (non-metric HEIGHT3 value multiplied by .0254),Giá trị hợp lệ
+HTM4,BLANK,Don’t know/Refused/Not asked or Missing Notes: HEIGHT3 = 7777 or 9999 or outside accepted values or HEIGHT3=missing,Ô trống theo Codebook
+WTKG3,2300 - 29500,Weight in kilograms [2 implied decimal places] Notes: 0001 <= WEIGHT2 <= 650 or 9023 <= WEIGHT2 <= 9295 (non-metric WEIGHT2 value divided by 2.2046),Giá trị hợp lệ
+WTKG3,BLANK,Don’t know/Refused/Not asked or Missing Notes: WEIGHT2 = 7777 or 9999 or not in accepted values or WEIGHT2 = Missing,Ô trống theo Codebook
+_BMI5,1 - 9999,1 or greater Notes: WTKG3/(HTM4*HTM4) (Has 2 implied decimal places),Giá trị hợp lệ
+_BMI5,BLANK,Don’t know/Refused/Missing Notes: WTKG3 = 777 or 999 or HTM4 = 777 or 999,Ô trống theo Codebook
+_BMI5CAT,1,Underweight Notes: _BMI5 < 1850 (_BMI5 has 2 implied decimal places),Giá trị hợp lệ
+_BMI5CAT,2,Normal Weight Notes: 1850 <= _BMI5 < 2500,Giá trị hợp lệ
+_BMI5CAT,3,Overweight Notes: 2500 <= _BMI5 < 3000,Giá trị hợp lệ
+_BMI5CAT,4,Obese Notes: 3000 <= _BMI5 < 9999,Giá trị hợp lệ
+_BMI5CAT,BLANK,Don’t know/Refused/Missing Notes: _BMI5 = 9999,Ô trống theo Codebook
+_RFBMI5,1,No Notes: 1200 <= _BMI5 < 2500 (_BMI5 has 2 implied decimal places),Giá trị hợp lệ
+_RFBMI5,2,Yes Notes: 2500 <= _BMI5 < 9999,Giá trị hợp lệ
+_RFBMI5,9,Don’t know/Refused/Missing Notes: _BMI5 = 9999,Mã đặc biệt
+_CHLDCNT,1,No children in household Notes: CHILDREN = 88,Giá trị hợp lệ
+_CHLDCNT,2,One child in household Notes: CHILDREN = 01,Giá trị hợp lệ
+_CHLDCNT,3,Two children in household Notes: CHILDREN = 02,Giá trị hợp lệ
+_CHLDCNT,4,Three children in household Notes: CHILDREN = 03,Giá trị hợp lệ
+_CHLDCNT,5,Four children in household Notes: CHILDREN = 04,Giá trị hợp lệ
+_CHLDCNT,6,Five or more children in household Notes: 05 <= CHILDREN < 88,Giá trị hợp lệ
+_CHLDCNT,9,Don’t know/Not sure/Missing Notes: CHILDREN = 99,Mã đặc biệt
+_CHLDCNT,BLANK,,Ô trống theo Codebook
+_EDUCAG,1,Did not graduate High School Notes: EDUCA = 1 or 2 or 3,Giá trị hợp lệ
+_EDUCAG,2,Graduated High School Notes: EDUCA = 4,Giá trị hợp lệ
+_EDUCAG,3,Attended College or Technical School Notes: EDUCA = 5,Giá trị hợp lệ
+_EDUCAG,4,Graduated from College or Technical School Notes: EDUCA = 6,Giá trị hợp lệ
+_EDUCAG,9,Don’t know/Not sure/Missing Notes: EDUCA = 9 or Missing,Mã đặc biệt
+_INCOMG1,1,"Less than $15,000 Notes: INCOME3=1,2",Giá trị hợp lệ
+_INCOMG1,2,"$15,000 to < $25,000 Notes: INCOME3=3,4",Giá trị hợp lệ
+_INCOMG1,3,"$25,000 to < $35,000 Notes: INCOME3=5",Giá trị hợp lệ
+_INCOMG1,4,"$35,000 to < $50,000 Notes: INCOME3=6",Giá trị hợp lệ
+_INCOMG1,5,"$50,000 to < $100,000 Notes: INCOME3=7,8",Giá trị hợp lệ
+_INCOMG1,6,"$100,000 to < $200,000 Notes: INCOME3=9,10",Giá trị hợp lệ
+_INCOMG1,7,"$200,000 or more Notes: INCOME3=11",Giá trị hợp lệ
+_INCOMG1,9,"Don’t know/Not sure/Missing Notes: INCOME3=77, 99, or Missing",Mã đặc biệt
+_RFMAM23,1,Yes Notes: SEXVAR=2 and _IMPAGE => 40and HADMAM = 1 and HOWLONG = 1 or 2,Giá trị hợp lệ
+_RFMAM23,2,No Notes: SEXVAR=2and _IMPAGE => 40 and HADMAM = 1 and HOWLONG = 3 or 4 or 5,Giá trị hợp lệ
+_RFMAM23,9,Don’t know/Not Sure/Refused Notes: SEXVAR=2 and _IMPAGE => 40 and HADMAM = 1 and HOWLONG = 7 or 9 or SEXVAR=2 and HADMAM = 7 or 9,Mã đặc biệt
+_RFMAM23,BLANK,Missing or Age < 40 or Male Notes: SEXVAR=1 or SEXVAR=2 and _IMPAGE < 40 or SEXVAR=2 and _IMPAGE => 40 and HADMAM = missing,Ô trống theo Codebook
+_MAM402Y,1,Received a mammogram within the past 2 years. Notes: SEXVAR=2 and 40 <= _IMPAGE <= 74 and HADMAM = 1 and HOWLONG = 1 or 2,Giá trị hợp lệ
+_MAM402Y,2,Did not receive a mammogram within the past 2 years. Notes: SEXVAR=2 and 40 <= _IMPAGE <= 74 and HADMAM = 1 and HOWLONG = 3 or 4 or 5 or HADMAM = 2,Giá trị hợp lệ
+_MAM402Y,BLANK,"Missing, _IMPAGE < 40 or > 74 or Male Notes: SEXVAR=1 or SEXVAR=2 and _IMPAGE < 40 or SEXVAR=2 and _IMPAGE > 74 or SEXVAR=2 and 40 <= IMPAGE <= 74 and HADMAM = missing or HOWLONG = missing",Ô trống theo Codebook
+_CRVSCRN,1,Had PAP test in last 3 years or HPV test in last 5 years Notes: CERVSCRN=1 and (CRVCLPAP=1 and 1<=CRVCLCNC<=3) or (CRVCLPAP=2 and CRVCLHPV=1 and 1<=CRVCLCNC<=4),Giá trị hợp lệ
+_CRVSCRN,2,Had PAP test more than 3 years ago and HPV test more than 5 years ago Notes: CERVSCRN=1 and (CRVCLPAP=1 and 4<=CRVCLCNC<=5) and (CRVCLPAP=2 and CRVCLHPV=1 and CRVCLCNC=5),Giá trị hợp lệ
+_CRVSCRN,3,Have not had PAP or HPV test Notes: CERVSCRN=2 or (CERVSCRN=1 and CRVCLPAP=2 and CRVCLHPV=2),Giá trị hợp lệ
+_CRVSCRN,BLANK,"Don’t know/Refused/Missing or male respondents Notes: SEXVAR=1 or CERVSCRN=7,9,missing, or CRVCLPAP=7,9,missing",Ô trống theo Codebook
+_RFPAP37,1,Had PAP test in last 3 years Notes: SEXVAR=2 and HADHYST2=2 and (21<=_IMPAGE<=65) and CERVSCRN=1 and CRVCLPAP=1 and 1<=CRVCLCNC<=3,Giá trị hợp lệ
+_RFPAP37,2,Had PAP test more than 3 years ago or have not had one Notes: SEXVAR=2 and HADHYST2=2 and (21<=_IMPAGE<=65) and (CERVSCRN=1 and (CRVCLPAP=1 and 4<=CRVCLCNC<=4) or CRVCLPAP=2) or CERVSCRN=2,Giá trị hợp lệ
+_RFPAP37,BLANK,"Don’t know/Refused/Missing or male respondents Notes: SEXVAR=1 or SEXVAR=2 and HADHYST2=1,7,9 or _IMPAGE<21 or _IMPAGE>65 or CERVSCRN=7,9,missing or CRVCLPAP=7,9,missing or CRVCLCNC=7,9,missing",Ô trống theo Codebook
+_HPV5YR1,1,Had HPV test in last 5 years Notes: SEXVAR=2 and HADHYST2=2 and 30<=_IMPAGE<=65 and CERVSCRN=1 and CRVCLHPV=1 and 1<=CRVCLCNC<=4,Giá trị hợp lệ
+_HPV5YR1,2,Had HPV test more than 5 years ago or have not had one Notes: SEXVAR=2 and HADHYST2=2 and (30<=_IMPAGE<=65) and CERVSCRN=2 or (CERVSCRN=1 and (CRVCLHPV=2 or (CRVCLHPV=1 and CRVCLCNC=5))),Giá trị hợp lệ
+_HPV5YR1,BLANK,"Don’t know/Refused/Missing or male respondents Notes: SEXVAR=1 or SEXVAR=2 and _IMPAGE<30 or _IMPAGE>65 or CERVSCRN=7,9,missing or CRVCLHPV=7,9,missing or CRVCLCNC=7,9,missing",Ô trống theo Codebook
+_PAPHPV1,1,Had PAP test in last 3 years or HPV test in last 5 years Notes: SEXVAR=2 and _RFPAP36=1 or _HPV5YR1=1,Giá trị hợp lệ
+_PAPHPV1,2,Have not had PAP test in last 3 years and HPV test in last 5 years Notes: SEXVAR=2 and _RFPAP36=2 and _HPV5YR1=2,Giá trị hợp lệ
+_PAPHPV1,BLANK,Don’t know/Refused/Missing or male respondents Notes: SEXVAR=1 or SEXVAR=2 and _RFPAP36=missing or _HPV5YR1=missing,Ô trống theo Codebook
+_HADCOLN,1,"Have had a colonoscopy Notes: HADSIGM4=1 and COLNSIGM=1,3",Giá trị hợp lệ
+_HADCOLN,2,Have not had a colonoscopy Notes: HADSIGM4=1 and COLNSIGM=2 or HADSIGM4=2,Giá trị hợp lệ
+_HADCOLN,BLANK,"Don’t know/Refused/Missing Notes: HADSIGM4=7,9,missing or COLNSIGM=7,9,missing",Ô trống theo Codebook
+_CLNSCP2,1,"Had a colonoscopy in the past ten years Notes: 45 </= _IMPAGE </= 75 and _HADCOLN =1 and COLNTES1=1,2,3,4",Giá trị hợp lệ
+_CLNSCP2,2,Had a colonoscopy ten or more years ago Notes: 45 </= _IMPAGE </= 75 and _HADCOLN=1 and COLNTES1=5,Giá trị hợp lệ
+_CLNSCP2,3,Have never had a colonoscopy Notes: 45 </= _IMPAGE </= 75 and _HADCOLN=2,Giá trị hợp lệ
+_CLNSCP2,BLANK,"Missing, Age < 45, Age > 75 Notes: 45 </= _IMPAGE </= 75 and _HADCOLN=missing or COLNTES1=missing or _IMPAGE < 45 or _IMPAGE > 75",Ô trống theo Codebook
+_HADSIGM,1,"Have had a sigmoidoscopy Notes: HADSIGM4=1 and COLNSIGM=2,3",Giá trị hợp lệ
+_HADSIGM,2,Have not had a sigmoidoscopy Notes: HADSIGM4=1 and COLNSIGM=1 or HADSIGM4=2,Giá trị hợp lệ
+_HADSIGM,BLANK,"Don’t know/Refused/Missing Notes: HADSIGM4=7,9,missing or COLNSIGM=7,9,missing",Ô trống theo Codebook
+_SGMSCP2,1,"Have had a sigmoidoscopy in the past 5 years Notes: 45 </= _IMPAGE </= 75 and _HADSIGM=1 and SIGMTES1=1,2,3",Giá trị hợp lệ
+_SGMSCP2,2,"Have had a sigmoidoscopy 5 or more years ago Notes: 45 </= _IMPAGE </= 75 and _HADSIGM=1 and SIGMTES1=4,5",Giá trị hợp lệ
+_SGMSCP2,3,Have never had a sigmoidoscopy Notes: 45 </= _IMPAGE </= 75 and _HADSIGM=2,Giá trị hợp lệ
+_SGMSCP2,BLANK,"Missing, Age < 45, Age > 75 Notes: 45 </= _IMPAGE </= 75 and _HADSIGM=missing or SIGMTES1=missing or _IMPAGE < 45 or _IMPAGE > 75",Ô trống theo Codebook
+_SGMS102,1,"Have had a sigmoidoscopy in the past 10 years Notes: 45 </= _IMPAGE </= 75 and _HADSIGM=1 and SIGMTES1=1,2,3,4",Giá trị hợp lệ
+_SGMS102,2,Have had a sigmoidoscopy 10 or more years ago Notes: 45 </= _IMPAGE </= 75 and _HADSIGM=1 and SIGMTES1=5,Giá trị hợp lệ
+_SGMS102,3,Have never had a sigmoidoscopy Notes: 45 </= _IMPAGE </= 75 and _HADSIGM=2,Giá trị hợp lệ
+_SGMS102,BLANK,"Missing, Age < 45, Age > 75 Notes: 45 </= _IMPAGE </= 75 and _HADSIGM=7,9 or missing or SIGMTES1=7,9 or missing or _IMPAGE < 45 or _IMPAGE > 75",Ô trống theo Codebook
+_RFBLDS6,1,Had a blood stool test in the past year Notes: 45 </= _IMPAGE </= 75 and COLNCNCR=1 and SMALSTOL=1 and STOLTEST=1,Giá trị hợp lệ
+_RFBLDS6,2,"Have had a blood stool test one or more years ago Notes: 45 </= _IMPAGE </= 75 and COLNCNCR=1 and SMALSTOL=1 and STOLTEST=2,3,4,5",Giá trị hợp lệ
+_RFBLDS6,3,Have never had a blood stool test Notes: 45 </= _IMPAGE </= 75 and (COLNCNCR=1 and SMALSTOL=2) or COLNCNCR=2,Giá trị hợp lệ
+_RFBLDS6,BLANK,"Missing, Age < 45, Age > 75 or CONLCNCR=7, 9 Notes: 45 </= _IMPAGE </= 75 and SMALSTOL=missing or STOLTEST=missing or _IMPAGE < 45 or _IMPAGE > 75 or COLNCNCR=7,9, or missing",Ô trống theo Codebook
+_STOLDN2,1,"Had a stool DNA test in the past 3 years Notes: 45 </= _IMPAGE </= 75 and COLNCNCR=1 and STOOLDN2=1 and SDNATES1=1,2,3",Giá trị hợp lệ
+_STOLDN2,2,"Have had a stool DNA test 3 or more years ago Notes: 45 </= _IMPAGE </= 75 and COLNCNCR=1 and STOOLDN2=1 and SDNATES1=4,5",Giá trị hợp lệ
+_STOLDN2,3,Have never had a stool DNA test Notes: 45 </= _IMPAGE </= 75 and (COLNCNCR=1 and STOOLDN2=2) or COLNCNCR=2,Giá trị hợp lệ
+_STOLDN2,BLANK,"Missing, Age < 45, Age > 75 or CONLCNCR=7, 9 Notes: 45 </= _IMPAGE </= 75 and STOOLDN2=missing or SDNATES1=missing or _IMPAGE < 45 or _IMPAGE > 75 or COLNCNCR=7,9, or missing",Ô trống theo Codebook
+_VIRCOL2,1,"Had a virtual colonoscopy in the past 5 years Notes: 45 </= _IMPAGE </= 75 and COLNCNCR=1 and VIRCOLO1=1 and VCLNTES2=1,2,3",Giá trị hợp lệ
+_VIRCOL2,2,"Have not had a virtual colonoscopy in the past 5 or more years Notes: 45 </= _IMPAGE </= 75 and COLNCNCR=1 and VIRCOLO1=1 and VCLNTES2=4,5",Giá trị hợp lệ
+_VIRCOL2,3,Have never had a virtual colonoscopy Notes: 45 </= _IMPAGE </= 75 and (COLNCNCR=1 and VIRCOLO1=2) or COLNCNCR=2,Giá trị hợp lệ
+_VIRCOL2,BLANK,"Missing, Age < 45, Age > 75 or CONLCNCR=7, 9 Notes: 45 </= _IMPAGE </= 75 and VIRCOLO1=missing or VCLNTES2=missing or _IMPAGE < 45 or _IMPAGE > 75 or COLNCNCR=7,9, or missing",Ô trống theo Codebook
+_SBONTI2,1,Both on time Notes: 45 </= _IMPAGE </= 75 and COLNCNCR=1 and _SGMS102=1 and _RFBLDS6=1,Giá trị hợp lệ
+_SBONTI2,2,At least one not on time Notes: 45 </= _IMPAGE </= 75 and (COLNCNCR=1 and (_SGMS102=2 or _RFBLDS6=2) or (_SGMS1023 or _RFBLDS63)) or (COLNCNCR=2 and _SGMS1023),Giá trị hợp lệ
+_SBONTI2,3,Never had either Notes: 45 </= _IMPAGE </= 75 and (COLNCNCR=1 and _SGMS102=3 and _RFBLDS6=3) or (COLNCNCR=2 and _SGMS102=3),Giá trị hợp lệ
+_SBONTI2,BLANK,"Missing, Age < 45, Age > 75 Notes: 45 </= _IMPAGE </= 75 and _SGMS102=missing or _RFBLDS6=missing or COLNCNCR=7, 9, or missing or _IMPAGE < 45 or _IMPAGE > 75",Ô trống theo Codebook
+_CRCREC3,1,Had at least one of the recommended CRC tests within the recommended time interval Notes: 45 </= _IMPAGE </= 75 and _RFBLDS6=1 or _SGMSCP2=1 or _CLNSCP2=1 or _STOLDN2=1 or _VIRCOL2=1 or _SBONTI2=1,Giá trị hợp lệ
+_CRCREC3,2,"Did not have any of the recommended CRC tests within the recommended time interval Notes: 45 </= _IMPAGE </= 75 and (COLNCNCR=1 and _RFBLDS6, _SGMSCP2, _CLNSCP2, _STOLDN2, _VIRCOL2, and _SBONTI2 not all equal to 3 or missing) or (COLNCNCR=2 AND _CLNSCP2 missing AND _SGMSCP2 missing)",Giá trị hợp lệ
+_CRCREC3,3,Have never had any of the recommended CRC tests Notes: 45 </= _IMPAGE </= 75 and (COLNCNCR=1 and _RFBLDS6=3 and _SGMSCP2=3 and _CLNSCP2 =3 and _STOLDN2=3 and _VIRCOL2=3 and _SBONTI2=3) or (COLNCNCR=2 and _CLNSCP2=3 and _SGMSCP2=3),Giá trị hợp lệ
+_CRCREC3,BLANK,"Missing, Age < 45, Age > 75 Notes: 45 </= _IMPAGE </= 75 and _RFBLDS6=missing or _SGMSCP2=missing or _CLNSCP2=missing or _STOLDN2=missing or _VIRCOL2=missing or _SBONTI2=missing or _IMPAGE < 45 or _IMPAGE > 75",Ô trống theo Codebook
+_SMOKER3,1,Current smoker - now smokes every day Notes: SMOKE100 = 1 and SMOKEDAY = 1,Giá trị hợp lệ
+_SMOKER3,2,Current smoker - now smokes some days Notes: SMOKE100 = 1 and SMOKEDAY = 2,Giá trị hợp lệ
+_SMOKER3,3,Former smoker Notes: SMOKE100 = 1 and SMOKEDAY = 3,Giá trị hợp lệ
+_SMOKER3,4,Never smoked Notes: SMOKE100 = 2,Giá trị hợp lệ
+_SMOKER3,9,Don’t know/Refused/Missing Notes: SMOKE100 = 1 and SMOKEDAY = 9 or SMOKE100 = 7 or 9 or Missing,Mã đặc biệt
+_RFSMOK3,1,No Notes: _SMOKER3 = 3 or 4,Giá trị hợp lệ
+_RFSMOK3,2,Yes Notes: _SMOKER3 = 1 or 2,Giá trị hợp lệ
+_RFSMOK3,9,Don’t know/Refused/Missing Notes: _SMOKER3 = 9,Mã đặc biệt
+_CURECI3,1,"Not currently using E-cigarettes Notes: ECIGNOW3=1, 4",Giá trị hợp lệ
+_CURECI3,2,"Current E-cigarette user Notes: ECIGNOW3=2,3",Giá trị hợp lệ
+_CURECI3,9,"Don’t know/Refused/Missing Notes: ECIGNOW3=7,9, or Missing",Mã đặc biệt
+LCSLAST_,1 - 80,Age in Years,Giá trị hợp lệ
+LCSLAST_,81,Age in Years (81+),Giá trị hợp lệ
+LCSLAST_,BLANK,,Ô trống theo Codebook
+LCSNUMC_,1 - 300,Number of cigarettes,Giá trị hợp lệ
+LCSNUMC_,BLANK,Not asked or Missing,Ô trống theo Codebook
+_LCSAGE,1,Imputed Age 18 to 49,Giá trị hợp lệ
+_LCSAGE,2,Imputed Age 50 to 80,Giá trị hợp lệ
+_LCSAGE,3,Imputed Age 81 or older,Giá trị hợp lệ
+_LCSYSMK,0 - 100,Years smoked cigarettes Notes: _IMPAGE-LCSFIRST or LCSFIRST-LCSLAST,Giá trị hợp lệ
+_LCSYSMK,BLANK,Don’t know/Refused/Missing,Ô trống theo Codebook
+_PACKDAY,0 - 100,Number of packs of cigarettes smoked per day Notes: _PACKDAY=(LCSNUMCG_/20),Giá trị hợp lệ
+_PACKDAY,BLANK,Don’t know/Refused/Missing,Ô trống theo Codebook
+_PACKYRS,0 - 999,Number of years smoked reported packs per day Notes: _PACKYRS=round(_YRSSMOK*_PACKDAY),Giá trị hợp lệ
+_PACKYRS,BLANK,Don’t know/Refused/Missing,Ô trống theo Codebook
+_LCSYQTS,0 - 100,Number of years since last smoked cigarettes Notes: _IMPAGE-LCSLAST,Giá trị hợp lệ
+_LCSYQTS,BLANK,Don’t know/Refused/Missing,Ô trống theo Codebook
+_LCSYQTS,HIDDEN,,Giá trị hợp lệ
+_LCSSMKG,1,"Current smoker, 20+ Pack Years",Giá trị hợp lệ
+_LCSSMKG,2,"Former smoker, 20+ Pack Years, quit < 15 years",Giá trị hợp lệ
+_LCSSMKG,3,"Current smoker, < 20 Pack Years",Giá trị hợp lệ
+_LCSSMKG,4,"Former smoker, 20+ Pack Years, quit >=15 years",Giá trị hợp lệ
+_LCSSMKG,5,"Former smoker, < 20 Pack Years",Giá trị hợp lệ
+_LCSSMKG,6,Never smoker,Giá trị hợp lệ
+_LCSSMKG,BLANK,Don’t know/Refused/Missing,Ô trống theo Codebook
+_LCSELIG,1,Meet USPSTF Eligibility Criteria,Giá trị hợp lệ
+_LCSELIG,2,Do Not Meet USPSTF Eligibility Criteria,Giá trị hợp lệ
+_LCSELIG,BLANK,Don’t know/Refused/Missing,Ô trống theo Codebook
+_LCSCTSN,1,Had Chest CT Scan to Screen for Lung Cancer Within 1 Year,Giá trị hợp lệ
+_LCSCTSN,2,Had Chest CT Scan to Screen for Lung Cancer Within more than 1 Year ago,Giá trị hợp lệ
+_LCSCTSN,3,Had Chest CT Scan for Other Reason,Giá trị hợp lệ
+_LCSCTSN,4,Never had a Chest CT Scan,Giá trị hợp lệ
+_LCSCTSN,BLANK,Don’t know/Refused/Missing,Ô trống theo Codebook
+_LCSPSTF,1,Meet USPSTF Guidelines Notes: _LCSELIG=1 and _LCSCTSN=1,Giá trị hợp lệ
+_LCSPSTF,2,"Do Not Meet USPSTF Guidelines Notes: _LCSELIG=1 and _LCSCTSN=2,3,4",Giá trị hợp lệ
+_LCSPSTF,9,"Not Eligible, Don’t know/Not sure, Refused, or Missing Notes: _LCSELIG=2",Mã đặc biệt
+_LCSPSTF,BLANK,Not asked or Missing,Ô trống theo Codebook
+DRNKANY6,1,Yes Notes: 1 <= ALCDAY4 <= 231,Giá trị hợp lệ
+DRNKANY6,2,No Notes: ALCDAY4=888,Giá trị hợp lệ
+DRNKANY6,7,Don’t know/Not Sure Notes: ALCDAY4=777,Mã đặc biệt
+DRNKANY6,9,"Refused/Missing Notes: ALCDAY4=999, Missing",Mã đặc biệt
+DROCDY4_,0,No Drink-Occasions per day Notes: ALCDAY4 = 888,Giá trị hợp lệ
+DROCDY4_,1 - 899,Drink-Occasions per day Notes: ALCDAY4 <= 231,Giá trị hợp lệ
+DROCDY4_,900,Don’t know/Not Sure Or Refused/Missing Notes: ALCDAY4 = 777 or 999 or Missing,Mã đặc biệt
+DROCDY4_,BLANK,,Ô trống theo Codebook
+_RFBING6,1,No Notes: ALCDAY4<231 and DRNK3GE5=88; or ALCDAY4=888,Giá trị hợp lệ
+_RFBING6,2,Yes Notes: ALCDAY4<231 and 1<=DRNK3GE5<=76,Giá trị hợp lệ
+_RFBING6,9,"Don’t know/Refused/Missing Notes: DRNK3GE5=77, 99, missing; or ALCDAY4=777, 999, missing",Mã đặc biệt
+_DRNKWK3,0,Did not drink Notes: DROCDY4_=0 or AVEDRNK4=88,Giá trị hợp lệ
+_DRNKWK3,1 - 98999,Number of drinks per week Notes: 0 < DROCDY4_ < 990,Giá trị hợp lệ
+_DRNKWK3,99900,"Don’t know/Not sure/Refused/Missing Notes: AVEDRNK4=.,77,99 or DROCDY4_=900",Mã đặc biệt
+_RFDRHV9,1,No Notes: SEXVAR=1 and _DRNKWK3 <= 1400 or SEXVAR=2 and _DRNKWK3 <= 700 or ALCDAY4=888,Giá trị hợp lệ
+_RFDRHV9,2,Yes Notes: SEXVAR=1 and _DRNKWK3 > 1400 or SEXVAR=2 and _DRNKWK3 > 700,Giá trị hợp lệ
+_RFDRHV9,9,"Don’t know/Refused/Missing Notes: ALCDAY5=777, 999, or Missing, or _DRNKWK3=99, or Missing",Mã đặc biệt
+_FLSHOT7,1,Yes Notes: AGE >=65 and FLUSHOT7 = 1,Giá trị hợp lệ
+_FLSHOT7,2,No Notes: AGE >=65 and FLUSHOT7 = 2,Giá trị hợp lệ
+_FLSHOT7,9,Don’t know/Not Sure Or Refused/Missing,Mã đặc biệt
+_FLSHOT7,BLANK,Age < 65,Ô trống theo Codebook
+_PNEUMO3,1,Yes Notes: AGE >= 65 and PNEUVAC4 = 1,Giá trị hợp lệ
+_PNEUMO3,2,No Notes: AGE >= 65 and PNEUVAC4 = 2,Giá trị hợp lệ
+_PNEUMO3,9,Don’t know/Not Sure Or Refused/Missing Notes: AGE = 7 or 9 or Missing or PNEUVAC4 = 7 or 9 or Missing,Mã đặc biệt
+_PNEUMO3,BLANK,Age < 65 Notes: AGE < 65,Ô trống theo Codebook
+_AIDTST4,1,Yes Notes: HIVTST7 = 1,Giá trị hợp lệ
+_AIDTST4,2,No Notes: HIVTST7 = 2,Giá trị hợp lệ
+_AIDTST4,9,Don’t know/Not Sure/Refused Notes: HIVTST7 = 7 or 9,Mã đặc biệt
+_AIDTST4,BLANK,Not asked or missing Notes: HIVTST7 = Missing,Ô trống theo Codebook

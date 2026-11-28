@@ -1,0 +1,8 @@
+﻿code,meaning_vi,decision,Diabetes_binary,reason,codebook_label,count,pct_raw
+1,Có,Giữ,1,Tự khai từng được thông báo mắc đái tháo đường,Yes,65809,14.37913780671663
+2,Chỉ khi mang thai,Ngoài phạm vi,,Tình trạng được báo chỉ trong thai kỳ,"Yes, but female told only during pregnancy — Go to Section 07.01 AGE",3395,0.7418008608822951
+3,Không,Giữ,0,Tự khai chưa được thông báo mắc đái tháo đường,No — Go to Section 07.01 AGE,376125,82.18257696593615
+4,Tiền đái tháo đường hoặc mức ranh giới,Dành cho mở rộng,,"Nhóm riêng, giữ trong Raw Data","No, pre-diabetes or borderline diabetes — Go to Section 07.01 AGE",11307,2.4705573885113727
+7,Không biết hoặc không chắc,Nhãn không xác định,,Không xác định được nhóm,Don’t know/Not Sure — Go to Section 07.01 AGE,798,0.17436143946511679
+9,Từ chối,Nhãn không xác định,,Không có câu trả lời xác định,Refused — Go to Section 07.01 AGE,232,0.05069154631066052
+BLANK,Không được hỏi hoặc bị thiếu,Nhãn không xác định,,Ô trống theo Codebook,Not asked or Missing,4,0.000873992177770009

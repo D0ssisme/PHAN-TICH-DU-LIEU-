@@ -1,0 +1,14 @@
+﻿test,status,evidence
+Ảnh trình duyệt 01_tong_quan.png,Đạt,results/figures/08_dashboard/01_tong_quan.png
+Ảnh trình duyệt 02_kham_pha_du_lieu.png,Đạt,results/figures/08_dashboard/02_kham_pha_du_lieu.png
+Ảnh trình duyệt 03_danh_gia_nguong_khoa.png,Đạt,results/figures/08_dashboard/03_danh_gia_nguong_khoa.png
+Ảnh trình duyệt 04_danh_gia_nguong_mac_dinh.png,Đạt,results/figures/08_dashboard/04_danh_gia_nguong_mac_dinh.png
+Chuyển giao thức ngưỡng Random Forest,Đạt,"Recall 58,37% khi khóa và 6,68% ở 0,5"
+Ảnh trình duyệt 05_giai_thich_mo_hinh.png,Đạt,results/figures/08_dashboard/05_giai_thich_mo_hinh.png
+Ảnh trình duyệt 08_what_if.png,Đạt,results/figures/08_dashboard/08_what_if.png
+Ảnh trình duyệt 06_form_mo_phong.png,Đạt,results/figures/08_dashboard/06_form_mo_phong.png
+Ảnh trình duyệt 07_ket_qua_mo_phong.png,Đạt,results/figures/08_dashboard/07_ket_qua_mo_phong.png
+Kết quả mẫu W01,Đạt,"Điểm 0,0678, nhãn mô hình 0, ngưỡng hiển thị 0,236281"
+Đối chiếu 21 What-if,Đạt,"Điểm, nhãn và ngưỡng nhất quán với CSV Giai đoạn 8"
+Suy luận khi BMI và vận động thiếu,Đạt,Hai ô thiếu đi qua pipeline đã khóa
+Kiểm tra miền dữ liệu mô phỏng,Đạt,BMI=100 bị từ chối trước predict_proba

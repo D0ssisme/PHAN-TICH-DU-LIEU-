@@ -1,0 +1,17 @@
+﻿variable,target,method,effect,n_complete,missing
+BMI,Diabetes_binary,Tương quan hạng nhị phân,0.3164190855691831,280530,28823
+GENHLTH,Diabetes_binary,Cramér’s V hiệu chỉnh,0.26733512546543137,308516,837
+PHYSHLTH,Diabetes_binary,Tương quan hạng nhị phân,0.2022348493428867,302056,7297
+MENTHLTH,Diabetes_binary,Tương quan hạng nhị phân,-5.050689781715967e-05,303947,5406
+CHCKDNY2,Diabetes_binary,Cramér’s V hiệu chỉnh,0.1771935678915641,308218,1135
+CVDINFR4,Diabetes_binary,Cramér’s V hiệu chỉnh,0.15494474182126364,307405,1948
+EXERANY2,Diabetes_binary,Cramér’s V hiệu chỉnh,0.14624542407633698,308509,844
+SMOKE100,Diabetes_binary,Cramér’s V hiệu chỉnh,0.06554536849331609,288059,21294
+DRNKANY6,Diabetes_binary,Cramér’s V hiệu chỉnh,0.14255291772165612,279684,29669
+_AGEG5YR,Diabetes_binary,Cramér’s V hiệu chỉnh,0.23381233102367696,303792,5561
+_SEX,Diabetes_binary,Cramér’s V hiệu chỉnh,0.017530794742337437,309353,0
+EDUCA,Diabetes_binary,Cramér’s V hiệu chỉnh,0.09141614664335819,307835,1518
+INCOME3,Diabetes_binary,Cramér’s V hiệu chỉnh,0.1403373750133048,250484,58869
+PRIMINS2,Diabetes_binary,Cramér’s V hiệu chỉnh,0.1696307149549871,296756,12597
+MEDCOST1,Diabetes_binary,Cramér’s V hiệu chỉnh,0.005773773316213539,308286,1067
+CHECKUP1,Diabetes_binary,Cramér’s V hiệu chỉnh,0.1496237347354954,305766,3587

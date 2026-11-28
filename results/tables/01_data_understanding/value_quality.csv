@@ -1,0 +1,573 @@
+﻿variable,code,status,label,count
+LANDSEX3,7,Mã đặc biệt,Don’t know/Not Sure,51
+LANDSEX3,9,Mã đặc biệt,Refused,137
+CELLSEX3,7,Mã đặc biệt,Don’t know/Not Sure,290
+CELLSEX3,9,Mã đặc biệt,Refused,640
+CCLGHOUS,2.0,Ngoài miền liệt kê,,1
+LANDLINE,7,Mã đặc biệt,Don’t know/Not sure,649
+LANDLINE,9,Mã đặc biệt,Refused,445
+HHADULT,77,Mã đặc biệt,Don’t know/Not sure,1248
+HHADULT,99,Mã đặc biệt,Refused,2231
+HHADULT,5.397605346934028e-79,Ngoài miền liệt kê,,1
+GENHLTH,7,Mã đặc biệt,Don’t know/Not Sure,915
+GENHLTH,9,Mã đặc biệt,Refused,390
+PHYSHLTH,77,Mã đặc biệt,Don’t know/Not sure,8765
+PHYSHLTH,99,Mã đặc biệt,Refused,2297
+MENTHLTH,77,Mã đặc biệt,Don’t know/Not sure,5594
+MENTHLTH,99,Mã đặc biệt,Refused,2559
+POORHLTH,77,Mã đặc biệt,Don’t know/Not sure,4219
+POORHLTH,99,Mã đặc biệt,Refused,1388
+PRIMINS2,77,Mã đặc biệt,Don’t know/Not Sure,12524
+PRIMINS2,99,Mã đặc biệt,Refused,6017
+PERSDOC3,7,Mã đặc biệt,Don’t know/Not Sure,3446
+PERSDOC3,9,Mã đặc biệt,Refused,1164
+MEDCOST1,7,Mã đặc biệt,Don’t know/Not sure,1229
+MEDCOST1,9,Mã đặc biệt,Refused,438
+CHECKUP1,7,Mã đặc biệt,Don’t know/Not sure,4615
+CHECKUP1,9,Mã đặc biệt,Refused,717
+EXERANY2,7,Mã đặc biệt,Don’t know/Not Sure,860
+EXERANY2,9,Mã đặc biệt,Refused,452
+LASTDEN4,7,Mã đặc biệt,Don’t know/Not sure,4899
+LASTDEN4,9,Mã đặc biệt,Refused,805
+RMVTETH4,7,Mã đặc biệt,Don’t know/Not sure,8155
+RMVTETH4,9,Mã đặc biệt,Refused,1297
+CVDINFR4,7,Mã đặc biệt,Don’t know/Not sure,2857
+CVDINFR4,9,Mã đặc biệt,Refused,256
+CVDCRHD4,7,Mã đặc biệt,Don’t know/Not sure,4297
+CVDCRHD4,9,Mã đặc biệt,Refused,278
+CVDSTRK3,7,Mã đặc biệt,Don’t know/Not sure,1244
+CVDSTRK3,9,Mã đặc biệt,Refused,205
+ASTHMA3,7,Mã đặc biệt,Don’t know/Not Sure — Go to Section 06.06 CHCSCNC1,1650
+ASTHMA3,9,Mã đặc biệt,Refused — Go to Section 06.06 CHCSCNC1,208
+ASTHNOW,7,Mã đặc biệt,Don’t know/Not Sure,2019
+ASTHNOW,9,Mã đặc biệt,Refused,57
+CHCSCNC1,7,Mã đặc biệt,Don’t know / Not sure,2761
+CHCSCNC1,9,Mã đặc biệt,Refused,258
+CHCOCNC1,7,Mã đặc biệt,Don’t know / Not sure,2098
+CHCOCNC1,9,Mã đặc biệt,Refused,343
+CHCCOPD3,7,Mã đặc biệt,Don’t know / Not sure,1921
+CHCCOPD3,9,Mã đặc biệt,Refused,246
+ADDEPEV3,7,Mã đặc biệt,Don’t know/Not sure,2066
+ADDEPEV3,9,Mã đặc biệt,Refused,593
+CHCKDNY2,7,Mã đặc biệt,Don’t know / Not sure,1715
+CHCKDNY2,9,Mã đặc biệt,Refused,258
+HAVARTH4,7,Mã đặc biệt,Don’t know/Not Sure,2273
+HAVARTH4,9,Mã đặc biệt,Refused,295
+DIABETE4,7,Mã đặc biệt,Don’t know/Not Sure — Go to Section 07.01 AGE,798
+DIABETE4,9,Mã đặc biệt,Refused — Go to Section 07.01 AGE,232
+DIABAGE4,98,Mã đặc biệt,Don’t know/Not sure,3897
+DIABAGE4,99,Mã đặc biệt,Refused,357
+MARITAL,9,Mã đặc biệt,Refused,4213
+EDUCA,9,Mã đặc biệt,Refused,2356
+RENTHOM1,7,Mã đặc biệt,Don’t know/Not Sure,1101
+RENTHOM1,9,Mã đặc biệt,Refused,2835
+NUMHHOL4,7,Mã đặc biệt,Don’t know/Not sure — Go to Section 07.11 CPDEMO1C,132
+NUMHHOL4,9,Mã đặc biệt,Refused — Go to Section 07.11 CPDEMO1C,414
+NUMPHON4,7,Mã đặc biệt,Don’t know/Not Sure,132
+NUMPHON4,9,Mã đặc biệt,Refused,86
+CPDEMO1C,7,Mã đặc biệt,Don’t know/Not sure,433
+CPDEMO1C,9,Mã đặc biệt,Refused,3808
+VETERAN3,7,Mã đặc biệt,Don’t know/Not Sure,187
+VETERAN3,9,Mã đặc biệt,Refused,1154
+EMPLOY1,9,Mã đặc biệt,Refused,5099
+CHILDREN,99,Mã đặc biệt,Refused,3773
+CHILDREN,5.397605346934028e-79,Ngoài miền liệt kê,,1
+INCOME3,77,Mã đặc biệt,Don’t know/Not sure,37113
+INCOME3,99,Mã đặc biệt,Refused,41041
+PREGNANT,7,Mã đặc biệt,Don’t know/Not Sure,228
+PREGNANT,9,Mã đặc biệt,Refused,236
+WEIGHT2,7777,Mã đặc biệt,Don’t know/Not sure,7740
+WEIGHT2,9999,Mã đặc biệt,Refused,16301
+HEIGHT3,7777,Mã đặc biệt,Don’t know/Not sure,4198
+HEIGHT3,9999,Mã đặc biệt,Refused,6442
+HEIGHT3,800.0,Ngoài miền liệt kê,,2
+DEAF,7,Mã đặc biệt,Don’t know/Not Sure,1314
+DEAF,9,Mã đặc biệt,Refused,711
+BLIND,7,Mã đặc biệt,Don’t know/Not Sure,1128
+BLIND,9,Mã đặc biệt,Refused,618
+DECIDE,7,Mã đặc biệt,Don’t know/Not Sure,2166
+DECIDE,9,Mã đặc biệt,Refused,905
+DIFFWALK,7,Mã đặc biệt,Don’t know/Not Sure,1193
+DIFFWALK,9,Mã đặc biệt,Refused,587
+DIFFDRES,7,Mã đặc biệt,Don’t know/Not Sure,435
+DIFFDRES,9,Mã đặc biệt,Refused,380
+DIFFALON,7,Mã đặc biệt,Don’t know/Not Sure,972
+DIFFALON,9,Mã đặc biệt,Refused,556
+HADMAM,7,Mã đặc biệt,Don’t know/Not sure — Go to Section 09.03 CERVSCRN,537
+HADMAM,9,Mã đặc biệt,Refused — Go to Section 09.03 CERVSCRN,386
+HOWLONG,7,Mã đặc biệt,Don’t know/Not sure,2869
+HOWLONG,9,Mã đặc biệt,Refused,409
+CERVSCRN,7,Mã đặc biệt,Don’t know/Not Sure — Go to Section 09.07 HADHYST2,6546
+CERVSCRN,9,Mã đặc biệt,Refused — Go to Section 09.07 HADHYST2,783
+CRVCLCNC,7,Mã đặc biệt,Don’t know/Not sure,6182
+CRVCLCNC,9,Mã đặc biệt,Refused,528
+CRVCLPAP,7,Mã đặc biệt,Don’t know/Not sure,5735
+CRVCLPAP,9,Mã đặc biệt,Refused,391
+CRVCLHPV,7,Mã đặc biệt,Don’t know/Not sure,45277
+CRVCLHPV,9,Mã đặc biệt,Refused,474
+HADHYST2,7,Mã đặc biệt,Don’t know/Not sure,514
+HADHYST2,9,Mã đặc biệt,Refused,647
+HADSIGM4,7,Mã đặc biệt,Don’t know/Not Sure — Go to Section 10.06 COLNCNCR,1589
+HADSIGM4,9,Mã đặc biệt,Refused — Go to Section 10.06 COLNCNCR,671
+COLNSIGM,7,Mã đặc biệt,Don’t know/Not Sure — Go to Section 10.05 LASTSIG4,3266
+COLNSIGM,9,Mã đặc biệt,Refused — Go to Section 10.06 COLNCNCR,501
+COLNTES1,7,Mã đặc biệt,Don’t know/Not sure,3820
+COLNTES1,9,Mã đặc biệt,Refused,443
+SIGMTES1,7,Mã đặc biệt,Don’t know/Not sure — Go to Section 10.06 COLNCNCR,3305
+SIGMTES1,9,Mã đặc biệt,Refused — Go to Section 10.06 COLNCNCR,147
+LASTSIG4,7,Mã đặc biệt,Don’t know/Not sure,655
+LASTSIG4,9,Mã đặc biệt,Refused,46
+COLNCNCR,7,Mã đặc biệt,Don’t know/Not Sure — Go to Next Section,7472
+COLNCNCR,9,Mã đặc biệt,Refused — Go to Next Section,806
+VIRCOLO1,7,Mã đặc biệt,Don’t know/Not Sure — Go to Section 10.09 SMALSTOL,2960
+VIRCOLO1,9,Mã đặc biệt,Refused — Go to Section 10.09 SMALSTOL,53
+VCLNTES2,7,Mã đặc biệt,Don’t know/Not sure,523
+VCLNTES2,9,Mã đặc biệt,Refused,38
+SMALSTOL,7,Mã đặc biệt,Don’t know/Not Sure — Go to Section 10.11 STOOLDN1,703
+SMALSTOL,9,Mã đặc biệt,Refused — Go to Section 10.11 STOOLDN1,79
+STOLTEST,7,Mã đặc biệt,Don’t know/Not sure,1540
+STOLTEST,9,Mã đặc biệt,Refused,71
+STOOLDN2,7,Mã đặc biệt,Don’t know/Not Sure — Go to Next Section,1762
+STOOLDN2,9,Mã đặc biệt,Refused — Go to Next Section,123
+BLDSTFIT,7,Mã đặc biệt,Don’t know/Not Sure,2222
+BLDSTFIT,9,Mã đặc biệt,Refused,66
+SDNATES1,7,Mã đặc biệt,Don’t know/Not sure,581
+SDNATES1,9,Mã đặc biệt,Refused,58
+SMOKE100,7,Mã đặc biệt,Don’t know/Not Sure — Go to Section 11.03 USENOW3,2062
+SMOKE100,9,Mã đặc biệt,Refused — Go to Section 11.03 USENOW3,550
+SMOKDAY2,7,Mã đặc biệt,Don — t Know/Not Sure,194
+SMOKDAY2,9,Mã đặc biệt,Refused,190
+USENOW3,7,Mã đặc biệt,Don’t know/Not Sure,498
+USENOW3,9,Mã đặc biệt,Refused,518
+ECIGNOW3,7,Mã đặc biệt,Don’t know / Not sure,1168
+ECIGNOW3,9,Mã đặc biệt,Refused,907
+LCSFIRST,777,Mã đặc biệt,Don’t know/Not Sure,2684
+LCSFIRST,999,Mã đặc biệt,Refused,584
+LCSNUMCG,777,Mã đặc biệt,Don’t know/Not Sure,4671
+LCSNUMCG,999,Mã đặc biệt,Refused,684
+LCSNUMCG,490.0,Ngoài miền liệt kê,,1
+LCSCTSC1,7,Mã đặc biệt,Don’t know/Not sure — Go to next section,15597
+LCSCTSC1,9,Mã đặc biệt,Refused — Go to next section,643
+LCSSCNCR,7,Mã đặc biệt,Don’t know/Not sure — Go to next section,9462
+LCSSCNCR,9,Mã đặc biệt,Refused — Go to next section,156
+LCSCTWHN,7,Mã đặc biệt,Don’t know / Not sure,1206
+LCSCTWHN,9,Mã đặc biệt,Refused,87
+ALCDAY4,777,Mã đặc biệt,Don’t know/Not sure — Go to Section 14.01 FLUSHOT7,2877
+ALCDAY4,999,Mã đặc biệt,Refused — Go to Section 14.01 FLUSHOT7,1679
+AVEDRNK4,77,Mã đặc biệt,Don’t know/Not sure,2015
+AVEDRNK4,99,Mã đặc biệt,Refused,423
+DRNK3GE5,77,Mã đặc biệt,Don’t know/Not Sure,2269
+DRNK3GE5,99,Mã đặc biệt,Refused,418
+MAXDRNKS,77,Mã đặc biệt,Don’t know/Not sure,4494
+MAXDRNKS,99,Mã đặc biệt,Refused,823
+MAXDRNKS,5.397605346934028e-79,Ngoài miền liệt kê,,1
+FLUSHOT7,7,Mã đặc biệt,Don’t know/Not Sure — Go to Section 14.04 PNEUVAC4,2317
+FLUSHOT7,9,Mã đặc biệt,Refused — Go to Section 14.04 PNEUVAC4,544
+FLSHTMY3,777777,Mã đặc biệt,Don’t know/Not Sure,15634
+FLSHTMY3,999999,Mã đặc biệt,Refused,592
+FLSHTMY3,772023.0,Ngoài miền liệt kê,,4
+FLSHTMY3,2023.0,Ngoài miền liệt kê,,1
+FLSHTMY3,772024.0,Ngoài miền liệt kê,,1
+IMFVPLA5,77,Mã đặc biệt,Don’t know / Not sure,967
+IMFVPLA5,99,Mã đặc biệt,Refused,166
+PNEUVAC4,7,Mã đặc biệt,Don’t know/Not Sure,30469
+PNEUVAC4,9,Mã đặc biệt,Refused,577
+HIVTST7,7,Mã đặc biệt,Don’t know/Not Sure — Go to Section 15.03 HIVRISK5,19953
+HIVTST7,9,Mã đặc biệt,Refused — Go to Section 15.03 HIVRISK5,549
+HIVTSTD3,777777,Mã đặc biệt,Don’t know/Not sure,37454
+HIVTSTD3,999999,Mã đặc biệt,Refused,833
+HIVTSTD3,772023.0,Ngoài miền liệt kê,,2747
+HIVTSTD3,772022.0,Ngoài miền liệt kê,,2156
+HIVTSTD3,772019.0,Ngoài miền liệt kê,,1549
+HIVTSTD3,772021.0,Ngoài miền liệt kê,,1548
+HIVTSTD3,772014.0,Ngoài miền liệt kê,,1359
+HIVTSTD3,772020.0,Ngoài miền liệt kê,,1290
+HIVTSTD3,772018.0,Ngoài miền liệt kê,,1060
+HIVTSTD3,772024.0,Ngoài miền liệt kê,,945
+HIVTSTD3,772000.0,Ngoài miền liệt kê,,841
+HIVTSTD3,772010.0,Ngoài miền liệt kê,,794
+HIVTSTD3,772004.0,Ngoài miền liệt kê,,784
+HIVTSTD3,772016.0,Ngoài miền liệt kê,,712
+HIVTSTD3,772015.0,Ngoài miền liệt kê,,708
+HIVTSTD3,772017.0,Ngoài miền liệt kê,,684
+HIVTSTD3,772012.0,Ngoài miền liệt kê,,600
+HIVTSTD3,771990.0,Ngoài miền liệt kê,,550
+HIVTSTD3,771995.0,Ngoài miền liệt kê,,528
+HIVTSTD3,772013.0,Ngoài miền liệt kê,,482
+HIVTSTD3,772009.0,Ngoài miền liệt kê,,466
+HIVTSTD3,772005.0,Ngoài miền liệt kê,,463
+HIVTSTD3,772008.0,Ngoài miền liệt kê,,462
+HIVTSTD3,771999.0,Ngoài miền liệt kê,,456
+HIVTSTD3,771994.0,Ngoài miền liệt kê,,431
+HIVTSTD3,771998.0,Ngoài miền liệt kê,,411
+HIVTSTD3,772007.0,Ngoài miền liệt kê,,382
+HIVTSTD3,772002.0,Ngoài miền liệt kê,,354
+HIVTSTD3,772006.0,Ngoài miền liệt kê,,353
+HIVTSTD3,772003.0,Ngoài miền liệt kê,,345
+HIVTSTD3,772011.0,Ngoài miền liệt kê,,331
+HIVTSTD3,771996.0,Ngoài miền liệt kê,,318
+HIVTSTD3,771997.0,Ngoài miền liệt kê,,314
+HIVTSTD3,771993.0,Ngoài miền liệt kê,,293
+HIVTSTD3,772001.0,Ngoài miền liệt kê,,293
+HIVTSTD3,771992.0,Ngoài miền liệt kê,,287
+HIVTSTD3,771985.0,Ngoài miền liệt kê,,247
+HIVTSTD3,771988.0,Ngoài miền liệt kê,,229
+HIVTSTD3,771989.0,Ngoài miền liệt kê,,220
+HIVTSTD3,771991.0,Ngoài miền liệt kê,,218
+HIVTSTD3,771987.0,Ngoài miền liệt kê,,155
+HIVTSTD3,771986.0,Ngoài miền liệt kê,,145
+HIVTSTD3,771984.0,Ngoài miền liệt kê,,4
+HIVTSTD3,772025.0,Ngoài miền liệt kê,,2
+HIVTSTD3,992009.0,Ngoài miền liệt kê,,1
+HIVTSTD3,991987.0,Ngoài miền liệt kê,,1
+HIVTSTD3,127777.0,Ngoài miền liệt kê,,1
+HIVTSTD3,1946.0,Ngoài miền liệt kê,,1
+HIVTSTD3,992018.0,Ngoài miền liệt kê,,1
+HIVRISK5,7,Mã đặc biệt,Don’t know/Not sure,262
+HIVRISK5,9,Mã đặc biệt,Refused,842
+PDIABTS1,7,Mã đặc biệt,Don’t know / Not sure,8332
+PDIABTS1,9,Mã đặc biệt,Refused,299
+PREDIAB2,7,Mã đặc biệt,Don’t know/Not Sure,722
+PREDIAB2,9,Mã đặc biệt,Refused,120
+DIABTYPE,7,Mã đặc biệt,Don’t know/Not Sure,1243
+DIABTYPE,9,Mã đặc biệt,Refused,38
+INSULIN1,7,Mã đặc biệt,Don’t know/Not Sure,59
+INSULIN1,9,Mã đặc biệt,Refused,9
+CHKHEMO3,98,Mã đặc biệt,Never heard of — A one C — test,95
+CHKHEMO3,77,Mã đặc biệt,Don’t know/Not sure,746
+CHKHEMO3,99,Mã đặc biệt,Refused,77
+EYEEXAM1,7,Mã đặc biệt,Don’t know/Not sure,296
+EYEEXAM1,9,Mã đặc biệt,Refused,26
+DIABEYE1,7,Mã đặc biệt,Don’t know/Not sure,1569
+DIABEYE1,9,Mã đặc biệt,Refused,29
+DIABEDU1,7,Mã đặc biệt,Don’t know/Not sure,547
+DIABEDU1,9,Mã đặc biệt,Refused,41
+FEETSORE,7,Mã đặc biệt,Don’t know/Not sure,39
+FEETSORE,9,Mã đặc biệt,Refused,6
+ARTHEXER,7,Mã đặc biệt,Don’t know/Not Sure,479
+ARTHEXER,9,Mã đặc biệt,Refused,28
+SHINGLE2,7,Mã đặc biệt,Don’t know/Not Sure,94
+SHINGLE2,9,Mã đặc biệt,Refused,4
+HPVADVC4,3,Mã đặc biệt,Doctor refused when asked — Go to Next Module,15
+HPVADVC4,7,Mã đặc biệt,Don’t know/Not Sure — Go to Next Module,2011
+HPVADVC4,9,Mã đặc biệt,Refused — Go to Next Module,28
+HPVADSH1,7,Mã đặc biệt,Don’t know/Not Sure,768
+HPVADSH1,9,Mã đặc biệt,Refused,8
+TETANUS1,3,Mã đặc biệt,"Yes, received tetanus shot but not sure what type",3267
+TETANUS1,7,Mã đặc biệt,Don’t know/Not Sure,996
+TETANUS1,9,Mã đặc biệt,Refused,10
+CNCRDIFF,7,Mã đặc biệt,Don’t know/Not Sure — Go to next module,274
+CNCRDIFF,9,Mã đặc biệt,Refused — Go to next module,136
+CNCRAGE,98,Mã đặc biệt,Don’t know/Not Sure,687
+CNCRAGE,99,Mã đặc biệt,Refused,72
+CNCRTYP2,23,Mã đặc biệt,Skin (don’t know what kind),1267
+CNCRTYP2,77,Mã đặc biệt,Don’t know/Not sure,270
+CNCRTYP2,99,Mã đặc biệt,Refused,47
+CSRVTRT3,3,Mã đặc biệt,"No, I — ve refused treatment — Go to next module",45
+CSRVTRT3,7,Mã đặc biệt,Don’t know/Not Sure — Go to next module,130
+CSRVTRT3,9,Mã đặc biệt,Refused — Go to next module,65
+CSRVDOC1,77,Mã đặc biệt,Don’t know/Not Sure,124
+CSRVDOC1,99,Mã đặc biệt,Refused,8
+CSRVSUM,7,Mã đặc biệt,Don’t know/Not Sure,239
+CSRVSUM,9,Mã đặc biệt,Refused,8
+CSRVRTRN,7,Mã đặc biệt,Don’t know/Not Sure — Go to Module 08.06 CSRVINSR,71
+CSRVRTRN,9,Mã đặc biệt,Refused — Go to Module 08.06 CSRVINSR,4
+CSRVINST,7,Mã đặc biệt,Don’t know/Not Sure,152
+CSRVINST,9,Mã đặc biệt,Refused,3
+CSRVINSR,7,Mã đặc biệt,Don’t know/Not Sure,36
+CSRVINSR,9,Mã đặc biệt,Refused,6
+CSRVDEIN,7,Mã đặc biệt,Don’t know/Not Sure,16
+CSRVDEIN,9,Mã đặc biệt,Refused,3
+CSRVCLIN,7,Mã đặc biệt,Don’t know/Not Sure,47
+CSRVCLIN,9,Mã đặc biệt,Refused,4
+CSRVPAIN,7,Mã đặc biệt,Don’t know/Not Sure — Go to next module,29
+CSRVPAIN,9,Mã đặc biệt,Refused — Go to next module,50
+CSRVCTL2,7,Mã đặc biệt,Don’t know/Not Sure,14
+CSRVCTL2,9,Mã đặc biệt,Refused,5
+PSATEST1,7,Mã đặc biệt,Don’t know/Not Sure — Go to Module 10.05 PCSTALK2,969
+PSATEST1,9,Mã đặc biệt,Refused — Go to Module 10.05 PCSTALK2,26
+PSATIME1,7,Mã đặc biệt,Don’t know/Not Sure,245
+PSATIME1,9,Mã đặc biệt,Refused,12
+PCPSARS2,7,Mã đặc biệt,Don’t know/Not Sure,86
+PCPSARS2,9,Mã đặc biệt,Refused,21
+PSASUGS1,7,Mã đặc biệt,Don’t know/Not sure,147
+PSASUGS1,9,Mã đặc biệt,Refused,14
+PCSTALK2,7,Mã đặc biệt,Don’t know/Not Sure,1894
+PCSTALK2,9,Mã đặc biệt,Refused,203
+CIMEMLO1,7,Mã đặc biệt,Don’t know/Not sure — Go to next module,853
+CIMEMLO1,9,Mã đặc biệt,Refused — Go to next module,146
+CDWORRY,7,Mã đặc biệt,Don’t know/Not sure,121
+CDWORRY,9,Mã đặc biệt,Refused,14
+CDDISCU1,7,Mã đặc biệt,Don’t know/Not Sure,59
+CDDISCU1,9,Mã đặc biệt,Refused,6
+CDHOUS1,7,Mã đặc biệt,Don’t know/Not Sure,85
+CDHOUS1,9,Mã đặc biệt,Refused,4
+CDSOCIA1,7,Mã đặc biệt,Don’t know/Not Sure,129
+CDSOCIA1,9,Mã đặc biệt,Refused,31
+CAREGIV1,7,Mã đặc biệt,Don’t know/Not Sure — Go to next module,241
+CAREGIV1,9,Mã đặc biệt,Refused — Go to next module,102
+CRGVREL5,77,Mã đặc biệt,Don’t know/Not Sure,47
+CRGVREL5,99,Mã đặc biệt,Refused,173
+CRGVPRB4,77,Mã đặc biệt,Don’t know/Not Sure,363
+CRGVPRB4,99,Mã đặc biệt,Refused,594
+CRGVALZD,7,Mã đặc biệt,Don’t know/Not Sure,391
+CRGVALZD,9,Mã đặc biệt,Refused,132
+CRGVNURS,7,Mã đặc biệt,Don’t know/Not Sure,35
+CRGVNURS,9,Mã đặc biệt,Refused,74
+CRGVPER2,7,Mã đặc biệt,Don’t know/Not Sure,49
+CRGVPER2,9,Mã đặc biệt,Refused,81
+CRGVHOU2,7,Mã đặc biệt,Don’t know/Not Sure,29
+CRGVHOU2,9,Mã đặc biệt,Refused,76
+CRGVHRS2,7,Mã đặc biệt,Don’t know/Not sure,443
+CRGVHRS2,9,Mã đặc biệt,Refused,145
+CRGVLNG2,7,Mã đặc biệt,Don’t know/Not sure,410
+CRGVLNG2,9,Mã đặc biệt,Refused,174
+ACEDEPRS,7,Mã đặc biệt,Don’t know/Not Sure,266
+ACEDEPRS,9,Mã đặc biệt,Refused,280
+ACEDRINK,7,Mã đặc biệt,Don’t know/Not Sure,117
+ACEDRINK,9,Mã đặc biệt,Refused,226
+ACEDRUGS,7,Mã đặc biệt,Don’t know/Not Sure,148
+ACEDRUGS,9,Mã đặc biệt,Refused,208
+ACEPRISN,7,Mã đặc biệt,Don’t know/Not Sure,97
+ACEPRISN,9,Mã đặc biệt,Refused,203
+ACEDIVRC,7,Mã đặc biệt,Don’t know/Not Sure,196
+ACEDIVRC,9,Mã đặc biệt,Refused,252
+ACEPUNCH,7,Mã đặc biệt,Don’t know/Not Sure,524
+ACEPUNCH,9,Mã đặc biệt,Refused,414
+ACEHURT1,7,Mã đặc biệt,Don’t know/Not Sure,250
+ACEHURT1,9,Mã đặc biệt,Refused,453
+ACESWEAR,7,Mã đặc biệt,Don’t know/Not Sure,358
+ACESWEAR,9,Mã đặc biệt,Refused,430
+ACETOUCH,7,Mã đặc biệt,Don’t know/Not Sure,115
+ACETOUCH,9,Mã đặc biệt,Refused,500
+ACETTHEM,7,Mã đặc biệt,Don’t know/Not Sure,141
+ACETTHEM,9,Mã đặc biệt,Refused,461
+ACEHVSEX,7,Mã đặc biệt,Don’t know/Not Sure,112
+ACEHVSEX,9,Mã đặc biệt,Refused,469
+ACEADSAF,7,Mã đặc biệt,Don’t know/Not sure,158
+ACEADSAF,9,Mã đặc biệt,Refused,271
+ACEADNED,7,Mã đặc biệt,Don’t know/Not sure,110
+ACEADNED,9,Mã đặc biệt,Refused,233
+LSATISFY,7,Mã đặc biệt,Don’t know/Not sure,1160
+LSATISFY,9,Mã đặc biệt,Refused,646
+EMTSUPRT,7,Mã đặc biệt,Don’t know/Not sure,2009
+EMTSUPRT,9,Mã đặc biệt,Refused,829
+SDLONELY,7,Mã đặc biệt,Don’t know/Not sure,555
+SDLONELY,9,Mã đặc biệt,Refused,513
+SDHEMPLY,7,Mã đặc biệt,Don’t know/Not Sure,612
+SDHEMPLY,9,Mã đặc biệt,Refused,853
+FOODSTMP,7,Mã đặc biệt,Don’t know/Not Sure,344
+FOODSTMP,9,Mã đặc biệt,Refused,286
+SDHFOOD1,7,Mã đặc biệt,Don’t know/Not Sure,522
+SDHFOOD1,9,Mã đặc biệt,Refused,392
+SDHBILLS,7,Mã đặc biệt,Don’t know/Not Sure,393
+SDHBILLS,9,Mã đặc biệt,Refused,378
+SDHUTILS,7,Mã đặc biệt,Don’t know/Not Sure,329
+SDHUTILS,9,Mã đặc biệt,Refused,271
+SDHTRNSP,7,Mã đặc biệt,Don’t know/Not Sure,263
+SDHTRNSP,9,Mã đặc biệt,Refused,228
+HOWSAFE1,7,Mã đặc biệt,Don’t know/Not Sure,972
+HOWSAFE1,9,Mã đặc biệt,Refused,417
+MARIJAN1,77,Mã đặc biệt,Don’t know/Not Sure — Go to next module,268
+MARIJAN1,99,Mã đặc biệt,Refused — Go to next module,683
+MARJSMOK,7,Mã đặc biệt,Don’t know/Not sure,19
+MARJSMOK,9,Mã đặc biệt,Refused,43
+MARJEAT,7,Mã đặc biệt,Don’t know/Not sure,13
+MARJEAT,9,Mã đặc biệt,Refused,29
+MARJVAPE,7,Mã đặc biệt,Don’t know/Not sure,20
+MARJVAPE,9,Mã đặc biệt,Refused,28
+MARJDAB,7,Mã đặc biệt,Don’t know/Not sure,81
+MARJDAB,9,Mã đặc biệt,Refused,32
+MARJOTHR,7,Mã đặc biệt,Don’t know/Not sure,62
+MARJOTHR,9,Mã đặc biệt,Refused,37
+LASTSMK2,77,Mã đặc biệt,Don’t know/Not sure — Go to next module,542
+LASTSMK2,99,Mã đặc biệt,Refused — Go to next module,60
+STOPSMK2,7,Mã đặc biệt,Don’t know/Not Sure,93
+STOPSMK2,9,Mã đặc biệt,Refused,14
+MENTCIGS,7,Mã đặc biệt,Don’t know/Not Sure,73
+MENTCIGS,9,Mã đặc biệt,Refused,26
+MENTECIG,7,Mã đặc biệt,Don’t know/Not Sure,247
+MENTECIG,9,Mã đặc biệt,Refused,21
+HEATTBCO,7,Mã đặc biệt,Don’t know/Not Sure,1156
+HEATTBCO,9,Mã đặc biệt,Refused,374
+SSBSUGR2,777,Mã đặc biệt,Don’t know/Not sure,904
+SSBSUGR2,999,Mã đặc biệt,Refused,243
+SSBFRUT3,777,Mã đặc biệt,Don’t know/Not sure,974
+SSBFRUT3,999,Mã đặc biệt,Refused,249
+FIREARM5,7,Mã đặc biệt,Don’t know/Not Sure — Go to Next Module,467
+FIREARM5,9,Mã đặc biệt,Refused — Go to Next Module,5804
+GUNLOAD,7,Mã đặc biệt,Don’t know/Not sure — Go to Next Module,804
+GUNLOAD,9,Mã đặc biệt,Refused — Go to Next Module,201
+LOADULK2,7,Mã đặc biệt,Don’t know/Not sure,56
+LOADULK2,9,Mã đặc biệt,Refused,55
+RCSRLTN2,7,Mã đặc biệt,Don’t know/Not sure,55
+RCSRLTN2,9,Mã đặc biệt,Refused,1646
+CASTHDX2,7,Mã đặc biệt,Don’t know/Not Sure — Go to next module,714
+CASTHDX2,9,Mã đặc biệt,Refused — Go to next module,1635
+CASTHNO2,7,Mã đặc biệt,Don’t know/Not Sure,118
+CASTHNO2,9,Mã đặc biệt,Refused,2
+SOMALE,7,Mã đặc biệt,I don’t know the answer,1175
+SOMALE,9,Mã đặc biệt,Refused,2513
+SOFEMALE,7,Mã đặc biệt,I don’t know the answer,1971
+SOFEMALE,9,Mã đặc biệt,Refused,3170
+HADSEX,7,Mã đặc biệt,Don’t know/Not Sure — Go to next module,34
+HADSEX,9,Mã đặc biệt,Refused — Go to next module,611
+PFPPRVN4,7,Mã đặc biệt,Don’t know/Not Sure — Go to next module,24
+PFPPRVN4,9,Mã đặc biệt,Refused — Go to next module,91
+TYPCNTR9,77,Mã đặc biệt,Don’t know/Not sure — Go to next module,54
+TYPCNTR9,99,Mã đặc biệt,Refused — Go to next module,229
+NOBCUSE8,77,Mã đặc biệt,Don’t know/Not sure,105
+NOBCUSE8,99,Mã đặc biệt,Refused,68
+_CHISPNC,9,Mã đặc biệt,Don’t know/Not Sure/Refused/Missing,268251
+_CRACE1,77,Mã đặc biệt,Don’t know/Not sure,1046
+_CRACE1,99,Mã đặc biệt,Refused,2717
+_RFHLTH,9,Mã đặc biệt,Don’t know/Not Sure Or Refused/Missing Notes: GENHLTH = 7 or 9 or Missing,1310
+_PHYS14D,9,Mã đặc biệt,Don’t know/Refused/Missing,11067
+_MENT14D,9,Mã đặc biệt,Don’t know/Refused/Missing,8156
+_HLTHPL2,9,Mã đặc biệt,"Don’t know, refused or missing insurance response Notes: PRIMINS2=77, 99, or Missing",18544
+_HCVU654,9,Mã đặc biệt,"Don’t know/Not Sure, Refused or Missing Notes: 18 <= AGE <= 64 and PRIMINS2=77, 99, or Missing or AGE => 65",191036
+_TOTINDA,9,Mã đặc biệt,Don’t know/Refused/Missing Notes: EXERANY2 = 7 or 9 or Missing,1315
+_EXTETH3,9,Mã đặc biệt,Don’t know/Not Sure Or Refused/Missing Notes: RMVTETH4=7 or 9 or Missing,9457
+_ALTETH3,9,Mã đặc biệt,Don’t know/Not Sure Or Refused/Missing Notes: AGE>= 65 or =7 or 9 or Missing and RMVTETH4=7 or 9 or Missing,14074
+_DENVST3,9,Mã đặc biệt,Don’t know/Not Sure Or Refused/Missing Notes: LASTDEN4=7 or 9 or Missing,5706
+_LTASTH1,9,Mã đặc biệt,Don’t know/Not Sure Or Refused/Missing Notes: ASTHMA3 = 7 or 9 or Missing,1861
+_CASTHM1,9,Mã đặc biệt,Don’t know/Not Sure Or Refused/Missing Notes: ASTHMA3 = 7 or 9 or Missing or ASTHNOW = 7 or 9 or Missing,3937
+_ASTHMS1,9,Mã đặc biệt,Don’t know/Not Sure Or Refused/Missing Notes: ASTHMA3 = 7 or 9 or Missing or ASTHNOW = 7 or 9 or Missing,3937
+_MRACE1,77,Mã đặc biệt,Don’t know/Not sure Notes: MRACASC1 = 77,5439
+_MRACE1,99,Mã đặc biệt,Refused Notes: MRACASC1 = 99,5886
+_HISPANC,9,Mã đặc biệt,"Don — t Know, Refused or Missing",5265
+_RACE,9,Mã đặc biệt,Don’t know/Not sure/Refused Notes: _HISPANC = 7 or 9 or _MRACE1 = 77 or 99 and _HISPANC = 2,9103
+_RACEG21,9,Mã đặc biệt,Don’t know/Not sure/Refused Notes: _RACE = 9,9103
+_RACEGR3,9,Mã đặc biệt,Don’t know/Not sure/Refused,9103
+_AGEG5YR,14,Mã đặc biệt,Don’t know/Refused/Missing Notes: 7 <= AGE <= 9,8310
+_AGE65YR,3,Mã đặc biệt,Don’t know/Refused/Missing Notes: 7 <= AGE <= 9,8310
+WTKG3,2268.0,Ngoài miền liệt kê,,14
+_RFBMI5,9,Mã đặc biệt,Don’t know/Refused/Missing Notes: _BMI5 = 9999,43037
+_CHLDCNT,9,Mã đặc biệt,Don’t know/Not sure/Missing Notes: CHILDREN = 99,9379
+_EDUCAG,9,Mã đặc biệt,Don’t know/Not sure/Missing Notes: EDUCA = 9 or Missing,2363
+_INCOMG1,9,Mã đặc biệt,"Don’t know/Not sure/Missing Notes: INCOME3=77, 99, or Missing",87423
+_RFMAM23,9,Mã đặc biệt,Don’t know/Not Sure/Refused Notes: SEXVAR=2 and _IMPAGE => 40 and HADMAM = 1 and HOWLONG = 7 or 9 or SEXVAR=2 and HADMAM = 7 or 9,13315
+_SMOKER3,9,Mã đặc biệt,Don’t know/Refused/Missing Notes: SMOKE100 = 1 and SMOKEDAY = 9 or SMOKE100 = 7 or 9 or Missing,32022
+_RFSMOK3,9,Mã đặc biệt,Don’t know/Refused/Missing Notes: _SMOKER3 = 9,32022
+_CURECI3,9,Mã đặc biệt,"Don’t know/Refused/Missing Notes: ECIGNOW3=7,9, or Missing",32751
+LCSNUMC_,490.0,Ngoài miền liệt kê,,1
+_PACKDAY,200.0,Ngoài miền liệt kê,,6683
+_PACKDAY,150.0,Ngoài miền liệt kê,,5858
+_PACKDAY,125.0,Ngoài miền liệt kê,,1621
+_PACKDAY,300.0,Ngoài miền liệt kê,,1519
+_PACKDAY,250.0,Ngoài miền liệt kê,,713
+_PACKDAY,175.0,Ngoài miền liệt kê,,417
+_PACKDAY,400.0,Ngoài miền liệt kê,,187
+_PACKDAY,500.0,Ngoài miền liệt kê,,98
+_PACKDAY,120.0,Ngoài miền liệt kê,,96
+_PACKDAY,375.0,Ngoài miền liệt kê,,78
+_PACKDAY,225.0,Ngoài miền liệt kê,,75
+_PACKDAY,350.0,Ngoài miền liệt kê,,57
+_PACKDAY,385.0,Ngoài miền liệt kê,,40
+_PACKDAY,105.0,Ngoài miền liệt kê,,39
+_PACKDAY,115.0,Ngoài miền liệt kê,,38
+_PACKDAY,110.0,Ngoài miền liệt kê,,33
+_PACKDAY,600.0,Ngoài miền liệt kê,,24
+_PACKDAY,135.0,Ngoài miền liệt kê,,17
+_PACKDAY,550.0,Ngoài miền liệt kê,,17
+_PACKDAY,130.0,Ngoài miền liệt kê,,17
+_PACKDAY,450.0,Ngoài miền liệt kê,,16
+_PACKDAY,140.0,Ngoài miền liệt kê,,13
+_PACKDAY,325.0,Ngoài miền liệt kê,,13
+_PACKDAY,1000.0,Ngoài miền liệt kê,,12
+_PACKDAY,180.0,Ngoài miền liệt kê,,12
+_PACKDAY,515.0,Ngoài miền liệt kê,,11
+_PACKDAY,145.0,Ngoài miền liệt kê,,10
+_PACKDAY,625.0,Ngoài miền liệt kê,,10
+_PACKDAY,1500.0,Ngoài miền liệt kê,,10
+_PACKDAY,275.0,Ngoài miền liệt kê,,10
+_PACKDAY,1015.0,Ngoài miền liệt kê,,10
+_PACKDAY,160.0,Ngoài miền liệt kê,,9
+_PACKDAY,240.0,Ngoài miền liệt kê,,9
+_PACKDAY,165.0,Ngoài miền liệt kê,,9
+_PACKDAY,575.0,Ngoài miền liệt kê,,7
+_PACKDAY,525.0,Ngoài miền liệt kê,,7
+_PACKDAY,360.0,Ngoài miền liệt kê,,6
+_PACKDAY,440.0,Ngoài miền liệt kê,,6
+_PACKDAY,700.0,Ngoài miền liệt kê,,5
+_PACKDAY,535.0,Ngoài miền liệt kê,,5
+_PACKDAY,510.0,Ngoài miền liệt kê,,5
+_PACKDAY,505.0,Ngoài miền liệt kê,,5
+_PACKDAY,875.0,Ngoài miền liệt kê,,5
+_PACKDAY,170.0,Ngoài miền liệt kê,,5
+_PACKDAY,210.0,Ngoài miền liệt kê,,5
+_PACKDAY,750.0,Ngoài miền liệt kê,,4
+_PACKDAY,540.0,Ngoài miền liệt kê,,4
+_PACKDAY,335.0,Ngoài miền liệt kê,,4
+_PACKDAY,1150.0,Ngoài miền liệt kê,,4
+_PACKDAY,530.0,Ngoài miền liệt kê,,3
+_PACKDAY,520.0,Ngoài miền liệt kê,,3
+_PACKDAY,155.0,Ngoài miền liệt kê,,3
+_PACKDAY,1050.0,Ngoài miền liệt kê,,3
+_PACKDAY,1010.0,Ngoài miền liệt kê,,3
+_PACKDAY,415.0,Ngoài miền liệt kê,,3
+_PACKDAY,280.0,Ngoài miền liệt kê,,3
+_PACKDAY,340.0,Ngoài miền liệt kê,,3
+_PACKDAY,780.0,Ngoài miền liệt kê,,3
+_PACKDAY,270.0,Ngoài miền liệt kê,,3
+_PACKDAY,495.0,Ngoài miền liệt kê,,3
+_PACKDAY,1005.0,Ngoài miền liệt kê,,2
+_PACKDAY,245.0,Ngoài miền liệt kê,,2
+_PACKDAY,650.0,Ngoài miền liệt kê,,2
+_PACKDAY,1025.0,Ngoài miền liệt kê,,2
+_PACKDAY,215.0,Ngoài miền liệt kê,,2
+_PACKDAY,370.0,Ngoài miền liệt kê,,2
+_PACKDAY,420.0,Ngoài miền liệt kê,,2
+_PACKDAY,195.0,Ngoài miền liệt kê,,2
+_PACKDAY,235.0,Ngoài miền liệt kê,,2
+_PACKDAY,425.0,Ngoài miền liệt kê,,2
+_PACKDAY,900.0,Ngoài miền liệt kê,,2
+_PACKDAY,190.0,Ngoài miền liệt kê,,2
+_PACKDAY,265.0,Ngoài miền liệt kê,,2
+_PACKDAY,220.0,Ngoài miền liệt kê,,2
+_PACKDAY,185.0,Ngoài miền liệt kê,,2
+_PACKDAY,390.0,Ngoài miền liệt kê,,2
+_PACKDAY,715.0,Ngoài miền liệt kê,,1
+_PACKDAY,230.0,Ngoài miền liệt kê,,1
+_PACKDAY,590.0,Ngoài miền liệt kê,,1
+_PACKDAY,565.0,Ngoài miền liệt kê,,1
+_PACKDAY,410.0,Ngoài miền liệt kê,,1
+_PACKDAY,1450.0,Ngoài miền liệt kê,,1
+_PACKDAY,760.0,Ngoài miền liệt kê,,1
+_PACKDAY,430.0,Ngoài miền liệt kê,,1
+_PACKDAY,1300.0,Ngoài miền liệt kê,,1
+_PACKDAY,675.0,Ngoài miền liệt kê,,1
+_PACKDAY,1020.0,Ngoài miền liệt kê,,1
+_PACKDAY,1045.0,Ngoài miền liệt kê,,1
+_PACKDAY,775.0,Ngoài miền liệt kê,,1
+_PACKDAY,765.0,Ngoài miền liệt kê,,1
+_PACKDAY,260.0,Ngoài miền liệt kê,,1
+_PACKDAY,365.0,Ngoài miền liệt kê,,1
+_PACKDAY,315.0,Ngoài miền liệt kê,,1
+_PACKDAY,290.0,Ngoài miền liệt kê,,1
+_PACKDAY,1125.0,Ngoài miền liệt kê,,1
+_PACKDAY,355.0,Ngoài miền liệt kê,,1
+_PACKDAY,310.0,Ngoài miền liệt kê,,1
+_PACKDAY,285.0,Ngoài miền liệt kê,,1
+_PACKDAY,380.0,Ngoài miền liệt kê,,1
+_PACKDAY,800.0,Ngoài miền liệt kê,,1
+_PACKDAY,1075.0,Ngoài miền liệt kê,,1
+_PACKDAY,330.0,Ngoài miền liệt kê,,1
+_PACKDAY,320.0,Ngoài miền liệt kê,,1
+_PACKDAY,950.0,Ngoài miền liệt kê,,1
+_PACKDAY,2450.0,Ngoài miền liệt kê,,1
+_PACKDAY,255.0,Ngoài miền liệt kê,,1
+_PACKYRS,1245.0,Ngoài miền liệt kê,,1
+_PACKYRS,1274.0,Ngoài miền liệt kê,,1
+_LCSPSTF,9,Mã đặc biệt,"Not Eligible, Don’t know/Not sure, Refused, or Missing Notes: _LCSELIG=2",376434
+DRNKANY6,7,Mã đặc biệt,Don’t know/Not Sure Notes: ALCDAY4=777,2877
+DRNKANY6,9,Mã đặc biệt,"Refused/Missing Notes: ALCDAY4=999, Missing",40900
+DROCDY4_,900,Mã đặc biệt,Don’t know/Not Sure Or Refused/Missing Notes: ALCDAY4 = 777 or 999 or Missing,43777
+DROCDY4_,5.397605346934028e-79,Ngoài miền liệt kê,,203261
+_RFBING6,9,Mã đặc biệt,"Don’t know/Refused/Missing Notes: DRNK3GE5=77, 99, missing; or ALCDAY4=777, 999, missing",47416
+_DRNKWK3,99900,Mã đặc biệt,"Don’t know/Not sure/Refused/Missing Notes: AVEDRNK4=.,77,99 or DROCDY4_=900",46698
+_DRNKWK3,5.397605346934028e-79,Ngoài miền liệt kê,,203671
+_RFDRHV9,9,Mã đặc biệt,"Don’t know/Refused/Missing Notes: ALCDAY5=777, 999, or Missing, or _DRNKWK3=99, or Missing",46698
+_FLSHOT7,9,Mã đặc biệt,Don’t know/Not Sure Or Refused/Missing,23129
+_PNEUMO3,9,Mã đặc biệt,Don’t know/Not Sure Or Refused/Missing Notes: AGE = 7 or 9 or Missing or PNEUVAC4 = 7 or 9 or Missing,27539
+_AIDTST4,9,Mã đặc biệt,Don’t know/Not Sure/Refused Notes: HIVTST7 = 7 or 9,20502

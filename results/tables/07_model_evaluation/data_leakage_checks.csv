@@ -1,0 +1,39 @@
+﻿check,passed,detail
+Phân hoạch cố định,True,"Kiểm tra cấu hình và SHA-256 của dữ liệu sạch, phân hoạch"
+Giai đoạn 6 hoàn thành,True,"45/45 kiểm tra; 53 chiều cơ sở, 71 chiều mở rộng"
+SHA-256 lịch sử Giai đoạn 6,True,17 tệp đầu vào đã ghi nhận
+FS01–FS04 khớp Giai đoạn 6,True,Giữ danh sách đặc trưng cơ sở
+SHA-256 train.csv,True,Khớp cấu hình đã khóa
+SHA-256 train_metadata.csv,True,Khớp cấu hình đã khóa
+Cột Training,True,"16 đặc trưng và nhãn, không chứa trường kỹ thuật"
+"Khóa, nhãn và căn hàng Training",True,309353 dòng; nhãn 0/1 = 263287/46066
+SHA-256 validation.csv,True,Khớp cấu hình đã khóa
+SHA-256 validation_metadata.csv,True,Khớp cấu hình đã khóa
+Cột Validation,True,"16 đặc trưng và nhãn, không chứa trường kỹ thuật"
+"Khóa, nhãn và căn hàng Validation",True,66290 dòng; nhãn 0/1 = 56419/9871
+SHA-256 test.csv,True,Khớp cấu hình đã khóa
+SHA-256 test_metadata.csv,True,Khớp cấu hình đã khóa
+Cột Testing,True,"16 đặc trưng và nhãn, không chứa trường kỹ thuật"
+"Khóa, nhãn và căn hàng Testing",True,66291 dòng; nhãn 0/1 = 56419/9872
+Khóa giữa các tập không giao nhau,True,441.934 khóa ghép
+SHA-256 lịch sử Giai đoạn 7,True,35 tệp
+Giai đoạn 7 hoàn tất,True,"30 cấu hình, 90 fold và 25 mục đạt"
+Đủ cấu hình và ngưỡng,True,Tất cả pipeline khớp ID thực nghiệm của Validation
+Dữ liệu Testing và metadata căn hàng,True,"Kiểm tra nhãn, thứ tự và 16 cột"
+Pipeline khóa dummy_classifier,True,"Kiểu lớp, tham số, cân bằng, chiều và ánh xạ đặc trưng"
+Pipeline khóa logistic_regression,True,"Kiểu lớp, tham số, cân bằng, chiều và ánh xạ đặc trưng"
+Pipeline khóa decision_tree,True,"Kiểu lớp, tham số, cân bằng, chiều và ánh xạ đặc trưng"
+Pipeline khóa random_forest,True,"Kiểu lớp, tham số, cân bằng, chiều và ánh xạ đặc trưng"
+Pipeline khóa gaussian_nb,True,"Kiểu lớp, tham số, cân bằng, chiều và ánh xạ đặc trưng"
+Random Forest và ngưỡng khớp JSON,True,Ngưỡng chính xác 0.2362812174019289
+Nạp lại dummy_classifier,True,1.024 điểm Testing đã tính khớp khi nạp lại
+Nạp lại logistic_regression,True,1.024 điểm Testing đã tính khớp khi nạp lại
+Nạp lại decision_tree,True,1.024 điểm Testing đã tính khớp khi nạp lại
+Nạp lại random_forest,True,1.024 điểm Testing đã tính khớp khi nạp lại
+Nạp lại gaussian_nb,True,1.024 điểm Testing đã tính khớp khi nạp lại
+Ma trận nhầm lẫn và điểm xếp hạng,True,Chỉ số trực tiếp khớp sklearn; AP/AUC giữ nguyên theo ngưỡng
+Nguồn ablation khớp,True,"Bốn cấu hình Logistic, giữ cùng fold và siêu tham số"
+"SHAP khớp chiều, lớp 1 và tính cộng",True,max sai số 2.58e-15
+Tính toàn vẹn đầu vào,True,77 tệp SHA-256 khớp
+Kết quả lỗi và I/O ẩn danh,True,Khóa gốc chỉ có trong tệp đối chiếu nội bộ
+Tập và giao thức đánh giá được khóa,True,5 ngưỡng mặc định và 4 ngưỡng Validation

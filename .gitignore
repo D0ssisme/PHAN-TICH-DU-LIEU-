@@ -1,0 +1,17 @@
+﻿# Dữ liệu cục bộ và môi trường
+/data/raw/*
+/data/interim/*
+/data/processed/*
+/.venv/
+/models/*.joblib
+/models/*.pkl
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+/results/predictions/
+/notebooks/01_data_understanding.ipynb
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml

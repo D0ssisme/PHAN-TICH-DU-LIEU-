@@ -1,0 +1,4 @@
+﻿split,rows,label_0,label_1,positive_pct,base_features,role
+Training,309353,263287,46066,14.891079123202296,16,Fit và CV
+Validation,66290,56419,9871,14.890632071202292,16,So sánh mô hình và ngưỡng
+Testing,66291,56419,9872,14.891915946357726,16,Chỉ kiểm tra toàn vẹn

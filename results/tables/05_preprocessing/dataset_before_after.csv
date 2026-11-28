@@ -1,0 +1,4 @@
+﻿split,x_rows_before,x_columns_before,y_rows,metadata_rows,x_rows_after,x_columns_after,label_0,label_1,sparse,matrix_bytes
+Training,309353,16,309353,309353,309353,53,263287,46066,True,43596540
+Validation,66290,16,66290,66290,66290,53,56419,9871,True,9345888
+Testing,66291,16,66291,66291,66291,53,56419,9872,True,9346924

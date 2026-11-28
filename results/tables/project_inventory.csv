@@ -1,0 +1,298 @@
+﻿stage,stage_name,category,file_name,relative_path,size_bytes,stage_file_count
+1,Setup Project,Raw Data,brfss_survey_data_2024.csv,data/raw/brfss_survey_data_2024.csv,421571928,9
+1,Setup Project,Raw Data,main_data_brfss_2024.XPT,data/raw/main_data_brfss_2024.XPT,1093874240,9
+1,Setup Project,Tham chiếu dữ liệu,codebook_2024.html,docs/references/codebook_2024.html,1596408,9
+1,Setup Project,Tham chiếu dữ liệu,column_with_descriptions.xlsx,docs/references/column_with_descriptions.xlsx,34743,9
+1,Setup Project,Thiết lập,.gitignore,.gitignore,261,9
+1,Setup Project,Thiết lập,README.md,README.md,7283,9
+1,Setup Project,Thiết lập,requirements.txt,requirements.txt,278,9
+1,Setup Project,Tài liệu / nhật ký dùng chung,ai_usage_log.md,docs/ai_usage_log.md,4055,9
+1,Setup Project,Tài liệu / nhật ký dùng chung,contribution_log.md,docs/contribution_log.md,213,9
+2,Data Understanding,Biểu đồ PNG,01_storage_types.png,results/figures/01_data_understanding/01_storage_types.png,54949,21
+2,Data Understanding,Biểu đồ PNG,02_top20_missing.png,results/figures/01_data_understanding/02_top20_missing.png,168270,21
+2,Data Understanding,Biểu đồ PNG,03_missing_histogram.png,results/figures/01_data_understanding/03_missing_histogram.png,67309,21
+2,Data Understanding,Biểu đồ PNG,04_diabete4.png,results/figures/01_data_understanding/04_diabete4.png,118673,21
+2,Data Understanding,Biểu đồ PNG,05_numeric_histograms.png,results/figures/01_data_understanding/05_numeric_histograms.png,152266,21
+2,Data Understanding,Biểu đồ PNG,06_numeric_boxplots.png,results/figures/01_data_understanding/06_numeric_boxplots.png,105671,21
+2,Data Understanding,Bảng CSV,codebook_values.csv,results/tables/01_data_understanding/codebook_values.csv,117890,21
+2,Data Understanding,Bảng CSV,column_quality.csv,results/tables/01_data_understanding/column_quality.csv,18795,21
+2,Data Understanding,Bảng CSV,data_dictionary.csv,results/tables/01_data_understanding/data_dictionary.csv,146004,21
+2,Data Understanding,Bảng CSV,diabage4_routing.csv,results/tables/01_data_understanding/diabage4_routing.csv,116,21
+2,Data Understanding,Bảng CSV,diabete4_distribution.csv,results/tables/01_data_understanding/diabete4_distribution.csv,619,21
+2,Data Understanding,Bảng CSV,frequencies.csv,results/tables/01_data_understanding/frequencies.csv,388854,21
+2,Data Understanding,Bảng CSV,iqr_screening.csv,results/tables/01_data_understanding/iqr_screening.csv,507,21
+2,Data Understanding,Bảng CSV,numeric_summary.csv,results/tables/01_data_understanding/numeric_summary.csv,2555,21
+2,Data Understanding,Bảng CSV,overview.csv,results/tables/01_data_understanding/overview.csv,132,21
+2,Data Understanding,Bảng CSV,potential_attributes.csv,results/tables/01_data_understanding/potential_attributes.csv,11962,21
+2,Data Understanding,Bảng CSV,quality_overview.csv,results/tables/01_data_understanding/quality_overview.csv,349,21
+2,Data Understanding,Bảng CSV,value_quality.csv,results/tables/01_data_understanding/value_quality.csv,31736,21
+2,Data Understanding,Notebook,01_data_understanding.ipynb,notebooks/01_data_understanding.ipynb,391546,21
+2,Data Understanding,Tài liệu,data_card.md,docs/data_card.md,6386,21
+2,Data Understanding,Tài liệu,data_dictionary.md,docs/data_dictionary.md,53432,21
+3,Data Selection,Biểu đồ PNG,01_column_counts.png,results/figures/02_data_selection/01_column_counts.png,63005,11
+3,Data Selection,Biểu đồ PNG,02_feature_groups.png,results/figures/02_data_selection/02_feature_groups.png,68924,11
+3,Data Selection,Biểu đồ PNG,03_binary_target.png,results/figures/02_data_selection/03_binary_target.png,65452,11
+3,Data Selection,Bảng CSV,dataset_before_after.csv,results/tables/02_data_selection/dataset_before_after.csv,193,11
+3,Data Selection,Bảng CSV,excluded_features.csv,results/tables/02_data_selection/excluded_features.csv,216987,11
+3,Data Selection,Bảng CSV,feature_selection_summary.csv,results/tables/02_data_selection/feature_selection_summary.csv,884,11
+3,Data Selection,Bảng CSV,selected_features.csv,results/tables/02_data_selection/selected_features.csv,14478,11
+3,Data Selection,Bảng CSV,target_distribution.csv,results/tables/02_data_selection/target_distribution.csv,107,11
+3,Data Selection,Bảng CSV,target_mapping.csv,results/tables/02_data_selection/target_mapping.csv,1191,11
+3,Data Selection,Dữ liệu trung gian,brfss_2024_selected.csv,data/interim/brfss_2024_selected.csv,59527077,11
+3,Data Selection,Notebook,02_data_selection.ipynb,notebooks/02_data_selection.ipynb,126293,11
+4,Data Cleaning,Biểu đồ PNG,01_missing_before_after.png,results/figures/03_data_cleaning/01_missing_before_after.png,123472,21
+4,Data Cleaning,Biểu đồ PNG,02_bmi_histogram.png,results/figures/03_data_cleaning/02_bmi_histogram.png,53893,21
+4,Data Cleaning,Biểu đồ PNG,03_numeric_boxplots.png,results/figures/03_data_cleaning/03_numeric_boxplots.png,73201,21
+4,Data Cleaning,Biểu đồ PNG,04_changed_values.png,results/figures/03_data_cleaning/04_changed_values.png,132987,21
+4,Data Cleaning,Biểu đồ PNG,05_rows_and_labels.png,results/figures/03_data_cleaning/05_rows_and_labels.png,57321,21
+4,Data Cleaning,Bảng CSV,cleaning_rules.csv,results/tables/03_data_cleaning/cleaning_rules.csv,11737,21
+4,Data Cleaning,Bảng CSV,cleaning_summary.csv,results/tables/03_data_cleaning/cleaning_summary.csv,994,21
+4,Data Cleaning,Bảng CSV,dataset_before_after.csv,results/tables/03_data_cleaning/dataset_before_after.csv,303,21
+4,Data Cleaning,Bảng CSV,frequencies_before.csv,results/tables/03_data_cleaning/frequencies_before.csv,165372,21
+4,Data Cleaning,Bảng CSV,input_integrity.csv,results/tables/03_data_cleaning/input_integrity.csv,391,21
+4,Data Cleaning,Bảng CSV,invalid_values_before_after.csv,results/tables/03_data_cleaning/invalid_values_before_after.csv,799,21
+4,Data Cleaning,Bảng CSV,missing_before_after.csv,results/tables/03_data_cleaning/missing_before_after.csv,2394,21
+4,Data Cleaning,Bảng CSV,outlier_analysis.csv,results/tables/03_data_cleaning/outlier_analysis.csv,647,21
+4,Data Cleaning,Bảng CSV,profile_after.csv,results/tables/03_data_cleaning/profile_after.csv,1014,21
+4,Data Cleaning,Bảng CSV,profile_before.csv,results/tables/03_data_cleaning/profile_before.csv,1016,21
+4,Data Cleaning,Bảng CSV,remaining_quality_issues.csv,results/tables/03_data_cleaning/remaining_quality_issues.csv,4289,21
+4,Data Cleaning,Bảng CSV,special_values_handling.csv,results/tables/03_data_cleaning/special_values_handling.csv,5881,21
+4,Data Cleaning,Dữ liệu trung gian,brfss_2024_cleaned.csv,data/interim/brfss_2024_cleaned.csv,43757064,21
+4,Data Cleaning,Mã Python,data_cleaning.py,src/data_cleaning.py,11930,21
+4,Data Cleaning,Nhật ký,cleaning_log.md,docs/cleaning_log.md,6683,21
+4,Data Cleaning,Notebook,03_data_cleaning.ipynb,notebooks/03_data_cleaning.ipynb,220704,21
+5,EDA,Biểu đồ PNG,cramers_v.png,results/figures/04_eda/associations/cramers_v.png,295881,62
+5,EDA,Biểu đồ PNG,spearman.png,results/figures/04_eda/associations/spearman.png,133087,62
+5,EDA,Biểu đồ PNG,EDUCA.png,results/figures/04_eda/demographics/EDUCA.png,150760,62
+5,EDA,Biểu đồ PNG,INCOME3.png,results/figures/04_eda/demographics/INCOME3.png,235920,62
+5,EDA,Biểu đồ PNG,_AGEG5YR.png,results/figures/04_eda/demographics/_AGEG5YR.png,222174,62
+5,EDA,Biểu đồ PNG,_SEX.png,results/figures/04_eda/demographics/_SEX.png,82727,62
+5,EDA,Biểu đồ PNG,BMI.png,results/figures/04_eda/health/BMI.png,107594,62
+5,EDA,Biểu đồ PNG,GENHLTH.png,results/figures/04_eda/health/GENHLTH.png,121097,62
+5,EDA,Biểu đồ PNG,MENTHLTH.png,results/figures/04_eda/health/MENTHLTH.png,118633,62
+5,EDA,Biểu đồ PNG,PHYSHLTH.png,results/figures/04_eda/health/PHYSHLTH.png,117359,62
+5,EDA,Biểu đồ PNG,numeric_by_target.png,results/figures/04_eda/health/numeric_by_target.png,109036,62
+5,EDA,Biểu đồ PNG,CHECKUP1.png,results/figures/04_eda/healthcare/CHECKUP1.png,134392,62
+5,EDA,Biểu đồ PNG,MEDCOST1.png,results/figures/04_eda/healthcare/MEDCOST1.png,98212,62
+5,EDA,Biểu đồ PNG,PRIMINS2.png,results/figures/04_eda/healthcare/PRIMINS2.png,219046,62
+5,EDA,Biểu đồ PNG,DRNKANY6.png,results/figures/04_eda/lifestyle/DRNKANY6.png,94750,62
+5,EDA,Biểu đồ PNG,EXERANY2.png,results/figures/04_eda/lifestyle/EXERANY2.png,95201,62
+5,EDA,Biểu đồ PNG,SMOKE100.png,results/figures/04_eda/lifestyle/SMOKE100.png,93693,62
+5,EDA,Biểu đồ PNG,CHCKDNY2.png,results/figures/04_eda/medical_history/CHCKDNY2.png,92154,62
+5,EDA,Biểu đồ PNG,CVDINFR4.png,results/figures/04_eda/medical_history/CVDINFR4.png,92121,62
+5,EDA,Biểu đồ PNG,co_missing_patterns.png,results/figures/04_eda/missing_values/co_missing_patterns.png,153253,62
+5,EDA,Biểu đồ PNG,missing_by_label.png,results/figures/04_eda/missing_values/missing_by_label.png,135006,62
+5,EDA,Biểu đồ PNG,age_sex.png,results/figures/04_eda/multivariate/age_sex.png,294791,62
+5,EDA,Biểu đồ PNG,bmi_activity.png,results/figures/04_eda/multivariate/bmi_activity.png,151329,62
+5,EDA,Biểu đồ PNG,bmi_age.png,results/figures/04_eda/multivariate/bmi_age.png,452856,62
+5,EDA,Biểu đồ PNG,bmi_health.png,results/figures/04_eda/multivariate/bmi_health.png,229966,62
+5,EDA,Biểu đồ PNG,income_cost.png,results/figures/04_eda/multivariate/income_cost.png,305430,62
+5,EDA,Biểu đồ PNG,target_distribution.png,results/figures/04_eda/overview/target_distribution.png,59320,62
+5,EDA,Biểu đồ PNG,CHCKDNY2.png,results/figures/04_eda/univariate/CHCKDNY2.png,72107,62
+5,EDA,Biểu đồ PNG,CHECKUP1.png,results/figures/04_eda/univariate/CHECKUP1.png,98659,62
+5,EDA,Biểu đồ PNG,CVDINFR4.png,results/figures/04_eda/univariate/CVDINFR4.png,72489,62
+5,EDA,Biểu đồ PNG,DRNKANY6.png,results/figures/04_eda/univariate/DRNKANY6.png,76129,62
+5,EDA,Biểu đồ PNG,EDUCA.png,results/figures/04_eda/univariate/EDUCA.png,113251,62
+5,EDA,Biểu đồ PNG,EXERANY2.png,results/figures/04_eda/univariate/EXERANY2.png,76209,62
+5,EDA,Biểu đồ PNG,GENHLTH.png,results/figures/04_eda/univariate/GENHLTH.png,89614,62
+5,EDA,Biểu đồ PNG,INCOME3.png,results/figures/04_eda/univariate/INCOME3.png,181360,62
+5,EDA,Biểu đồ PNG,MEDCOST1.png,results/figures/04_eda/univariate/MEDCOST1.png,73269,62
+5,EDA,Biểu đồ PNG,PRIMINS2.png,results/figures/04_eda/univariate/PRIMINS2.png,161395,62
+5,EDA,Biểu đồ PNG,SMOKE100.png,results/figures/04_eda/univariate/SMOKE100.png,72872,62
+5,EDA,Biểu đồ PNG,_AGEG5YR.png,results/figures/04_eda/univariate/_AGEG5YR.png,162135,62
+5,EDA,Biểu đồ PNG,_SEX.png,results/figures/04_eda/univariate/_SEX.png,70022,62
+5,EDA,Biểu đồ PNG,numeric_distributions.png,results/figures/04_eda/univariate/numeric_distributions.png,176679,62
+5,EDA,Bảng CSV,bivariate_analysis.csv,results/tables/04_eda/bivariate_analysis.csv,7267,62
+5,EDA,Bảng CSV,categorical_distributions.csv,results/tables/04_eda/categorical_distributions.csv,4027,62
+5,EDA,Bảng CSV,cross_split_feature_overlap.csv,results/tables/04_eda/cross_split_feature_overlap.csv,157,62
+5,EDA,Bảng CSV,descriptive_statistics.csv,results/tables/04_eda/descriptive_statistics.csv,554,62
+5,EDA,Bảng CSV,eda_insights.csv,results/tables/04_eda/eda_insights.csv,5052,62
+5,EDA,Bảng CSV,feature_associations.csv,results/tables/04_eda/feature_associations.csv,1439,62
+5,EDA,Bảng CSV,feature_pair_associations.csv,results/tables/04_eda/feature_pair_associations.csv,8406,62
+5,EDA,Bảng CSV,input_integrity.csv,results/tables/04_eda/input_integrity.csv,563,62
+5,EDA,Bảng CSV,missing_analysis.csv,results/tables/04_eda/missing_analysis.csv,1689,62
+5,EDA,Bảng CSV,missing_patterns.csv,results/tables/04_eda/missing_patterns.csv,91360,62
+5,EDA,Bảng CSV,missing_per_record.csv,results/tables/04_eda/missing_per_record.csv,394,62
+5,EDA,Bảng CSV,multivariate_analysis.csv,results/tables/04_eda/multivariate_analysis.csv,16328,62
+5,EDA,Bảng CSV,numeric_by_target.csv,results/tables/04_eda/numeric_by_target.csv,1011,62
+5,EDA,Bảng CSV,numeric_iqr_training.csv,results/tables/04_eda/numeric_iqr_training.csv,203,62
+5,EDA,Bảng CSV,preprocessing_recommendations.csv,results/tables/04_eda/preprocessing_recommendations.csv,3506,62
+5,EDA,Bảng CSV,split_summary.csv,results/tables/04_eda/split_summary.csv,314,62
+5,EDA,Bảng CSV,target_distribution.csv,results/tables/04_eda/target_distribution.csv,116,62
+5,EDA,Dữ liệu / khóa chia tập,split_assignments.csv,data/interim/split_assignments.csv,11507361,62
+5,EDA,Dữ liệu / khóa chia tập,split_config.json,data/interim/split_config.json,583,62
+5,EDA,Notebook,04_eda.ipynb,notebooks/04_eda.ipynb,93360,62
+5,EDA,Tài liệu,eda_summary.md,docs/eda_summary.md,13816,62
+6,Data Preprocessing,Biểu đồ PNG,01_missing_before_after.png,results/figures/05_preprocessing/01_missing_before_after.png,158823,30
+6,Data Preprocessing,Biểu đồ PNG,02_numeric_scaling.png,results/figures/05_preprocessing/02_numeric_scaling.png,196709,30
+6,Data Preprocessing,Biểu đồ PNG,03_feature_dimensions.png,results/figures/05_preprocessing/03_feature_dimensions.png,57453,30
+6,Data Preprocessing,Biểu đồ PNG,04_partition_labels.png,results/figures/05_preprocessing/04_partition_labels.png,74010,30
+6,Data Preprocessing,Biểu đồ PNG,05_random_oversampling.png,results/figures/05_preprocessing/05_random_oversampling.png,71830,30
+6,Data Preprocessing,Bảng CSV,class_balance_strategies.csv,results/tables/05_preprocessing/class_balance_strategies.csv,639,30
+6,Data Preprocessing,Bảng CSV,data_leakage_checks.csv,results/tables/05_preprocessing/data_leakage_checks.csv,3629,30
+6,Data Preprocessing,Bảng CSV,dataset_before_after.csv,results/tables/05_preprocessing/dataset_before_after.csv,327,30
+6,Data Preprocessing,Bảng CSV,encoding_summary.csv,results/tables/05_preprocessing/encoding_summary.csv,801,30
+6,Data Preprocessing,Bảng CSV,feature_engineering_summary.csv,results/tables/05_preprocessing/feature_engineering_summary.csv,757,30
+6,Data Preprocessing,Bảng CSV,feature_names.csv,results/tables/05_preprocessing/feature_names.csv,5229,30
+6,Data Preprocessing,Bảng CSV,feature_set_configurations.csv,results/tables/05_preprocessing/feature_set_configurations.csv,784,30
+6,Data Preprocessing,Bảng CSV,imputation_parameters.csv,results/tables/05_preprocessing/imputation_parameters.csv,1132,30
+6,Data Preprocessing,Bảng CSV,input_integrity.csv,results/tables/05_preprocessing/input_integrity.csv,3021,30
+6,Data Preprocessing,Bảng CSV,missing_before_after.csv,results/tables/05_preprocessing/missing_before_after.csv,2533,30
+6,Data Preprocessing,Bảng CSV,preprocessing_rules.csv,results/tables/05_preprocessing/preprocessing_rules.csv,4328,30
+6,Data Preprocessing,Bảng CSV,scaling_summary.csv,results/tables/05_preprocessing/scaling_summary.csv,372,30
+6,Data Preprocessing,Cấu hình,preprocessing_config.json,data/processed/preprocessing_config.json,3742,30
+6,Data Preprocessing,Cấu hình pipeline,feature_names.json,models/preprocessing/feature_names.json,9473,30
+6,Data Preprocessing,Cấu hình pipeline,preprocessing_parameters.json,models/preprocessing/preprocessing_parameters.json,5441,30
+6,Data Preprocessing,Dữ liệu / metadata,test.csv,data/processed/test.csv,4368092,30
+6,Data Preprocessing,Dữ liệu / metadata,test_metadata.csv,data/processed/test_metadata.csv,4440207,30
+6,Data Preprocessing,Dữ liệu / metadata,train.csv,data/processed/train.csv,20382249,30
+6,Data Preprocessing,Dữ liệu / metadata,train_metadata.csv,data/processed/train_metadata.csv,20970404,30
+6,Data Preprocessing,Dữ liệu / metadata,validation.csv,data/processed/validation.csv,4368019,30
+6,Data Preprocessing,Dữ liệu / metadata,validation_metadata.csv,data/processed/validation_metadata.csv,4439759,30
+6,Data Preprocessing,Mã Python,preprocessing.py,src/preprocessing.py,9347,30
+6,Data Preprocessing,Notebook,05_preprocessing.ipynb,notebooks/05_preprocessing.ipynb,82963,30
+6,Data Preprocessing,Pipeline kỹ thuật,preprocessor_baseline.joblib,models/preprocessing/preprocessor_baseline.joblib,6755,30
+6,Data Preprocessing,Tài liệu,preprocessing_summary.md,docs/preprocessing_summary.md,8113,30
+7,Model Training,Biểu đồ PNG,01_baselines.png,results/figures/06_model_training/01_baselines.png,70714,61
+7,Model Training,Biểu đồ PNG,02_validation_prf.png,results/figures/06_model_training/02_validation_prf.png,72494,61
+7,Model Training,Biểu đồ PNG,03_ap_cv_validation.png,results/figures/06_model_training/03_ap_cv_validation.png,78437,61
+7,Model Training,Biểu đồ PNG,04_imbalance.png,results/figures/06_model_training/04_imbalance.png,216043,61
+7,Model Training,Biểu đồ PNG,05_baseline_vs_tuned.png,results/figures/06_model_training/05_baseline_vs_tuned.png,72914,61
+7,Model Training,Biểu đồ PNG,06_feature_experiments.png,results/figures/06_model_training/06_feature_experiments.png,128850,61
+7,Model Training,Biểu đồ PNG,07_threshold.png,results/figures/06_model_training/07_threshold.png,176793,61
+7,Model Training,Biểu đồ PNG,08_pipeline_times.png,results/figures/06_model_training/08_pipeline_times.png,88409,61
+7,Model Training,Bảng CSV,baseline_results.csv,results/tables/06_model_training/baseline_results.csv,3533,61
+7,Model Training,Bảng CSV,baseline_vs_tuned.csv,results/tables/06_model_training/baseline_vs_tuned.csv,2150,61
+7,Model Training,Bảng CSV,best_hyperparameters.csv,results/tables/06_model_training/best_hyperparameters.csv,1800,61
+7,Model Training,Bảng CSV,cross_validation_fold_results.csv,results/tables/06_model_training/cross_validation_fold_results.csv,32613,61
+7,Model Training,Bảng CSV,cross_validation_summary.csv,results/tables/06_model_training/cross_validation_summary.csv,18714,61
+7,Model Training,Bảng CSV,data_leakage_checks.csv,results/tables/06_model_training/data_leakage_checks.csv,2096,61
+7,Model Training,Bảng CSV,experiment_manifest.csv,results/tables/06_model_training/experiment_manifest.csv,12987,61
+7,Model Training,Bảng CSV,feature_engineering_comparison.csv,results/tables/06_model_training/feature_engineering_comparison.csv,1691,61
+7,Model Training,Bảng CSV,feature_set_comparison.csv,results/tables/06_model_training/feature_set_comparison.csv,2947,61
+7,Model Training,Bảng CSV,hyperparameter_search_results.csv,results/tables/06_model_training/hyperparameter_search_results.csv,10524,61
+7,Model Training,Bảng CSV,imbalance_strategy_comparison.csv,results/tables/06_model_training/imbalance_strategy_comparison.csv,5454,61
+7,Model Training,Bảng CSV,input_integrity.csv,results/tables/06_model_training/input_integrity.csv,6239,61
+7,Model Training,Bảng CSV,model_configurations.csv,results/tables/06_model_training/model_configurations.csv,9585,61
+7,Model Training,Bảng CSV,model_selection_summary.csv,results/tables/06_model_training/model_selection_summary.csv,2098,61
+7,Model Training,Bảng CSV,model_size_comparison.csv,results/tables/06_model_training/model_size_comparison.csv,554,61
+7,Model Training,Bảng CSV,selected_thresholds.csv,results/tables/06_model_training/selected_thresholds.csv,1473,61
+7,Model Training,Bảng CSV,threshold_analysis.csv,results/tables/06_model_training/threshold_analysis.csv,66606,61
+7,Model Training,Bảng CSV,training_dataset_summary.csv,results/tables/06_model_training/training_dataset_summary.csv,287,61
+7,Model Training,Bảng CSV,training_time_comparison.csv,results/tables/06_model_training/training_time_comparison.csv,2438,61
+7,Model Training,Bảng CSV,validation_model_comparison.csv,results/tables/06_model_training/validation_model_comparison.csv,4410,61
+7,Model Training,Checkpoint CV kỹ thuật,baseline_decision_tree_b0a8d36287.json,results/metrics/06_model_training/_cv_checkpoints/baseline_decision_tree_b0a8d36287.json,2187,61
+7,Model Training,Checkpoint CV kỹ thuật,baseline_dummy_classifier_39d4d6843f.json,results/metrics/06_model_training/_cv_checkpoints/baseline_dummy_classifier_39d4d6843f.json,1902,61
+7,Model Training,Checkpoint CV kỹ thuật,baseline_gaussian_nb_5c090aa2fa.json,results/metrics/06_model_training/_cv_checkpoints/baseline_gaussian_nb_5c090aa2fa.json,2190,61
+7,Model Training,Checkpoint CV kỹ thuật,baseline_logistic_regression_0dccf95453.json,results/metrics/06_model_training/_cv_checkpoints/baseline_logistic_regression_0dccf95453.json,2189,61
+7,Model Training,Checkpoint CV kỹ thuật,baseline_random_forest_7172dc91a7.json,results/metrics/06_model_training/_cv_checkpoints/baseline_random_forest_7172dc91a7.json,2180,61
+7,Model Training,Checkpoint CV kỹ thuật,feature_engineering_logistic_regression_c953525b85.json,results/metrics/06_model_training/_cv_checkpoints/feature_engineering_logistic_regression_c953525b85.json,2196,61
+7,Model Training,Checkpoint CV kỹ thuật,feature_set_logistic_regression_8c9e549848.json,results/metrics/06_model_training/_cv_checkpoints/feature_set_logistic_regression_8c9e549848.json,2191,61
+7,Model Training,Checkpoint CV kỹ thuật,feature_set_logistic_regression_e9100dae1d.json,results/metrics/06_model_training/_cv_checkpoints/feature_set_logistic_regression_e9100dae1d.json,2199,61
+7,Model Training,Checkpoint CV kỹ thuật,feature_set_logistic_regression_fb140447ac.json,results/metrics/06_model_training/_cv_checkpoints/feature_set_logistic_regression_fb140447ac.json,2196,61
+7,Model Training,Checkpoint CV kỹ thuật,grid_decision_tree_class_weight.json,results/metrics/06_model_training/_cv_checkpoints/grid_decision_tree_class_weight.json,9709,61
+7,Model Training,Checkpoint CV kỹ thuật,grid_gaussian_nb_original.json,results/metrics/06_model_training/_cv_checkpoints/grid_gaussian_nb_original.json,14801,61
+7,Model Training,Checkpoint CV kỹ thuật,grid_logistic_regression_original.json,results/metrics/06_model_training/_cv_checkpoints/grid_logistic_regression_original.json,18611,61
+7,Model Training,Checkpoint CV kỹ thuật,grid_random_forest_original.json,results/metrics/06_model_training/_cv_checkpoints/grid_random_forest_original.json,6697,61
+7,Model Training,Checkpoint CV kỹ thuật,imbalance_decision_tree_43d2474058.json,results/metrics/06_model_training/_cv_checkpoints/imbalance_decision_tree_43d2474058.json,2189,61
+7,Model Training,Checkpoint CV kỹ thuật,imbalance_decision_tree_8bf26c3ea1.json,results/metrics/06_model_training/_cv_checkpoints/imbalance_decision_tree_8bf26c3ea1.json,2184,61
+7,Model Training,Checkpoint CV kỹ thuật,imbalance_logistic_regression_6854eff2fa.json,results/metrics/06_model_training/_cv_checkpoints/imbalance_logistic_regression_6854eff2fa.json,2195,61
+7,Model Training,Checkpoint CV kỹ thuật,imbalance_logistic_regression_b861066761.json,results/metrics/06_model_training/_cv_checkpoints/imbalance_logistic_regression_b861066761.json,2195,61
+7,Model Training,Checkpoint CV kỹ thuật,imbalance_random_forest_6e1d169080.json,results/metrics/06_model_training/_cv_checkpoints/imbalance_random_forest_6e1d169080.json,2192,61
+7,Model Training,Cấu hình mô hình,best_hyperparameters.json,models/trained/best_hyperparameters.json,2467,61
+7,Model Training,Cấu hình mô hình,model_configurations.json,models/trained/model_configurations.json,9106,61
+7,Model Training,Cấu hình mô hình,selected_model.json,models/trained/selected_model.json,5712,61
+7,Model Training,Cấu hình mô hình,selected_thresholds.json,models/trained/selected_thresholds.json,2773,61
+7,Model Training,Cấu hình mô hình,training_environment.json,models/trained/training_environment.json,557,61
+7,Model Training,Metric tổng hợp,selected_validation_metrics.json,results/metrics/06_model_training/selected_validation_metrics.json,5712,61
+7,Model Training,Metric tổng hợp,validation_summary.csv,results/metrics/06_model_training/validation_summary.csv,2098,61
+7,Model Training,Mã Python,model_training.py,src/model_training.py,23381,61
+7,Model Training,Notebook,06_model_training.ipynb,notebooks/06_model_training.ipynb,63044,61
+7,Model Training,Pipeline đã huấn luyện,decision_tree.joblib,models/trained/decision_tree.joblib,53246,61
+7,Model Training,Pipeline đã huấn luyện,dummy_classifier.joblib,models/trained/dummy_classifier.joblib,2335,61
+7,Model Training,Pipeline đã huấn luyện,gaussian_nb.joblib,models/trained/gaussian_nb.joblib,4187,61
+7,Model Training,Pipeline đã huấn luyện,logistic_regression.joblib,models/trained/logistic_regression.joblib,3442,61
+7,Model Training,Pipeline đã huấn luyện,random_forest.joblib,models/trained/random_forest.joblib,4132567,61
+7,Model Training,Tài liệu,model_training_summary.md,docs/model_training_summary.md,11046,61
+8,Model Evaluation,Biểu đồ PNG,01_confusion_da_khoa.png,results/figures/07_model_evaluation/01_confusion_da_khoa.png,215156,65
+8,Model Evaluation,Biểu đồ PNG,01_confusion_mac_dinh.png,results/figures/07_model_evaluation/01_confusion_mac_dinh.png,290825,65
+8,Model Evaluation,Biểu đồ PNG,02_roc.png,results/figures/07_model_evaluation/02_roc.png,188377,65
+8,Model Evaluation,Biểu đồ PNG,03_precision_recall.png,results/figures/07_model_evaluation/03_precision_recall.png,169067,65
+8,Model Evaluation,Biểu đồ PNG,04_ranking.png,results/figures/07_model_evaluation/04_ranking.png,71167,65
+8,Model Evaluation,Biểu đồ PNG,05_metrics_default.png,results/figures/07_model_evaluation/05_metrics_default.png,79716,65
+8,Model Evaluation,Biểu đồ PNG,06_validation_test.png,results/figures/07_model_evaluation/06_validation_test.png,82550,65
+8,Model Evaluation,Biểu đồ PNG,07_rf_two_thresholds.png,results/figures/07_model_evaluation/07_rf_two_thresholds.png,66257,65
+8,Model Evaluation,Biểu đồ PNG,08_fp_fn.png,results/figures/07_model_evaluation/08_fp_fn.png,144024,65
+8,Model Evaluation,Biểu đồ PNG,09_subgroup_errors.png,results/figures/07_model_evaluation/09_subgroup_errors.png,301860,65
+8,Model Evaluation,Biểu đồ PNG,10_ablation_engineering.png,results/figures/07_model_evaluation/10_ablation_engineering.png,138725,65
+8,Model Evaluation,Biểu đồ PNG,11_hyperparameters.png,results/figures/07_model_evaluation/11_hyperparameters.png,250575,65
+8,Model Evaluation,Biểu đồ PNG,12_threshold.png,results/figures/07_model_evaluation/12_threshold.png,194251,65
+8,Model Evaluation,Biểu đồ PNG,13_imbalance.png,results/figures/07_model_evaluation/13_imbalance.png,205706,65
+8,Model Evaluation,Biểu đồ PNG,14_what_if.png,results/figures/07_model_evaluation/14_what_if.png,232775,65
+8,Model Evaluation,Biểu đồ PNG,15_importance_permutation.png,results/figures/07_model_evaluation/15_importance_permutation.png,170685,65
+8,Model Evaluation,Biểu đồ PNG,16_shap_summary_bar.png,results/figures/07_model_evaluation/16_shap_summary_bar.png,131978,65
+8,Model Evaluation,Biểu đồ PNG,17_shap_beeswarm.png,results/figures/07_model_evaluation/17_shap_beeswarm.png,305050,65
+8,Model Evaluation,Biểu đồ PNG,18_shap_dependence.png,results/figures/07_model_evaluation/18_shap_dependence.png,362320,65
+8,Model Evaluation,Biểu đồ PNG,19_shap_waterfall_FN.png,results/figures/07_model_evaluation/19_shap_waterfall_FN.png,151531,65
+8,Model Evaluation,Biểu đồ PNG,19_shap_waterfall_FP.png,results/figures/07_model_evaluation/19_shap_waterfall_FP.png,151885,65
+8,Model Evaluation,Biểu đồ PNG,19_shap_waterfall_TN.png,results/figures/07_model_evaluation/19_shap_waterfall_TN.png,149862,65
+8,Model Evaluation,Biểu đồ PNG,19_shap_waterfall_TP.png,results/figures/07_model_evaluation/19_shap_waterfall_TP.png,154977,65
+8,Model Evaluation,Biểu đồ PNG,20_calibration.png,results/figures/07_model_evaluation/20_calibration.png,235428,65
+8,Model Evaluation,Biểu đồ PNG,21_runtime_complexity.png,results/figures/07_model_evaluation/21_runtime_complexity.png,82773,65
+8,Model Evaluation,Bảng CSV,ablation_analysis.csv,results/tables/07_model_evaluation/ablation_analysis.csv,3142,65
+8,Model Evaluation,Bảng CSV,calibration_bins.csv,results/tables/07_model_evaluation/calibration_bins.csv,2424,65
+8,Model Evaluation,Bảng CSV,calibration_summary.csv,results/tables/07_model_evaluation/calibration_summary.csv,582,65
+8,Model Evaluation,Bảng CSV,confidence_intervals.csv,results/tables/07_model_evaluation/confidence_intervals.csv,508,65
+8,Model Evaluation,Bảng CSV,confusion_matrix_results.csv,results/tables/07_model_evaluation/confusion_matrix_results.csv,2226,65
+8,Model Evaluation,Bảng CSV,data_leakage_checks.csv,results/tables/07_model_evaluation/data_leakage_checks.csv,3322,65
+8,Model Evaluation,Bảng CSV,error_group_statistics.csv,results/tables/07_model_evaluation/error_group_statistics.csv,37625,65
+8,Model Evaluation,Bảng CSV,experiment_manifest.csv,results/tables/07_model_evaluation/experiment_manifest.csv,1095,65
+8,Model Evaluation,Bảng CSV,feature_engineering_analysis.csv,results/tables/07_model_evaluation/feature_engineering_analysis.csv,1777,65
+8,Model Evaluation,Bảng CSV,feature_importance.csv,results/tables/07_model_evaluation/feature_importance.csv,2372,65
+8,Model Evaluation,Bảng CSV,grouped_feature_importance.csv,results/tables/07_model_evaluation/grouped_feature_importance.csv,495,65
+8,Model Evaluation,Bảng CSV,grouped_shap_importance.csv,results/tables/07_model_evaluation/grouped_shap_importance.csv,901,65
+8,Model Evaluation,Bảng CSV,hyperparameter_sensitivity.csv,results/tables/07_model_evaluation/hyperparameter_sensitivity.csv,11365,65
+8,Model Evaluation,Bảng CSV,imbalance_sensitivity.csv,results/tables/07_model_evaluation/imbalance_sensitivity.csv,5454,65
+8,Model Evaluation,Bảng CSV,input_integrity.csv,results/tables/07_model_evaluation/input_integrity.csv,14095,65
+8,Model Evaluation,Bảng CSV,local_shap_attributions.csv,results/tables/07_model_evaluation/local_shap_attributions.csv,20429,65
+8,Model Evaluation,Bảng CSV,logistic_coefficients.csv,results/tables/07_model_evaluation/logistic_coefficients.csv,2600,65
+8,Model Evaluation,Bảng CSV,permutation_importance.csv,results/tables/07_model_evaluation/permutation_importance.csv,1379,65
+8,Model Evaluation,Bảng CSV,prediction_error_summary.csv,results/tables/07_model_evaluation/prediction_error_summary.csv,410,65
+8,Model Evaluation,Bảng CSV,related_studies_comparison.csv,results/tables/07_model_evaluation/related_studies_comparison.csv,2486,65
+8,Model Evaluation,Bảng CSV,representative_error_cases.csv,results/tables/07_model_evaluation/representative_error_cases.csv,1699,65
+8,Model Evaluation,Bảng CSV,runtime_comparison.csv,results/tables/07_model_evaluation/runtime_comparison.csv,1566,65
+8,Model Evaluation,Bảng CSV,shap_importance.csv,results/tables/07_model_evaluation/shap_importance.csv,3571,65
+8,Model Evaluation,Bảng CSV,subgroup_performance.csv,results/tables/07_model_evaluation/subgroup_performance.csv,6402,65
+8,Model Evaluation,Bảng CSV,test_dataset_summary.csv,results/tables/07_model_evaluation/test_dataset_summary.csv,140,65
+8,Model Evaluation,Bảng CSV,test_default_threshold_results.csv,results/tables/07_model_evaluation/test_default_threshold_results.csv,1064,65
+8,Model Evaluation,Bảng CSV,test_model_comparison.csv,results/tables/07_model_evaluation/test_model_comparison.csv,1940,65
+8,Model Evaluation,Bảng CSV,test_optimized_threshold_results.csv,results/tables/07_model_evaluation/test_optimized_threshold_results.csv,996,65
+8,Model Evaluation,Bảng CSV,threshold_sensitivity.csv,results/tables/07_model_evaluation/threshold_sensitivity.csv,18873,65
+8,Model Evaluation,Bảng CSV,validation_vs_test.csv,results/tables/07_model_evaluation/validation_vs_test.csv,5217,65
+8,Model Evaluation,Bảng CSV,what_if_analysis.csv,results/tables/07_model_evaluation/what_if_analysis.csv,5194,65
+8,Model Evaluation,Dự đoán ẩn danh,test_predictions.csv,results/predictions/07_model_evaluation/test_predictions.csv,7649479,65
+8,Model Evaluation,Metric tổng hợp,evaluation_environment.json,results/metrics/07_model_evaluation/evaluation_environment.json,557,65
+8,Model Evaluation,Metric tổng hợp,selected_test_metrics.json,results/metrics/07_model_evaluation/selected_test_metrics.json,2528,65
+8,Model Evaluation,Metric tổng hợp,shap_validation.json,results/metrics/07_model_evaluation/shap_validation.json,396,65
+8,Model Evaluation,Metric tổng hợp,test_metrics.csv,results/metrics/07_model_evaluation/test_metrics.csv,1940,65
+8,Model Evaluation,Mã Python,model_evaluation.py,src/model_evaluation.py,23468,65
+8,Model Evaluation,Notebook,07_model_evaluation.ipynb,notebooks/07_model_evaluation.ipynb,97543,65
+8,Model Evaluation,Tài liệu,model_evaluation_summary.md,docs/model_evaluation_summary.md,14737,65
+8,Model Evaluation,Đối chiếu nội bộ,test_internal_crosswalk.csv,results/predictions/07_model_evaluation/test_internal_crosswalk.csv,2036558,65
+9,Dashboard,Bảng CSV,dashboard_test_results.csv,results/tables/08_dashboard/dashboard_test_results.csv,1356,17
+9,Dashboard,Cấu hình,config.toml,.streamlit/config.toml,354,17
+9,Dashboard,Giao diện,style.css,app/assets/style.css,4693,17
+9,Dashboard,Mã Python,__init__.py,app/__init__.py,32,17
+9,Dashboard,Mã Python,app.py,app/app.py,1535,17
+9,Dashboard,Mã Python,components.py,app/components.py,3942,17
+9,Dashboard,Mã Python,data.py,app/data.py,5067,17
+9,Dashboard,Mã Python,views.py,app/views.py,16137,17
+9,Dashboard,Tài liệu,dashboard_summary.md,docs/dashboard_summary.md,2065,17
+9,Dashboard,Ảnh Dashboard,01_tong_quan.png,results/figures/08_dashboard/01_tong_quan.png,262543,17
+9,Dashboard,Ảnh Dashboard,02_kham_pha_du_lieu.png,results/figures/08_dashboard/02_kham_pha_du_lieu.png,149368,17
+9,Dashboard,Ảnh Dashboard,03_danh_gia_nguong_khoa.png,results/figures/08_dashboard/03_danh_gia_nguong_khoa.png,139367,17
+9,Dashboard,Ảnh Dashboard,04_danh_gia_nguong_mac_dinh.png,results/figures/08_dashboard/04_danh_gia_nguong_mac_dinh.png,137523,17
+9,Dashboard,Ảnh Dashboard,05_giai_thich_mo_hinh.png,results/figures/08_dashboard/05_giai_thich_mo_hinh.png,125147,17
+9,Dashboard,Ảnh Dashboard,06_form_mo_phong.png,results/figures/08_dashboard/06_form_mo_phong.png,184286,17
+9,Dashboard,Ảnh Dashboard,07_ket_qua_mo_phong.png,results/figures/08_dashboard/07_ket_qua_mo_phong.png,131314,17
+9,Dashboard,Ảnh Dashboard,08_what_if.png,results/figures/08_dashboard/08_what_if.png,124682,17

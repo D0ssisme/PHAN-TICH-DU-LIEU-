@@ -1,0 +1,65 @@
+﻿variable_before,variable_after,raw_code,reason,action,count,changed,codebook_label
+_BMI5,BMI,BLANK,Ô trống nguồn,Giữ NaN,41334,False,Don’t know/Refused/Missing Notes: WTKG3 = 777 or 999 or HTM4 = 777 or 999
+_BMI5,BMI,Ngoài miền,Không hợp lệ theo miền đã xác minh,Chuyển NaN,0,True,
+_BMI5,BMI,1–9999,Hai chữ số thập phân ngầm định,Chia 100,400600,True,1 or greater Notes: WTKG3/(HTM4*HTM4) (Has 2 implied decimal places)
+GENHLTH,GENHLTH,BLANK,Ô trống nguồn,Giữ NaN,2,False,Not asked or Missing
+GENHLTH,GENHLTH,7,Không biết hoặc không chắc,Chuyển NaN,861,True,Don’t know/Not Sure
+GENHLTH,GENHLTH,9,Từ chối,Chuyển NaN,341,True,Refused
+GENHLTH,GENHLTH,Ngoài miền,Không hợp lệ theo miền đã xác minh,Chuyển NaN,0,True,
+PHYSHLTH,PHYSHLTH,BLANK,Ô trống nguồn,Giữ NaN,3,False,Not asked or Missing
+PHYSHLTH,PHYSHLTH,77,Không biết hoặc không chắc,Chuyển NaN,8266,True,Don’t know/Not sure
+PHYSHLTH,PHYSHLTH,99,Từ chối,Chuyển NaN,2131,True,Refused
+PHYSHLTH,PHYSHLTH,88,Mã trả lời hợp lệ,Chuyển 0,259636,True,None
+PHYSHLTH,PHYSHLTH,Ngoài miền,Không hợp lệ theo miền đã xác minh,Chuyển NaN,0,True,
+MENTHLTH,MENTHLTH,BLANK,Ô trống nguồn,Giữ NaN,1,False,Not asked or Missing
+MENTHLTH,MENTHLTH,77,Không biết hoặc không chắc,Chuyển NaN,5287,True,Don’t know/Not sure
+MENTHLTH,MENTHLTH,99,Từ chối,Chuyển NaN,2387,True,Refused
+MENTHLTH,MENTHLTH,88,Mã trả lời hợp lệ,Chuyển 0,261605,True,None
+MENTHLTH,MENTHLTH,Ngoài miền,Không hợp lệ theo miền đã xác minh,Chuyển NaN,0,True,
+CHCKDNY2,CHCKDNY2,BLANK,Ô trống nguồn,Giữ NaN,3,False,Not asked or Missing
+CHCKDNY2,CHCKDNY2,7,Không biết hoặc không chắc,Chuyển NaN,1565,True,Don’t know / Not sure
+CHCKDNY2,CHCKDNY2,9,Từ chối,Chuyển NaN,97,True,Refused
+CHCKDNY2,CHCKDNY2,Ngoài miền,Không hợp lệ theo miền đã xác minh,Chuyển NaN,0,True,
+CVDINFR4,CVDINFR4,BLANK,Ô trống nguồn,Giữ NaN,0,False,Not asked or Missing
+CVDINFR4,CVDINFR4,7,Không biết hoặc không chắc,Chuyển NaN,2643,True,Don’t know/Not sure
+CVDINFR4,CVDINFR4,9,Từ chối,Chuyển NaN,127,True,Refused
+CVDINFR4,CVDINFR4,Ngoài miền,Không hợp lệ theo miền đã xác minh,Chuyển NaN,0,True,
+EXERANY2,EXERANY2,BLANK,Ô trống nguồn,Giữ NaN,1,False,Not asked or Missing
+EXERANY2,EXERANY2,7,Không biết hoặc không chắc,Chuyển NaN,795,True,Don’t know/Not Sure
+EXERANY2,EXERANY2,9,Từ chối,Chuyển NaN,388,True,Refused
+EXERANY2,EXERANY2,Ngoài miền,Không hợp lệ theo miền đã xác minh,Chuyển NaN,0,True,
+SMOKE100,SMOKE100,BLANK,Ô trống nguồn,Giữ NaN,27953,False,Not asked or Missing
+SMOKE100,SMOKE100,7,Không biết hoặc không chắc,Chuyển NaN,1966,True,Don’t know/Not Sure — Go to Section 11.03 USENOW3
+SMOKE100,SMOKE100,9,Từ chối,Chuyển NaN,463,True,Refused — Go to Section 11.03 USENOW3
+SMOKE100,SMOKE100,Ngoài miền,Không hợp lệ theo miền đã xác minh,Chuyển NaN,0,True,
+DRNKANY6,DRNKANY6,BLANK,Ô trống nguồn,Giữ NaN,0,False,
+DRNKANY6,DRNKANY6,7,Không biết hoặc không chắc,Chuyển NaN,2746,True,Don’t know/Not Sure Notes: ALCDAY4=777
+DRNKANY6,DRNKANY6,9,Từ chối hoặc thiếu,Chuyển NaN,39576,True,"Refused/Missing Notes: ALCDAY4=999, Missing"
+DRNKANY6,DRNKANY6,Ngoài miền,Không hợp lệ theo miền đã xác minh,Chuyển NaN,0,True,
+_AGEG5YR,_AGEG5YR,BLANK,Ô trống nguồn,Giữ NaN,0,False,
+_AGEG5YR,_AGEG5YR,14,"Không biết, từ chối hoặc thiếu",Chuyển NaN,7971,True,Don’t know/Refused/Missing Notes: 7 <= AGE <= 9
+_AGEG5YR,_AGEG5YR,Ngoài miền,Không hợp lệ theo miền đã xác minh,Chuyển NaN,0,True,
+_SEX,_SEX,BLANK,Ô trống nguồn,Giữ NaN,0,False,
+_SEX,_SEX,Ngoài miền,Không hợp lệ theo miền đã xác minh,Chuyển NaN,0,True,
+EDUCA,EDUCA,BLANK,Ô trống nguồn,Giữ NaN,3,False,Not asked or Missing
+EDUCA,EDUCA,9,Từ chối,Chuyển NaN,2190,True,Refused
+EDUCA,EDUCA,Ngoài miền,Không hợp lệ theo miền đã xác minh,Chuyển NaN,0,True,
+INCOME3,INCOME3,BLANK,Ô trống nguồn,Giữ NaN,9003,False,Not asked or Missing
+INCOME3,INCOME3,77,Không biết hoặc không chắc,Chuyển NaN,35438,True,Don’t know/Not sure
+INCOME3,INCOME3,99,Từ chối,Chuyển NaN,39639,True,Refused
+INCOME3,INCOME3,Ngoài miền,Không hợp lệ theo miền đã xác minh,Chuyển NaN,0,True,
+PRIMINS2,PRIMINS2,BLANK,Ô trống nguồn,Giữ NaN,1,False,Not asked or Missing
+PRIMINS2,PRIMINS2,77,Không biết hoặc không chắc,Chuyển NaN,12029,True,Don’t know/Not Sure
+PRIMINS2,PRIMINS2,99,Từ chối,Chuyển NaN,5779,True,Refused
+PRIMINS2,PRIMINS2,88,Mã trả lời hợp lệ,Giữ 88,24321,False,No coverage of any type
+PRIMINS2,PRIMINS2,Ngoài miền,Không hợp lệ theo miền đã xác minh,Chuyển NaN,0,True,
+MEDCOST1,MEDCOST1,BLANK,Ô trống nguồn,Giữ NaN,4,False,Not asked or Missing
+MEDCOST1,MEDCOST1,7,Không biết hoặc không chắc,Chuyển NaN,1148,True,Don’t know/Not sure
+MEDCOST1,MEDCOST1,9,Từ chối,Chuyển NaN,362,True,Refused
+MEDCOST1,MEDCOST1,Ngoài miền,Không hợp lệ theo miền đã xác minh,Chuyển NaN,0,True,
+CHECKUP1,CHECKUP1,BLANK,Ô trống nguồn,Giữ NaN,0,False,Not asked or Missing
+CHECKUP1,CHECKUP1,7,Không biết hoặc không chắc,Chuyển NaN,4424,True,Don’t know/Not sure
+CHECKUP1,CHECKUP1,9,Từ chối,Chuyển NaN,636,True,Refused
+CHECKUP1,CHECKUP1,8,Mã trả lời hợp lệ,Giữ 8,2703,False,Never
+CHECKUP1,CHECKUP1,Ngoài miền,Không hợp lệ theo miền đã xác minh,Chuyển NaN,0,True,
+SEQNO,SEQNO,b'…',Biểu diễn literal bytes của mã ký tự,"Bóc lớp bao, giữ nguyên chữ số",441934,True,Annual Sequence Number

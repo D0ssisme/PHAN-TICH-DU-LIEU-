@@ -1,0 +1,27 @@
+﻿source,kind,output_columns,before
+BMI,StandardScaler,1,1
+CHCKDNY2,Chỉ báo thiếu,1,0
+CHCKDNY2,Mã nhị phân,1,1
+CHECKUP1,One-hot,6,1
+CVDINFR4,Chỉ báo thiếu,1,0
+CVDINFR4,Mã nhị phân,1,1
+DRNKANY6,Chỉ báo thiếu,1,0
+DRNKANY6,Mã nhị phân,1,1
+EDUCA,Chỉ báo thiếu,1,0
+EDUCA,Mã thứ bậc,1,1
+EXERANY2,Chỉ báo thiếu,1,0
+EXERANY2,Mã nhị phân,1,1
+GENHLTH,Chỉ báo thiếu,1,0
+GENHLTH,Mã thứ bậc,1,1
+INCOME3,One-hot,12,1
+MEDCOST1,Chỉ báo thiếu,1,0
+MEDCOST1,Mã nhị phân,1,1
+MENTHLTH,StandardScaler,1,1
+PHYSHLTH,StandardScaler,1,1
+PRIMINS2,One-hot,12,1
+SMOKE100,Chỉ báo thiếu,1,0
+SMOKE100,Mã nhị phân,1,1
+_AGEG5YR,Chỉ báo thiếu,1,0
+_AGEG5YR,Mã thứ bậc,1,1
+_SEX,Chỉ báo thiếu,1,0
+_SEX,Mã nhị phân,1,1

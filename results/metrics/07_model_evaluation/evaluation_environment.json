@@ -1,0 +1,26 @@
+{
+  "python": "3.12.16",
+  "os": "Windows-10-10.0.19045-SP0",
+  "cpu": "AMD64 Family 23 Model 96 Stepping 1, AuthenticAMD",
+  "installed_ram_gib": 16.0,
+  "logical_cpus": 12,
+  "library_versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "sklearn": "1.9.1",
+    "imblearn": "0.14.2",
+    "joblib": "1.6.0"
+  },
+  "seed": 42,
+  "cv": {
+    "n_splits": 3,
+    "shuffle": true,
+    "random_state": 42
+  },
+  "parallelism": {
+    "search_n_jobs": 1,
+    "forest_n_jobs": 4,
+    "blas_threads": 1
+  }
+}

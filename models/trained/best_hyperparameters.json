@@ -1,0 +1,42 @@
+[
+  {
+    "algorithm": "logistic_regression",
+    "experiment_id": "tuning_logistic_regression_0011d46910",
+    "balance": "original",
+    "best_params": "{\"C\": 10.0, \"solver\": \"lbfgs\", \"l1_ratio\": 0.0, \"max_iter\": 500}",
+    "classifier_params": "{\"C\": 10.0, \"solver\": \"lbfgs\", \"l1_ratio\": 0.0, \"max_iter\": 500}",
+    "best_score": 0.40651319345001147,
+    "search_total_wall_s": 208.90579289999732,
+    "search_space": "[{\"C\": [0.01, 0.1, 1.0, 10.0], \"solver\": [\"lbfgs\"], \"l1_ratio\": [0.0], \"max_iter\": [500]}, {\"C\": [0.1, 1.0], \"solver\": [\"liblinear\"], \"l1_ratio\": [1.0], \"max_iter\": [500]}]"
+  },
+  {
+    "algorithm": "decision_tree",
+    "experiment_id": "tuning_decision_tree_45898cd6f1",
+    "balance": "class_weight",
+    "best_params": "{\"criterion\": \"gini\", \"max_depth\": 12, \"min_samples_leaf\": 25, \"min_samples_split\": 50}",
+    "classifier_params": "{\"criterion\": \"gini\", \"max_depth\": 12, \"min_samples_leaf\": 25, \"min_samples_split\": 50}",
+    "best_score": 0.3951355965203683,
+    "search_total_wall_s": 51.933823999992455,
+    "search_space": "[{\"criterion\": [\"gini\"], \"max_depth\": [7, 12], \"min_samples_leaf\": [25], \"min_samples_split\": [50]}, {\"criterion\": [\"entropy\"], \"max_depth\": [14], \"min_samples_leaf\": [45], \"min_samples_split\": [90]}]"
+  },
+  {
+    "algorithm": "random_forest",
+    "experiment_id": "tuning_random_forest_84bdaa6286",
+    "balance": "original",
+    "best_params": "{\"n_estimators\": 64, \"max_depth\": 17, \"min_samples_leaf\": 18, \"max_features\": 0.45}",
+    "classifier_params": "{\"n_estimators\": 64, \"max_depth\": 17, \"min_samples_leaf\": 18, \"max_features\": 0.45, \"n_jobs\": 4}",
+    "best_score": 0.4222032783712563,
+    "search_total_wall_s": 240.18208260000392,
+    "search_space": "[{\"n_estimators\": [48], \"max_depth\": [10], \"max_features\": [\"sqrt\"], \"min_samples_leaf\": [16]}, {\"n_estimators\": [64], \"max_depth\": [17], \"max_features\": [0.45], \"min_samples_leaf\": [18]}]"
+  },
+  {
+    "algorithm": "gaussian_nb",
+    "experiment_id": "tuning_gaussian_nb_532abe5284",
+    "balance": "original",
+    "best_params": "{\"var_smoothing\": 0.001}",
+    "classifier_params": "{\"var_smoothing\": 0.001}",
+    "best_score": 0.3664067998739055,
+    "search_total_wall_s": 10.944720100000268,
+    "search_space": "{\"var_smoothing\": [1e-11, 1e-09, 1e-07, 1e-05, 0.001]}"
+  }
+]

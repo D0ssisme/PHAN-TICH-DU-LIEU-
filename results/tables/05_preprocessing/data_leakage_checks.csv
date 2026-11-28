@@ -1,0 +1,46 @@
+﻿check,passed,detail
+Kích thước và nhãn Training,True,"Quan sát (309353, 263287, 46066); đã lưu (309353, 263287, 46066)"
+Căn hàng Training,True,"X, y và metadata cùng thứ tự"
+Đặc trưng Training,True,16 tên CDC; khóa và nhãn nằm ngoài X
+Kích thước và nhãn Validation,True,"Quan sát (66290, 56419, 9871); đã lưu (66290, 56419, 9871)"
+Căn hàng Validation,True,"X, y và metadata cùng thứ tự"
+Đặc trưng Validation,True,16 tên CDC; khóa và nhãn nằm ngoài X
+Kích thước và nhãn Testing,True,"Quan sát (66291, 56419, 9872); đã lưu (66291, 56419, 9872)"
+Căn hàng Testing,True,"X, y và metadata cùng thứ tự"
+Đặc trưng Testing,True,16 tên CDC; khóa và nhãn nằm ngoài X
+Khóa không giao nhau,True,Khóa ghép duy nhất trong toàn bộ ba tập
+Thiếu trong Training khớp EDA,True,Số ô thiếu của từng biến bằng kết quả đã ghi nhận
+Ma trận Training,True,Đủ số dòng và số cột; toàn bộ phần tử hữu hạn
+Nhãn giữ nguyên Training,True,Transform không thay nhãn hoặc resampling
+Ma trận Validation,True,Đủ số dòng và số cột; toàn bộ phần tử hữu hạn
+Nhãn giữ nguyên Validation,True,Transform không thay nhãn hoặc resampling
+Ma trận Testing,True,Đủ số dòng và số cột; toàn bộ phần tử hữu hạn
+Nhãn giữ nguyên Testing,True,Transform không thay nhãn hoặc resampling
+Median chỉ từ Training,True,Đối chiếu với median tính độc lập trên X_train
+Mode chỉ từ Training,True,Đối chiếu với mode tính độc lập trên X_train
+Điền hết ô thiếu,True,Đếm trực tiếp đầu ra các imputer
+Scaler kiểm tra chuẩn,True,Trung bình 0 và SD 1 trên Training
+Tập mở rộng chạy được,True,Thử transform 2.048 dòng Training
+Oversampling chỉ ở Training,True,"Nhân bản lớp thiểu số, giữ kết quả trong bộ nhớ"
+GaussianNB tương thích đầu vào dense,True,Chỉ chạy tiền xử lý; không fit GaussianNB
+Đọc lại CSV Training,True,Thứ tự đối chiếu hợp lệ và giá trị giữ nguyên
+Đọc lại CSV Validation,True,Thứ tự đối chiếu hợp lệ và giá trị giữ nguyên
+Đọc lại CSV Testing,True,Thứ tự đối chiếu hợp lệ và giá trị giữ nguyên
+Pipeline nạp lại cho kết quả y hệt,True,Đối chiếu 1.024 dòng Training
+SHA-256 brfss_survey_data_2024.csv,True,Tệp đầu vào giữ nguyên
+SHA-256 brfss_2024_selected.csv,True,Tệp đầu vào giữ nguyên
+SHA-256 brfss_2024_cleaned.csv,True,Tệp đầu vào giữ nguyên
+SHA-256 split_assignments.csv,True,Tệp đầu vào giữ nguyên
+SHA-256 split_config.json,True,Tệp đầu vào giữ nguyên
+SHA-256 03_data_cleaning.ipynb,True,Tệp đầu vào giữ nguyên
+SHA-256 04_eda.ipynb,True,Tệp đầu vào giữ nguyên
+SHA-256 eda_summary.md,True,Tệp đầu vào giữ nguyên
+SHA-256 codebook_2024.html,True,Tệp đầu vào giữ nguyên
+SHA-256 column_with_descriptions.xlsx,True,Tệp đầu vào giữ nguyên
+SHA-256 cleaning_rules.csv,True,Tệp đầu vào giữ nguyên
+SHA-256 preprocessing_recommendations.csv,True,Tệp đầu vào giữ nguyên
+SHA-256 missing_analysis.csv,True,Tệp đầu vào giữ nguyên
+SHA-256 feature_associations.csv,True,Tệp đầu vào giữ nguyên
+SHA-256 feature_pair_associations.csv,True,Tệp đầu vào giữ nguyên
+SHA-256 split_summary.csv,True,Tệp đầu vào giữ nguyên
+SHA-256 input_integrity.csv,True,Tệp đầu vào giữ nguyên

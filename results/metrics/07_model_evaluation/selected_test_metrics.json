@@ -1,0 +1,91 @@
+{
+  "algorithm": "random_forest",
+  "exact_locked_threshold": 0.2362812174019289,
+  "test_rows": 66291,
+  "default": {
+    "algorithm": "random_forest",
+    "threshold": 0.5,
+    "rows": 66291,
+    "accuracy": 0.8548520915358042,
+    "balanced_accuracy": 0.529752563075539,
+    "precision": 0.6170411985018727,
+    "recall": 0.06675445705024312,
+    "specificity": 0.9927506691008349,
+    "f1": 0.12047531992687385,
+    "roc_auc": 0.8126766752039318,
+    "ap": 0.4170930953099416,
+    "tp": 659,
+    "tn": 56010,
+    "fp": 409,
+    "fn": 9213
+  },
+  "locked": {
+    "algorithm": "random_forest",
+    "threshold": 0.2362812174019289,
+    "rows": 66291,
+    "accuracy": 0.7952512407415788,
+    "balanced_accuracy": 0.7079719022750678,
+    "precision": 0.37845648604269294,
+    "recall": 0.5836709886547812,
+    "specificity": 0.8322728158953544,
+    "f1": 0.4591783878551221,
+    "roc_auc": 0.8126766752039318,
+    "ap": 0.4170930953099416,
+    "tp": 5762,
+    "tn": 46956,
+    "fp": 9463,
+    "fn": 4110
+  },
+  "bootstrap": [
+    {
+      "metric": "ap",
+      "estimate": 0.4170930953099416,
+      "lower_95": 0.4072136781126177,
+      "upper_95": 0.42716753835108207,
+      "repeats": 500,
+      "n": 66291,
+      "method": "Bootstrap percentile i.i.d., không trọng số",
+      "seed": 42,
+      "threshold": 0.2362812174019289
+    },
+    {
+      "metric": "roc_auc",
+      "estimate": 0.8126766752039318,
+      "lower_95": 0.8084188753232825,
+      "upper_95": 0.8169295935706848,
+      "repeats": 500,
+      "n": 66291,
+      "method": "Bootstrap percentile i.i.d., không trọng số",
+      "seed": 42,
+      "threshold": 0.2362812174019289
+    },
+    {
+      "metric": "f1",
+      "estimate": 0.4591783878551221,
+      "lower_95": 0.4506866485565845,
+      "upper_95": 0.4671791334965623,
+      "repeats": 500,
+      "n": 66291,
+      "method": "Bootstrap percentile i.i.d., không trọng số",
+      "seed": 42,
+      "threshold": 0.2362812174019289
+    }
+  ],
+  "shap": {
+    "shap_version": "0.54.1",
+    "seed": 42,
+    "global_n": 1000,
+    "background": "Tần suất nhánh và lá từ Training đã lưu trong cây; không lấy thêm bản ghi",
+    "max_abs_additivity_residual": 2.581268532253489e-15,
+    "output": "predict_proba lớp 1",
+    "method": "TreeExplainer tree_path_dependent",
+    "class_index": 1,
+    "shape": [
+      1004,
+      53,
+      2
+    ]
+  },
+  "n_checks": 38,
+  "n_input_hashes": 77
+}

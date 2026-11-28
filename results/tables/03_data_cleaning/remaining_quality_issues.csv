@@ -1,0 +1,21 @@
+﻿issue,variable,count,reason,next_step
+Ô trống sau giải mã,BMI,41334,Chờ chia tập để đánh giá cách xử lý; xem phân loại mã và ô trống trong bảng kiểm toán.,Kiểm tra nguyên nhân thiếu chiều cao/cân nặng; thử median và chỉ báo thiếu.
+Ô trống sau giải mã,GENHLTH,1204,Chờ chia tập để đánh giá cách xử lý; xem phân loại mã và ô trống trong bảng kiểm toán.,Thử nhóm Không rõ hoặc điền mức phổ biến.
+Ô trống sau giải mã,PHYSHLTH,10400,Chờ chia tập để đánh giá cách xử lý; xem phân loại mã và ô trống trong bảng kiểm toán.,Thử median và chỉ báo thiếu; 0 ngày là câu trả lời hợp lệ.
+Ô trống sau giải mã,MENTHLTH,7675,Chờ chia tập để đánh giá cách xử lý; xem phân loại mã và ô trống trong bảng kiểm toán.,Thử median và chỉ báo thiếu; 0 ngày là câu trả lời hợp lệ.
+Ô trống sau giải mã,CHCKDNY2,1665,Chờ chia tập để đánh giá cách xử lý; xem phân loại mã và ô trống trong bảng kiểm toán.,Thử nhóm Không rõ; bệnh sử thiếu không suy thành Không.
+Ô trống sau giải mã,CVDINFR4,2770,Chờ chia tập để đánh giá cách xử lý; xem phân loại mã và ô trống trong bảng kiểm toán.,Thử nhóm Không rõ; bệnh sử thiếu không suy thành Không.
+Ô trống sau giải mã,EXERANY2,1184,Chờ chia tập để đánh giá cách xử lý; xem phân loại mã và ô trống trong bảng kiểm toán.,Thử nhóm Không rõ hoặc điền mức phổ biến.
+Ô trống sau giải mã,SMOKE100,30382,Chờ chia tập để đánh giá cách xử lý; xem phân loại mã và ô trống trong bảng kiểm toán.,Xem thiếu theo mức hoàn tất bảng hỏi; thử nhóm Không rõ.
+Ô trống sau giải mã,DRNKANY6,42322,Chờ chia tập để đánh giá cách xử lý; xem phân loại mã và ô trống trong bảng kiểm toán.,Thử nhóm Không rõ; không gộp với không uống.
+Ô trống sau giải mã,_AGEG5YR,7971,Chờ chia tập để đánh giá cách xử lý; xem phân loại mã và ô trống trong bảng kiểm toán.,Thử nhóm tuổi Không rõ; giữ các nhóm tuổi có thứ tự.
+Ô trống sau giải mã,EDUCA,2193,Chờ chia tập để đánh giá cách xử lý; xem phân loại mã và ô trống trong bảng kiểm toán.,"Thử nhóm Không rõ hoặc điền mức phổ biến, giữ thứ tự các mức xác định."
+Ô trống sau giải mã,INCOME3,84080,Chờ chia tập để đánh giá cách xử lý; xem phân loại mã và ô trống trong bảng kiểm toán.,Ưu tiên thử nhóm Không rõ vì từ chối thu nhập có thể mang tính chọn lọc.
+Ô trống sau giải mã,PRIMINS2,17809,Chờ chia tập để đánh giá cách xử lý; xem phân loại mã và ô trống trong bảng kiểm toán.,Thử nhóm Không rõ; giữ 88 là không có bảo hiểm.
+Ô trống sau giải mã,MEDCOST1,1514,Chờ chia tập để đánh giá cách xử lý; xem phân loại mã và ô trống trong bảng kiểm toán.,Thử nhóm Không rõ; không suy ô trống thành không có rào cản.
+Ô trống sau giải mã,CHECKUP1,5060,Chờ chia tập để đánh giá cách xử lý; xem phân loại mã và ô trống trong bảng kiểm toán.,Thử nhóm Không rõ; giữ 8 là chưa từng khám.
+Ngoài ngưỡng IQR,BMI,13285,Giá trị còn trong miền Codebook; có thể có ý nghĩa sức khỏe.,Mô tả phân bố và xem xét theo bối cảnh trong EDA.
+Ngoài ngưỡng IQR,PHYSHLTH,62132,Giá trị còn trong miền Codebook; có thể có ý nghĩa sức khỏe.,Mô tả phân bố và xem xét theo bối cảnh trong EDA.
+Ngoài ngưỡng IQR,MENTHLTH,59597,Giá trị còn trong miền Codebook; có thể có ý nghĩa sức khỏe.,Mô tả phân bố và xem xét theo bối cảnh trong EDA.
+Cùng bộ đặc trưng,16 đặc trưng,8672,Khóa khảo sát vẫn duy nhất.,Giữ từng người khảo sát; báo cáo cấu trúc mẫu.
+Mất cân bằng nhãn,Diabetes_binary,65809,Nhãn 1 ít hơn nhãn 0 trong mẫu chọn.,Chia tập phân tầng theo nhãn khi chuẩn bị mô hình.

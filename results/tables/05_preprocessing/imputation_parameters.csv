@@ -1,0 +1,17 @@
+﻿variable,strategy,value,fit_scope,train_missing,train_missing_pct
+BMI,median,27.41,Training,28823,9.317187808102718
+GENHLTH,most_frequent + indicator,3.0,Training,837,0.2705646947015222
+PHYSHLTH,median,0.0,Training,7297,2.35879399908842
+MENTHLTH,median,0.0,Training,5406,1.7475182073553512
+CHCKDNY2,most_frequent + indicator,2.0,Training,1135,0.36689477716395186
+CVDINFR4,most_frequent + indicator,2.0,Training,1948,0.6297013444188354
+EXERANY2,most_frequent + indicator,1.0,Training,844,0.27282748187345846
+SMOKE100,most_frequent + indicator,2.0,Training,21294,6.883398577030124
+DRNKANY6,most_frequent + indicator,1.0,Training,29669,9.59066180059673
+_AGEG5YR,most_frequent + indicator,10.0,Training,5561,1.7976227804482259
+_SEX,most_frequent + indicator,2.0,Training,0,0.0
+EDUCA,most_frequent + indicator,6.0,Training,1518,0.4907015609998933
+INCOME3,constant + one-hot,-1.0,Training,58869,19.02971686067373
+PRIMINS2,constant + one-hot,-1.0,Training,12597,4.0720471435544505
+MEDCOST1,most_frequent + indicator,2.0,Training,1067,0.3449134160651424
+CHECKUP1,constant + one-hot,-1.0,Training,3587,1.1595167979621985

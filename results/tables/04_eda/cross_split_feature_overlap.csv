@@ -1,0 +1,4 @@
+﻿split_a,split_b,shared_patterns,rows_in_a,rows_in_b
+Training,Validation,1460,2927,1691
+Training,Testing,1489,2974,1731
+Validation,Testing,477,631,629

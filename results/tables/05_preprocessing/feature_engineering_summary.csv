@@ -1,0 +1,6 @@
+﻿feature,source,rule,basis,status
+BMI_band,BMI,"<18,5; 18,5–<25; 25–<30; 30–<99,99","Codebook _BMI5CAT; 99,99 được xếp vào nhóm thiếu của biến dẫn xuất",Đã kiểm tra kỹ thuật
+PHYSHLTH_band,PHYSHLTH,0; 1–7; 8–14; 15–30 ngày,Khoảng mô tả EDA,Đã kiểm tra kỹ thuật
+MENTHLTH_band,MENTHLTH,0; 1–7; 8–14; 15–30 ngày,Khoảng mô tả EDA,Đã kiểm tra kỹ thuật
+Chỉ báo thiếu định lượng,BMI; PHYSHLTH; MENTHLTH,1 nếu thiếu trước imputation,EDA cho thấy dữ liệu thiếu khác nhau theo biến,Đã kiểm tra kỹ thuật
+BMI × tuổi,BMI; _AGEG5YR,Xem xét tương tác theo nhóm tuổi,Tỷ lệ theo BMI thay đổi giữa các tầng tuổi trong EDA,Đề xuất
