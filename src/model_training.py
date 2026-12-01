@@ -31,7 +31,7 @@ from .preprocessing import (
 SEED = 42
 FOREST_JOBS = min(4, os.cpu_count() or 1)
 ALGORITHMS = ('dummy_classifier','logistic_regression','decision_tree','random_forest','gaussian_nb')
-NAMES = dict(zip(ALGORITHMS, ['Dummy','Logistic','Cây','Rừng','GaussianNB']))
+NAMES = dict(zip(ALGORITHMS, ['DummyClassifier', 'Logistic Regression', 'Decision Tree', 'Random Forest', 'GaussianNB']))
 BASE_PARAMS = {
     'dummy_classifier': {'strategy':'most_frequent','random_state':SEED},
     'logistic_regression': {'C':1.,'solver':'lbfgs','l1_ratio':0.,'max_iter':500},
